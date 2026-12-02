@@ -161,7 +161,7 @@ const REPOS = [
 ];
 
 /* ---------- marquee ---------- */
-const MARQUEE = ["corporate websites", "ecommerce", "design systems", "frontend development", "b2b landing pages", "ui/ux design", "information architecture", "performance"];
+const MARQUEE = ["corporate websites", "ecommerce", "design systems", "frontend development", "b2b landing pages", "ui/ux design", "information architecture", "performance", "agency overflow", "white-label builds"];
 
 /* ============================================================
    renderers
@@ -421,8 +421,8 @@ function initContactForm() {
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const data = new FormData(form);
-    if (!data.get("name") || !data.get("email") || !data.get("message")) {
-      setStatus("Name, email and a few sentences about the project — that's all I need.", true);
+    if (!data.get("name") || !data.get("email") || !data.get("message") || !data.get("engagement")) {
+      setStatus("Name, email, the working setup and a few sentences about the project — that's all I need.", true);
       return;
     }
     btn.classList.add("loading");

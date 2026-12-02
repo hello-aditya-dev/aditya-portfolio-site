@@ -17,7 +17,7 @@ study, not an official asset of slice.
 | `--ink` | `#221238` | deep purple-black body ink |
 | `--lav` / `--pink-tint` / `--mint-tint` / `--cream` | `#f5f2fc` / `#fdf2f8` / `#ecfdf3` / `#fff7e8` | section/card tints |
 | `--grad-hero` | radial + 118° linear, `#6d18e2 → #7d2ee2 → #3f7bfc` | hero + loader background |
-| `--grad-cta` | `#5b16d8 → #a21caf → #f23b8c` | agency strip, contact card, quote block |
+| `--grad-cta` | `#5b16d8 → #a21caf → #f23b8c` | agency panel, contact card, quote block |
 | `--grad-pill` | `#5b16d8 → #9333ea` | pill buttons, active chips |
 
 Radii: 1.9–2.4 rem for cards, 999 px pills. Shadows are purple-tinted and soft.

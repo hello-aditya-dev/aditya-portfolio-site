@@ -7,7 +7,7 @@
 | Hero headline, sub, CTAs, meta line | `index.html` | the `.hero-copy` block |
 | Hero stickers + handwritten note | `index.html` | `.sticker` spans and `.hero-note` |
 | Work cards (9) | `assets/js/main.js` | the `WORKS` array |
-| Services (4) + agency strip | `assets/js/main.js` + `index.html` | `SERVICES` array; strip copy is static HTML |
+| Services (4) + agency panel | `assets/js/main.js` + `index.html` | `SERVICES` array; agency panel (full / part-time / overflow) is static HTML |
 | Process (6 stages) | `assets/js/main.js` | the `PROCESS` array |
 | Principles + day-to-day | `assets/js/main.js` | `PRINCIPLES`, `DAYTODAY` |
 | Open-source repos (9 curated) | `assets/js/main.js` | the `REPOS` array |

@@ -29,10 +29,10 @@ Inspired by the visual identity of slice.bank.in — a vivid purple→blue gradi
 - Slice-style brand loader (short on repeat visits, hard-capped, disabled for reduced motion)
 - Staggered hero entrance: badge → headline → marker underline draw → CTAs, with floating stickers and a handwritten note
 - **Filterable work grid** — 9 live commissions in browser-frame cards (uniform 16:10 screenshots, no warp), filter by Strategy / Design / Development / Product
-- Services (4 offerings + white-label agency strip), 6-stage process with review points
+- Services (4 offerings for businesses + agency panel: full projects, part-time & white-label overflow), 6-stage process with review points
 - About section with principles, day-to-day list and a personal voice
 - Open-source archive — curated repos, **no vanity counters or fake language-percentage bars**
-- **Contact form wired to email** (FormSubmit AJAX → `work@dev-aditya.com`) with validation, loading state, success state and a graceful mailto fallback, plus copy-to-clipboard with toast
+- **Contact form wired to email** (FormSubmit AJAX → `work@dev-aditya.com`) with validation, loading state, success state and a graceful mailto fallback, plus copy-to-clipboard with toast. A working-setup selector routes enquiries: own project vs agency full-project / part-time / overflow
 - Scroll-reveal animations with per-card stagger (IntersectionObserver), fully responsive (390 px → desktop), sticky footer, accessible markup (aria labels, roles, focus rings, `prefers-reduced-motion` support)
 
 ## One-time setup: activate the contact form
