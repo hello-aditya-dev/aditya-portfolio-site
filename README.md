@@ -2,8 +2,8 @@
 
 A slice-inspired, single-page portfolio for **Aditya** — designer & developer for business websites, ecommerce and digital products (Delhi, India · working remote).
 
-> **Live site:** https://hello-aditya-dev.github.io/aditya-portfolio-site/
-> Source of record: https://www.dev-aditya.com · GitHub: https://github.com/hello-aditya-dev
+> **Live site:** https://www.dev-aditya.com · GitHub Pages: https://hello-aditya-dev.github.io/aditya-portfolio-site/
+> GitHub: https://github.com/hello-aditya-dev
 
 ---
 
@@ -12,34 +12,47 @@ A slice-inspired, single-page portfolio for **Aditya** — designer & developer 
 A dependency-free, hand-crafted static website (HTML + CSS + vanilla JS) designed for **GitHub Pages**. No build step, no framework runtime — clone it, edit content, push, live.
 
 ### Design language
-Inspired by the visual identity of slice.bank.in — a vivid purple→blue gradient world with hot-pink punches, lime accents, chunky rounded cards, pill buttons and floating 3D toys. Set in **Plus Jakarta Sans** with **JetBrains Mono** for technical labels.
+Inspired by the visual identity of slice.bank.in — a vivid purple→blue gradient world with hot-pink punches, lime accents, chunky rounded cards, pill buttons and floating glossy 3D art. Set in **Plus Jakarta Sans** with **JetBrains Mono** for technical labels and **Caveat** for the hand-drawn annotations that keep the page human.
+
+### Brand
+- `favicon.svg` / `logo-mark.svg` — the full-fledged logo: a geometric lowercase “a” (ring + stem) with a hot-pink spark, on the purple→blue gradient tile
+- `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` — raster icons
+- `assets/img/og.jpg` — 1200×630 social share card (Open Graph + Twitter)
 
 ### Imagery — real + generated
-- **Project screenshots** are captured directly from the **live websites** (bharatelectrosafe.com, ibsinfra.com, Strata, CloudSun, Saffron & Steam, Aarohan Legal, Maosaji, Tradesheet Studio, Big Boss Cafe). Two custom domains (bharatelectrosafe.com, ibsinfra.com) are geo-restricted from some networks; Bharat Electrosafe uses its official GitHub repository social card instead.
-- **Illustrations** (hero phone, lightning bolt, design tools, character, paper plane) are generative AI artwork created for this site in a consistent slice-style 3D direction.
+- **Project screenshots** are captured directly from the **live websites** at a uniform 1440×900 (16:10), so every card crops cleanly with zero warping: bharatelectrosafe.com, ibsinfra.com, Strata, CloudSun, Saffron & Steam, Aarohan Legal, Maosaji, Tradesheet Studio, Big Boss Cafe. The two custom domains are geo-restricted from some networks; they were captured via a rendering service against the real domains.
+- **Illustrations** (hero browser scene, the character portrait, desk scene, paper plane) are generative AI artwork created for this site in one consistent glossy-3D direction — purple world, hot-pink bolt, lime accents.
+- **Hand-drawn touches** — arrows, underlines and notes are inline SVG scribbles + Caveat handwriting, so the page keeps a human voice.
 
 ## Features
 
-- Pill navigation with scroll-aware blur
-- Gradient hero with marker-underlined headline + floating 3D art
-- Scrolling capability marquee (pauses on hover, disabled for reduced motion)
-- **Filterable work grid** — 9 live commissions in browser-frame cards, filter by Strategy / Design / Development / Product
+- Slice-style brand loader (short on repeat visits, hard-capped, disabled for reduced motion)
+- Staggered hero entrance: badge → headline → marker underline draw → CTAs, with floating stickers and a handwritten note
+- **Filterable work grid** — 9 live commissions in browser-frame cards (uniform 16:10 screenshots, no warp), filter by Strategy / Design / Development / Product
 - Services (4 offerings + white-label agency strip), 6-stage process with review points
-- About section with principles and day-to-day practice list
-- Open-source archive: language-mix bar + 9 curated repositories
-- Contact block with copy-to-clipboard email + toast
-- Scroll-reveal animations (IntersectionObserver), fully responsive (390 px → desktop), sticky footer, accessible markup (aria labels, roles, focus rings, `prefers-reduced-motion` support)
+- About section with principles, day-to-day list and a personal voice
+- Open-source archive — curated repos, **no vanity counters or fake language-percentage bars**
+- **Contact form wired to email** (FormSubmit AJAX → `work@dev-aditya.com`) with validation, loading state, success state and a graceful mailto fallback, plus copy-to-clipboard with toast
+- Scroll-reveal animations with per-card stagger (IntersectionObserver), fully responsive (390 px → desktop), sticky footer, accessible markup (aria labels, roles, focus rings, `prefers-reduced-motion` support)
+
+## One-time setup: activate the contact form
+
+The form posts to FormSubmit’s AJAX endpoint (`https://formsubmit.co/ajax/work@dev-aditya.com`). **The very first submission** sends an activation email to `work@dev-aditya.com` — click **Activate** in that email once, and every later submission lands in the inbox automatically. (To change the destination email, update `form.action` in `index.html` and the address in `assets/js/main.js`.)
 
 ## Repository structure
 
 ```
 .
 ├── index.html              # the whole page — all copy lives here too
-├── favicon.svg
+├── favicon.svg             # logo mark
+├── logo-mark.svg           # same mark, for reuse
+├── icon-192.png / icon-512.png / apple-touch-icon.png
+├── manifest.webmanifest
+├── robots.txt / sitemap.xml
 ├── assets/
 │   ├── css/style.css       # design system + all components
 │   ├── js/main.js          # content data arrays + interactions
-│   └── img/                # optimized JPEGs (screenshots + 3D art)
+│   └── img/                # optimized JPEGs (screenshots + 3D art + og.jpg)
 ├── docs/
 │   ├── CONTENT-GUIDE.md    # how to edit every piece of content
 │   ├── DESIGN-NOTES.md     # tokens, motion, imagery sourcing
@@ -62,11 +75,11 @@ See **docs/CONTENT-GUIDE.md** for the full walkthrough. In short:
 
 - Work cards, services, process stages, principles and repos are data arrays at the top of `assets/js/main.js`
 - Static copy (hero, about paragraphs, contact) lives in `index.html`
-- Images live in `assets/img/` — replace files, keep the names
+- Images live in `assets/img/` — replace files, keep the names (work screenshots: 1440×900, 16:10)
 
 ## Deployment
 
-GitHub Pages serves this repository from `main` / root (see docs/DEPLOYMENT.md). Every push to `main` is live within a minute or two.
+GitHub Pages serves this repository from `main` / root (see docs/DEPLOYMENT.md). Every push to `main` is live within a minute or two. `www.dev-aditya.com` mirrors this repository.
 
 ## Credits & attribution
 

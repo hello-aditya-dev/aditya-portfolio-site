@@ -1,0 +1,11 @@
+{
+  "name": "Aditya — Designer & Developer",
+  "short_name": "aditya",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#6d18e2",
+  "background_color": "#6d18e2",
+  "display": "browser"
+}

@@ -1,54 +1,66 @@
-# Content Guide
-
-Everything on the site is editable with a plain text editor. There is no build step — save, commit, push, live.
+# Content Guide — how to edit every piece of this site
 
 ## Where things live
 
 | Content | File | Notes |
 | --- | --- | --- |
-| Hero headline, sub, badges | `index.html` (hero section) | The lime "punch" words use `<span class="punch-line">…</span>` with an inline SVG underline |
-| Marquee items | `assets/js/main.js` → `MARQUEE` | Rendered twice automatically for the seamless loop |
-| Work cards (9) | `assets/js/main.js` → `WORKS` | Each entry: title, category, image, blurb, links, tags, card tint |
-| Services (4) | `assets/js/main.js` → `SERVICES` | Includes the "right fit" line and deliverable chips |
-| Agency strip copy | `index.html` (aside in services section) | |
-| Process stages (6) | `assets/js/main.js` → `PROCESS` | Each has chips + a review point |
-| About paragraphs | `index.html` (about section) | |
-| Principles + day-to-day | `assets/js/main.js` → `PRINCIPLES`, `DAYTODAY` | |
-| Language mix bar | `index.html` (lang-mix block) | Widths + colors inline |
-| Repository cards (9) | `assets/js/main.js` → `REPOS` | `live` is optional — omit the key to hide the "live" button |
-| Contact copy | `index.html` (contact section) | Email appears in 4 places — search for `work@dev-aditya.com` |
-| Footer | `index.html` (footer) | |
+| Hero headline, sub, CTAs, meta line | `index.html` | the `.hero-copy` block |
+| Hero stickers + handwritten note | `index.html` | `.sticker` spans and `.hero-note` |
+| Work cards (9) | `assets/js/main.js` | the `WORKS` array |
+| Services (4) + agency strip | `assets/js/main.js` + `index.html` | `SERVICES` array; strip copy is static HTML |
+| Process (6 stages) | `assets/js/main.js` | the `PROCESS` array |
+| Principles + day-to-day | `assets/js/main.js` | `PRINCIPLES`, `DAYTODAY` |
+| Open-source repos (9 curated) | `assets/js/main.js` | the `REPOS` array |
+| About story | `index.html` | the `.about-copy` block |
+| Contact copy + form | `index.html` | the `#contact` section |
+| Footer | `index.html` | |
 
-## Work card fields
+## Editing a work card
+
+Each entry in `WORKS`:
 
 ```js
 {
-  slug: "unique-id",
-  index: "01",                    // plate number shown on the card
-  title: "Project Title",
-  category: "Industry · Type",
-  img: "assets/img/work-*.jpg",   // screenshot in assets/img
-  alt: "describe the screenshot", // accessibility — always fill this
-  site: "displayed-in-browser-bar.example",
-  blurb: "One sentence summary.",
-  live: "https://…",              // omit if there is no live site
-  repo: "https://github.com/…",   // omit if there is no repo
-  tags: ["strategy", "design"],   // must match filter keys: all/strategy/design/development/product
-  tint: "tint-lav",               // tint-lav | tint-pink | tint-mint | tint-cream
+  index: "01",                      // shown in the meta line
+  title: "Bharat Electrosafe",
+  category: "Industrial · B2B",
+  img: "assets/img/work-bharat.jpg", // keep 1440×900 (16:10) to avoid cropping surprises
+  site: "bharatelectrosafe.com",     // shown in the fake browser bar
+  blurb: "One or two sentences of story — problem, then what you built.",
+  live: "https://…", repo: "https://github.com/…",   // repo or live may be null
+  tags: ["strategy", "design", "development"],        // matches the filter chips
+  tint: "tint-lav",                  // tint-lav | tint-pink | tint-mint | tint-cream
 }
 ```
 
-## Adding an image
+Filters show only what the cards declare — counts update themselves (they are computed from
+the array, never hard-coded numbers on the page).
 
-1. Optimize it first: ~1280 px wide JPEG (quality ≈ 80) for screenshots; ≤1000 px for illustrations.
-2. Drop it in `assets/img/` with a stable lowercase name (e.g. `work-newproject.jpg`).
-3. Reference it from the data array (`img`) or the HTML (`src`).
-4. Keep total page weight in check — the whole `assets/img` folder should stay around or below ~1 MB.
+## The contact form
 
-## Tag filters
+- Destination email: `form.action` in `index.html` (FormSubmit AJAX endpoint) and the fallback
+  text in `assets/js/main.js` (`initContactForm`).
+- Fields: name, email, company (optional), budget, message. A honeypot field `_honey` is included.
+- First submission ever triggers an activation email to the destination address — click Activate
+  once, then delivery is automatic.
+- On failure the form shows a direct-email fallback; the copy-to-clipboard button is independent.
 
-The filter chips in `index.html` carry `data-filter="all|strategy|design|development|product"`. The counts inside the chips are plain text — update them by hand when the arrays change (All 9, Strategy 3, Design 8, Development 8, Product 2 as shipped).
+## Images
 
-## Colors and type
+| File | Used for | Replace with |
+| --- | --- | --- |
+| `assets/img/work-*.jpg` | work cards | real screenshots, 1440×900, JPEG q80–85 |
+| `assets/img/hero-3d.jpg` | hero art | 16:10 glossy 3D scene (no text) |
+| `assets/img/portrait.jpg` | gh-chip avatar | square character portrait |
+| `assets/img/about-3d.jpg` | about art | 3:4 character scene |
+| `assets/img/cta-3d.jpg` | contact art | 4:3 object scene |
+| `assets/img/og.jpg` | social previews | 1200×630 brand card |
 
-All tokens live at the top of `assets/css/style.css` (see docs/DESIGN-NOTES.md for the full system).
+Keep the filenames and everything just works. Update `width`/`height` attributes if you change
+dimensions.
+
+## Copy voice
+
+Short version: talk like a person who builds things. Concrete over abstract, stories over
+feature lists, honest over inflated. No vanity counters (no repo totals, no "N live sites") —
+if a number can't be verified by clicking, it doesn't go on the page.

@@ -1,8 +1,10 @@
 /* ============================================================
-   aditya — designer & developer · interactions + content data
+   aditya — designer & developer · content data + interactions
+   Dependency-free. Everything renders from the arrays below;
+   static copy lives in index.html.
    ============================================================ */
 
-/* ---------- content ---------- */
+/* ---------- icons ---------- */
 const ICON_EXT =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>';
 const ICON_GH =
@@ -10,171 +12,180 @@ const ICON_GH =
 const ICON_CHECK =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
 
+/* ---------- work ----------
+   Every screenshot is captured from the live site at 1440×900. */
 const WORKS = [
   {
-    slug: "bharat-electrosafe", index: "01", title: "Bharat Electrosafe",
+    index: "01", title: "Bharat Electrosafe",
     category: "Industrial · B2B", img: "assets/img/work-bharat.jpg",
-    alt: "Bharat Electrosafe website card — electrical insulating mats manufacturer",
+    alt: "Bharat Electrosafe website — industrial safety products for workplaces and infrastructure",
     site: "bharatelectrosafe.com",
-    blurb: "An industrial manufacturer’s technical catalogue made legible without losing the standards serious buyers need.",
+    blurb: "An electrical-safety manufacturer whose catalogue lived in PDFs and phone calls. I built the website their buyers needed: IS standards up front, every mat findable in under a minute.",
     live: "https://bharatelectrosafe.com/", repo: "https://github.com/hello-aditya-dev/bharat-electrosafe",
     tags: ["strategy", "design", "development"], tint: "tint-lav",
   },
   {
-    slug: "ibs-infra", index: "02", title: "IBS Infra",
+    index: "02", title: "IBS Infra",
     category: "B2B Technology Services", img: "assets/img/work-ibs.jpg",
-    alt: "IBS Infra website homepage — Systems built around how your business runs",
+    alt: "IBS Infra website — systems built around how your business runs",
     site: "ibsinfra.com",
-    blurb: "Six service divisions sold through one website — reorganised into one clear, credible sales system.",
+    blurb: "Six service divisions, one company, zero clarity. I reorganised it all into a website that sells the way their engineers talk — plain, specific, credible.",
     live: "https://ibsinfra.com", repo: "https://github.com/hello-aditya-dev/IBS.com",
     tags: ["strategy", "design", "development"], tint: "tint-pink",
   },
   {
-    slug: "strata", index: "03", title: "Strata Architecture Studio",
+    index: "03", title: "Strata Architecture Studio",
     category: "Architecture", img: "assets/img/work-strata.jpg",
-    alt: "Strata Architecture Studio website — Architecture with consequence",
+    alt: "Strata Architecture Studio website — architecture with consequence",
     site: "strata.studio",
-    blurb: "A practice website that reads like the work — considered, structured, free of template noise.",
+    blurb: "Every architecture studio uses the same dense portfolio template. Strata got the opposite: a site with as much restraint as the buildings themselves.",
     live: "https://strata-architecture-studio-snowy.vercel.app/", repo: "https://github.com/hello-aditya-dev/strata-architecture-studio",
     tags: ["design", "development"], tint: "tint-mint",
   },
   {
-    slug: "cloudsun", index: "04", title: "CloudSun",
+    index: "04", title: "CloudSun",
     category: "SaaS · Operations", img: "assets/img/work-cloudsun.jpg",
-    alt: "CloudSun website — omnichannel AI front desk product",
+    alt: "CloudSun website — one operational workspace for customer conversations",
     site: "cloudsun.app",
-    blurb: "A 24-route call-centre workspace designed without losing the operator. Density and calm at once.",
+    blurb: "A call-centre workspace with live queues, agent states and escalations all demanding attention at once. The brief: density without the panic.",
     live: "https://cloudsun-crm.vercel.app/", repo: "https://github.com/hello-aditya-dev/cloudsun",
     tags: ["product", "design", "development"], tint: "tint-cream",
   },
   {
-    slug: "saffron-and-steam", index: "05", title: "Saffron & Steam",
+    index: "05", title: "Saffron & Steam",
     category: "Hospitality", img: "assets/img/work-saffron.jpg",
-    alt: "Saffron and Steam website — hospitality experience design study",
+    alt: "Saffron and Steam website — brunch that knows how to take its time",
     site: "saffronandsteam.in",
-    blurb: "A hospitality concept that sells the feeling of being there — not a menu with photographs.",
+    blurb: "A Delhi garden café that sells slow mornings and golden-hour evenings. The site sells the feeling — the menu is almost a side note.",
     live: "https://saffron-steam-experience-wheat.vercel.app/", repo: "https://github.com/hello-aditya-dev/saffron-steam-experience",
     tags: ["design", "development"], tint: "tint-pink",
   },
   {
-    slug: "aarohan-legal", index: "06", title: "Aarohan Legal",
+    index: "06", title: "Aarohan Legal",
     category: "Legal Services", img: "assets/img/work-aarohan.jpg",
-    alt: "Aarohan Legal website — law firm credibility through structure",
+    alt: "Aarohan Legal website — Indian law, considered with clarity",
     site: "aarohan.legal",
-    blurb: "Credibility built without the marketing tactics a law firm is not allowed to use.",
+    blurb: "Law firms can't advertise — bar rules say so. Credibility has to come from structure, not marketing tricks. That constraint made the design better.",
     live: "https://aarohan-legal-six.vercel.app/", repo: "https://github.com/hello-aditya-dev/aarohan-legal",
     tags: ["strategy", "design", "development"], tint: "tint-lav",
   },
   {
-    slug: "maosaji", index: "07", title: "Maosaji",
+    index: "07", title: "Maosaji",
     category: "Hospitality Platform", img: "assets/img/work-maosaji.jpg",
-    alt: "Maosaji restaurant platform website",
+    alt: "Maosaji restaurant platform website — a Bilaspur favourite, served every day",
     site: "maosaji.in",
-    blurb: "A cinematic customer site plus a working admin demo for a restaurant in Bilaspur.",
+    blurb: "A Bilaspur favourite, decades of regulars, and a website that finally matches the thali. Cinematic front, a working admin room behind it.",
     live: "https://maosaji-restaurant-platform.vercel.app", repo: "https://github.com/hello-aditya-dev/maosaji-restaurant-platform",
     tags: ["design", "development"], tint: "tint-cream",
   },
   {
-    slug: "tradesheet", index: "08", title: "Tradesheet Studio",
+    index: "08", title: "Tradesheet Studio",
     category: "Commerce Platform", img: "assets/img/work-tradesheet.jpg",
-    alt: "Tradesheet Studio website — wholesale commerce plugin",
+    alt: "TradeSheet Studio website — the wholesale catalog that becomes an order",
     site: "tradesheet.studio",
-    blurb: "WooCommerce wholesale plugin: versioned DealPacket quotes, price books and a buyer portal.",
+    blurb: "Wholesale quotes die in spreadsheets. This WooCommerce plugin turns a price list into a versioned DealPacket your buyer can actually order from.",
     live: "https://hello-aditya-dev.github.io/tradesheet-studio/", repo: "https://github.com/hello-aditya-dev/tradesheet-studio",
     tags: ["product", "development"], tint: "tint-mint",
   },
   {
-    slug: "big-boss-cafe", index: "09", title: "Big Boss Cafe",
+    index: "09", title: "Big Boss Cafe",
     category: "Design Study", img: "assets/img/work-bigboss.jpg",
-    alt: "Big Boss Cafe website concept — independent design study",
+    alt: "Big Boss Cafe website concept — chai at ten rupees, atmosphere first",
     site: "bigbosscafe.in",
-    blurb: "An independent design study for a cafe in Koni, Bilaspur — atmosphere first, menu second.",
+    blurb: "Chai at ₹10, plastic chairs, right opposite the engineering college. An independent study in atmosphere-first design for a real student canteen.",
     live: "https://hello-aditya-dev.github.io/big-boss-cafe-website/", repo: "https://github.com/hello-aditya-dev/big-boss-cafe-website",
     tags: ["design"], tint: "tint-lav",
   },
 ];
 
+/* ---------- services ---------- */
 const SERVICES = [
   {
     num: "01", tint: "tint-lav", title: "Corporate Website Design & Development",
-    desc: "A complete corporate website built around what your organisation offers and what your audience needs to understand. Structure first, then a clear interface and a production-ready frontend.",
+    desc: "A complete website built around what your organisation offers and what your audience needs to understand. Structure first, then a clear interface, then production-ready code.",
     fit: "Organisations whose services are hard to explain in one sentence — multiple divisions, technical buyers, trust-first audiences.",
     items: ["Information architecture", "Homepage + core service pages", "Design system", "Responsive frontend", "Technical SEO basics", "Deployment & handover"],
   },
   {
     num: "02", tint: "tint-pink", title: "Website Redesign & Modernisation",
-    desc: "A focused rebuild of an existing website that no longer reflects the business. Keep what works, resolve the structural problems, modernise without discarding credibility.",
-    fit: "Companies with SEO equity but a slow, dated, hard-to-navigate site on a painful stack.",
+    desc: "A focused rebuild of a website that no longer reflects the business. Keep the SEO equity and the credibility, lose the slow stack and the 2014 layout.",
+    fit: "Companies with real search traffic but a slow, dated, hard-to-navigate site they're quietly embarrassed by.",
     items: ["Structure & content review", "Reworked navigation", "New visual direction", "Performance & accessibility", "Content migration", "Staged launch + redirects"],
   },
   {
     num: "03", tint: "tint-mint", title: "B2B Landing Pages & Lead Generation",
-    desc: "Campaign and service landing pages designed to explain a specific offer and turn qualified visitors into enquiries. One page, one job, a form built to be measured.",
-    fit: "Teams running a specific campaign — a new service launch, an industry vertical, a paid-search destination.",
+    desc: "Landing pages built to explain one offer and turn the right visitors into enquiries. One page, one job, a form that's actually worth measuring.",
+    fit: "Teams running a specific push — a new service launch, an industry vertical, a paid-search destination.",
     items: ["Message & offer structure", "Conversion-focused layout", "Enquiry form with validation", "Reusable sections", "Analytics-ready events", "Deployment"],
   },
   {
     num: "04", tint: "tint-cream", title: "Frontend Development",
-    desc: "Frontend implementation for teams that already have a design or an existing product. Accessible, maintainable interfaces — faithful to the approved direction.",
-    fit: "Product teams with design coverage but needing engineering capacity — dashboards, web apps, component libraries.",
+    desc: "Implementation for teams that already have a design or a live product. Accessible, maintainable interfaces — faithful to the approved direction, down to the pixel.",
+    fit: "Product teams with design coverage but no engineering hours to spare — dashboards, web apps, component libraries.",
     items: ["Pixel-faithful Figma build", "Component system", "Responsive breakpoints", "Accessibility pass", "Performance tuning", "Documented handover"],
   },
 ];
 
+/* ---------- process ---------- */
 const PROCESS = [
-  { num: "01", cls: "sn-purple", title: "Discovery & Scope", desc: "Clarify what the organisation offers, who the website is for and what action it should make easier. An agreed scope before any design work begins.", chips: ["Discovery summary", "Scope document", "Plan & milestones"], review: "Scope sign-off" },
-  { num: "02", cls: "sn-pink", title: "Structure & Direction", desc: "Map the information architecture and page structure, then agree the visual direction. Structure right early keeps everything else predictable.", chips: ["Sitemap", "Wireframes", "Visual direction"], review: "Direction approved" },
-  { num: "03", cls: "sn-lime", title: "Design & Development", desc: "Design and frontend run together. Pages are built on a shared staging site so you review real screens, not static mockups.", chips: ["Staging build", "Design tokens", "Responsive behaviour"], review: "Page approvals" },
-  { num: "04", cls: "sn-purple", title: "Review & Refinement", desc: "Refine copy, spacing, responsive behaviour and interaction. Decisions stay documented and easy to follow.", chips: ["Refined pages", "Decision log", "QA checks"], review: "Launch approval" },
-  { num: "05", cls: "sn-pink", title: "Testing & Launch", desc: "Performance, accessibility, responsive behaviour, links and metadata — checked, then deployed to production.", chips: ["QA report", "Production deploy", "robots + sitemap"], review: "Live on production" },
-  { num: "06", cls: "sn-lime", title: "Handover & Support", desc: "Organised code, deployment details and a clear handover, with a defined support period after launch.", chips: ["Code + docs", "Deployment notes", "Support period"], review: "Handover sign-off" },
+  { num: "01", cls: "sn-purple", title: "Discovery & Scope", desc: "We talk about the business, the audience and the one action the website should make easier. You get a written scope before any design starts — so there are no surprise invoices later.", chips: ["Discovery summary", "Scope document", "Plan & milestones"], review: "Scope sign-off" },
+  { num: "02", cls: "sn-pink", title: "Structure & Direction", desc: "I map the pages, the navigation and the content flow, then show you the visual direction. Getting the skeleton right early is what keeps the rest of the project calm.", chips: ["Sitemap", "Wireframes", "Visual direction"], review: "Direction approved" },
+  { num: "03", cls: "sn-lime", title: "Design & Development", desc: "Design and build run together on a staging site you can open any time. You review real screens in a real browser — not static pictures of screens.", chips: ["Staging build", "Design tokens", "Responsive behaviour"], review: "Page approvals" },
+  { num: "04", cls: "sn-purple", title: "Review & Refinement", desc: "We tighten copy, spacing, responsive behaviour and the small interactions that make a site feel finished. Every decision is logged so nothing gets lost.", chips: ["Refined pages", "Decision log", "QA checks"], review: "Launch approval" },
+  { num: "05", cls: "sn-pink", title: "Testing & Launch", desc: "Performance, accessibility, broken links, metadata — checked properly, then deployed. I stay up watching the logs on launch night so you don't have to.", chips: ["QA report", "Production deploy", "robots + sitemap"], review: "Live on production" },
+  { num: "06", cls: "sn-lime", title: "Handover & Support", desc: "You get the organised code, the docs and the passwords. Then a defined support period, because the week after launch is when real questions show up.", chips: ["Code + docs", "Deployment notes", "Support period"], review: "Handover sign-off" },
 ];
 
+/* ---------- principles ---------- */
 const PRINCIPLES = [
-  { num: "I", title: "Structure before decoration", text: "Information architecture and page hierarchy come first, so the website communicates before a visitor reads a single line." },
-  { num: "II", title: "Design that carries intent", text: "Layout, typography, spacing and motion establish credibility and guide attention — never to decorate." },
-  { num: "III", title: "Production-ready frontend", text: "Accessible, responsive, maintainable code — faithful to the direction we agreed." },
-  { num: "IV", title: "Careful delivery", text: "Performance, accessibility and technical SEO checked before launch, followed by an organised handover." },
+  { num: "I", title: "Structure before decoration", text: "If the information architecture is wrong, no font can save it. We get the skeleton right first, then make it beautiful." },
+  { num: "II", title: "Design with a job", text: "Every colour, every space, every pixel of motion exists to guide attention or build trust. If it doesn't, it goes." },
+  { num: "III", title: "Code like it's going live — because it is", text: "Accessible, responsive, fast. “It works on my laptop” is not a launch state." },
+  { num: "IV", title: "Handover, not hostage", text: "You get the code, the docs and the passwords. If you never need me again, I did it right." },
 ];
 
+/* ---------- day-to-day ---------- */
 const DAYTODAY = ["Information architecture", "UI/UX design", "Corporate website design", "Frontend development", "Responsive systems", "Design systems", "Motion and interaction", "Performance optimisation", "Accessibility", "Deployment and handover"];
 
+/* ---------- open source archive ---------- */
 const REPOS = [
   { name: "paperu", domain: "Desktop systems", lang: "Rust", desc: "A local-first Windows workspace for everyday file work. Your files. Your computer.", url: "https://github.com/hello-aditya-dev/paperu", live: null },
   { name: "Numeris", domain: "Scientific software", lang: "Rust", desc: "Professional statistical software. Built locally. Computed deterministically. Reproducible by design.", url: "https://github.com/hello-aditya-dev/Numeris", live: null },
   { name: "scrapekit", domain: "Open-source tooling", lang: "TypeScript", desc: "Extract useful data from public websites — responsibly, reliably, without the boilerplate. Node.js + TypeScript CLI and library.", url: "https://github.com/hello-aditya-dev/scrapekit", live: null },
-  { name: "LandingSentinel", domain: "Platform", lang: "TypeScript", desc: "White-label paid-media landing-page preflight — scans every destination, finds tracking and attribution issues with evidence.", url: "https://github.com/hello-aditya-dev/LandingSentinel", live: "https://landingsentinel.vercel.app" },
+  { name: "LandingSentinel", domain: "Platform", lang: "TypeScript", desc: "White-label paid-media landing-page preflight — scans every destination and finds tracking issues with evidence.", url: "https://github.com/hello-aditya-dev/LandingSentinel", live: "https://landingsentinel.vercel.app" },
   { name: "cloudsun", domain: "AI product", lang: "TypeScript", desc: "Omnichannel AI front desk and shared client inbox — calls, email, WhatsApp, chat and scheduling.", url: "https://github.com/hello-aditya-dev/cloudsun", live: "https://cloudsun-aditya.vercel.app" },
   { name: "aurel-commerce", domain: "Commerce concept", lang: "TypeScript", desc: "AUREL — a premium fictional DTC skincare commerce concept, engineered as a flagship ecommerce demonstration.", url: "https://github.com/hello-aditya-dev/aurel-commerce", live: null },
-  { name: "margin-form", domain: "Editorial concept", lang: "TypeScript", desc: "MARGIN / FORM — an editorial education business (courses, products, membership, journal) for independent creatives.", url: "https://github.com/hello-aditya-dev/margin-form", live: null },
+  { name: "margin-form", domain: "Editorial concept", lang: "TypeScript", desc: "MARGIN / FORM — an editorial education business for independent creatives: courses, products, membership, journal.", url: "https://github.com/hello-aditya-dev/margin-form", live: null },
   { name: "susu-contracts", domain: "Blockchain", lang: "Rust", desc: "Soroban smart contracts for Susu Protocol — non-custodial rotating savings on Stellar.", url: "https://github.com/hello-aditya-dev/susu-contracts", live: null },
   { name: "richie", domain: "Mobile", lang: "Kotlin", desc: "A Kotlin Android project — the mobile wing of the practice.", url: "https://github.com/hello-aditya-dev/richie", live: null },
 ];
 
+/* ---------- marquee ---------- */
 const MARQUEE = ["corporate websites", "ecommerce", "design systems", "frontend development", "b2b landing pages", "ui/ux design", "information architecture", "performance"];
 
-/* ---------- renderers ---------- */
+/* ============================================================
+   renderers
+   ============================================================ */
 function renderMarquee() {
   const track = document.getElementById("marquee-track");
   if (!track) return;
-  const one = MARQUEE.map(
-    (t) => `<span>${t}<span class="sq"></span></span>`
-  ).join("");
-  track.innerHTML = one + one; // duplicated for a seamless -50% loop
+  const one = MARQUEE.map((t) => `<span>${t}<i class="sq"></i></span>`).join("");
+  track.innerHTML = one + one; // duplicated for the seamless -50% loop
 }
 
 function renderWorks() {
   const grid = document.getElementById("work-grid");
   if (!grid) return;
-  grid.innerHTML = WORKS.map(
-    (w) => `
-    <article class="work-card reveal ${w.tint}" data-tags="${w.tags.join(" ")}">
+  grid.innerHTML = WORKS.map((w, i) => `
+    <article class="work-card reveal ${w.tint}" data-tags="${w.tags.join(" ")}" style="--rd:${(i % 3) * 0.08}s">
       <a class="browser" href="${w.live ?? w.repo}" target="_blank" rel="noopener noreferrer" aria-label="Open the live ${w.title} website in a new tab">
         <div class="browser-bar">
           <span class="browser-dot d-red"></span><span class="browser-dot d-yellow"></span><span class="browser-dot d-green"></span>
           <span class="browser-url">${w.site}</span>
         </div>
-        <img class="browser-img" src="${w.img}" alt="${w.alt}" loading="lazy" width="1280" height="800" />
+        <div class="browser-frame">
+          <img class="browser-img" src="${w.img}" alt="${w.alt}" loading="lazy" width="1440" height="900" decoding="async" />
+        </div>
       </a>
       <div class="work-meta">
         <div>
@@ -187,31 +198,27 @@ function renderWorks() {
           ${w.repo ? `<a class="icon-btn ghost" href="${w.repo}" target="_blank" rel="noopener noreferrer" aria-label="${w.title} source code on GitHub">${ICON_GH}</a>` : ""}
         </div>
       </div>
-    </article>`
-  ).join("");
+    </article>`).join("");
 }
 
 function renderServices() {
   const grid = document.getElementById("services-grid");
   if (!grid) return;
-  grid.innerHTML = SERVICES.map(
-    (s) => `
-    <article class="service-card reveal ${s.tint}">
+  grid.innerHTML = SERVICES.map((s, i) => `
+    <article class="service-card reveal ${s.tint}" style="--rd:${(i % 2) * 0.08}s">
       <span class="service-num">${s.num}</span>
       <h3>${s.title}</h3>
       <p class="desc">${s.desc}</p>
       <p class="fit-box"><span class="fit-label">right fit</span>${s.fit}</p>
       <div class="chip-row">${s.items.map((d) => `<span class="d-chip">${ICON_CHECK}${d}</span>`).join("")}</div>
-    </article>`
-  ).join("");
+    </article>`).join("");
 }
 
 function renderProcess() {
   const grid = document.getElementById("process-grid");
   if (!grid) return;
-  grid.innerHTML = PROCESS.map(
-    (p) => `
-    <li class="step-card reveal">
+  grid.innerHTML = PROCESS.map((p, i) => `
+    <li class="step-card reveal" style="--rd:${(i % 3) * 0.08}s">
       <div class="step-head">
         <span class="step-num ${p.cls}">${p.num}</span>
         <h3>${p.title}</h3>
@@ -219,16 +226,16 @@ function renderProcess() {
       <p>${p.desc}</p>
       <div class="step-chips">${p.chips.map((c) => `<span>${c}</span>`).join("")}</div>
       <p class="step-review">${ICON_CHECK} review: ${p.review}</p>
-    </li>`
-  ).join("");
+    </li>`).join("");
 }
 
 function renderAbout() {
   const pg = document.getElementById("principles-grid");
   if (pg) {
-    pg.innerHTML = PRINCIPLES.map(
-      (p) => `<div class="principle"><p class="num">${p.num}</p><h3>${p.title}</h3><p>${p.text}</p></div>`
-    ).join("");
+    pg.innerHTML = PRINCIPLES.map((p, i) => `
+      <div class="principle" style="--rd:${(i % 2) * 0.06}s">
+        <p class="num">${p.num}</p><h3>${p.title}</h3><p>${p.text}</p>
+      </div>`).join("");
   }
   const dd = document.getElementById("daytoday");
   if (dd) dd.innerHTML = DAYTODAY.map((s) => `<span>${s}</span>`).join("");
@@ -237,9 +244,8 @@ function renderAbout() {
 function renderRepos() {
   const grid = document.getElementById("repo-grid");
   if (!grid) return;
-  grid.innerHTML = REPOS.map(
-    (r) => `
-    <article class="repo-card reveal">
+  grid.innerHTML = REPOS.map((r, i) => `
+    <article class="repo-card reveal" style="--rd:${(i % 3) * 0.08}s">
       <div class="repo-top">
         <h3 class="repo-name">${r.name}</h3>
         <svg class="repo-star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
@@ -251,54 +257,39 @@ function renderRepos() {
         <a class="repo-btn dark" href="${r.url}" target="_blank" rel="noopener noreferrer" aria-label="${r.name} on GitHub">${ICON_GH}code</a>
         ${r.live ? `<a class="repo-btn limey" href="${r.live}" target="_blank" rel="noopener noreferrer" aria-label="${r.name} live demo">live${ICON_EXT}</a>` : ""}
       </div>
-    </article>`
-  ).join("");
+    </article>`).join("");
 }
 
-/* ---------- interactions ---------- */
-function initFilters() {
-  const chips = document.querySelectorAll(".filters .chip");
-  if (!chips.length) return;
-  chips.forEach((chip) => {
-    chip.addEventListener("click", () => {
-      const f = chip.dataset.filter;
-      chips.forEach((c) => {
-        const active = c === chip;
-        c.classList.toggle("active", active);
-        c.setAttribute("aria-pressed", String(active));
-      });
-      document.querySelectorAll("#work-grid .work-card").forEach((card) => {
-        const tags = (card.dataset.tags || "").split(" ");
-        const show = f === "all" || tags.includes(f);
-        card.classList.toggle("hidden", !show);
-        if (show) {
-          card.classList.add("reveal", "in");
-        }
-      });
-    });
-  });
-}
+/* ============================================================
+   interactions
+   ============================================================ */
 
-function initCopyEmail() {
-  const btn = document.getElementById("copy-email");
-  const toast = document.getElementById("toast");
-  if (!btn || !toast) return;
-  let toastTimer = null;
-  const showToast = (msg) => {
-    toast.textContent = msg;
-    toast.classList.add("show");
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
-  };
-  btn.addEventListener("click", async () => {
-    const email = "work@dev-aditya.com";
-    try {
-      await navigator.clipboard.writeText(email);
-      showToast("Email copied — work@dev-aditya.com");
-    } catch {
-      showToast("The address is work@dev-aditya.com — select and copy it manually.");
-    }
+/* loader — brief brand moment; shorter on repeat visits, skipped for reduced motion */
+function initLoader() {
+  const loader = document.getElementById("loader");
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!loader || reduced) {
+    if (loader) loader.remove();
+    return;
+  }
+  document.body.classList.add("loading");
+  const seen = sessionStorage.getItem("seen-loader");
+  const wait = seen ? 500 : 1150;
+  window.addEventListener("load", () => {
+    setTimeout(() => {
+      loader.classList.add("done");
+      document.body.classList.remove("loading");
+      sessionStorage.setItem("seen-loader", "1");
+      setTimeout(() => loader.remove(), 600);
+    }, wait);
   });
+  // hard cap so nobody ever stares at a loader
+  setTimeout(() => {
+    loader.classList.add("done");
+    document.body.classList.remove("loading");
+    sessionStorage.setItem("seen-loader", "1");
+    setTimeout(() => loader.remove(), 600);
+  }, 3000);
 }
 
 function initNavScroll() {
@@ -330,15 +321,118 @@ function initReveal() {
   els.forEach((el) => io.observe(el));
 }
 
+function initFilters() {
+  const chips = document.querySelectorAll(".filters .chip");
+  if (!chips.length) return;
+  chips.forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const f = chip.dataset.filter;
+      chips.forEach((c) => {
+        const active = c === chip;
+        c.classList.toggle("active", active);
+        c.setAttribute("aria-pressed", String(active));
+      });
+      document.querySelectorAll("#work-grid .work-card").forEach((card) => {
+        const tags = (card.dataset.tags || "").split(" ");
+        const show = f === "all" || tags.includes(f);
+        card.classList.toggle("hidden", !show);
+        if (show) {
+          card.classList.add("in");
+          card.style.animation = "none";
+          card.offsetHeight; // reflow to restart the reveal transition
+          card.style.animation = "";
+        }
+      });
+    });
+  });
+}
+
+function showToast(toast, msg) {
+  toast.textContent = msg;
+  toast.classList.add("show");
+  clearTimeout(showToast._t);
+  showToast._t = setTimeout(() => toast.classList.remove("show"), 2600);
+}
+
+function initCopyEmail() {
+  const btn = document.getElementById("copy-email");
+  const toast = document.getElementById("toast");
+  if (!btn || !toast) return;
+  btn.addEventListener("click", async () => {
+    const email = "work@dev-aditya.com";
+    try {
+      await navigator.clipboard.writeText(email);
+      showToast(toast, "Email copied — work@dev-aditya.com");
+    } catch {
+      showToast(toast, "The address is work@dev-aditya.com — copy it from the footer.");
+    }
+  });
+}
+
+/* contact form — posts straight to the inbox via FormSubmit's AJAX endpoint.
+   First-ever submission sends an activation email to work@dev-aditya.com
+   (one click by the site owner), after which deliveries are automatic. */
+function initContactForm() {
+  const form = document.getElementById("contact-form");
+  const status = document.getElementById("form-status");
+  const btn = document.getElementById("cf-submit");
+  if (!form || !status || !btn) return;
+
+  const setStatus = (msg, isError = false) => {
+    status.textContent = msg;
+    status.classList.toggle("error", isError);
+  };
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    if (!data.get("name") || !data.get("email") || !data.get("message")) {
+      setStatus("Name, email and a few sentences about the project — that's all I need.", true);
+      return;
+    }
+    btn.classList.add("loading");
+    btn.disabled = true;
+    setStatus("");
+    try {
+      const res = await fetch(form.action, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(Object.fromEntries(data.entries())),
+      });
+      const out = await res.json();
+      if (res.ok && (out.success === "true" || out.success === true)) {
+        btn.classList.remove("loading");
+        form.querySelectorAll("input, select, textarea, button").forEach((el) => { el.disabled = true; });
+        btn.querySelector(".btn-label").textContent = "Sent — talk soon";
+        setStatus("Sent — it's in my inbox. I'll reply within a day, usually faster.");
+        showToastInit("Message sent. Talk soon.");
+      } else {
+        throw new Error("send failed");
+      }
+    } catch {
+      btn.classList.remove("loading");
+      btn.disabled = false;
+      setStatus("The form couldn't reach my inbox. Email me directly: work@dev-aditya.com", true);
+    }
+  });
+
+  function showToastInit(msg) {
+    const toast = document.getElementById("toast");
+    if (toast) showToast(toast, msg);
+  }
+}
+
 /* ---------- boot ---------- */
 document.getElementById("year").textContent = String(new Date().getFullYear());
+initLoader();
 renderMarquee();
 renderWorks();
 renderServices();
 renderProcess();
 renderAbout();
 renderRepos();
-initFilters();
-initCopyEmail();
 initNavScroll();
 initReveal();
+initFilters();
+initCopyEmail();
+initContactForm();

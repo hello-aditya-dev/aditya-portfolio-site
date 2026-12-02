@@ -3,35 +3,67 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>aditya — designer &amp; developer for business websites</title>
-  <meta name="description" content="Corporate websites, ecommerce and digital products built around what the business needs people to understand, trust and do. Independent practice of Aditya — Delhi, India, working remote." />
+  <title>Aditya — Designer &amp; Developer for Business Websites</title>
+  <meta name="description" content="I turn 'we do a lot of things' into websites people understand in seconds and trust in minutes. Corporate sites, ecommerce and digital products — designed and built end-to-end by one person in Delhi, India." />
   <meta name="author" content="Aditya" />
-  <meta property="og:title" content="aditya — designer & developer" />
-  <meta property="og:description" content="Websites that make complicated businesses easy to trust — and easy to choose." />
+  <meta name="theme-color" content="#6d18e2" />
+
+  <!-- Open Graph / social sharing -->
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="assets/img/hero-3d.jpg" />
+  <meta property="og:url" content="https://www.dev-aditya.com/" />
+  <meta property="og:site_name" content="aditya" />
+  <meta property="og:title" content="Aditya — Designer & Developer for Business Websites" />
+  <meta property="og:description" content="Your business is complicated. Your website doesn't have to be. Real work, live sites — designed and built by one person in Delhi, India." />
+  <meta property="og:image" content="https://www.dev-aditya.com/assets/img/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Aditya — designer and developer. Your business is complicated, your website doesn't have to be." />
+  <meta property="og:locale" content="en_IN" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aditya — Designer & Developer for Business Websites" />
+  <meta name="twitter:description" content="Your business is complicated. Your website doesn't have to be. Real work, live sites — from Delhi, India." />
+  <meta name="twitter:image" content="https://www.dev-aditya.com/assets/img/og.jpg" />
+
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/img/hero-3d.jpg" fetchpriority="high" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
 
-  <a href="#main" class="sr-only" style="position:absolute;left:-9999px;">Skip to content</a>
+  <!-- ================= LOADER ================= -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-mark">
+        <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b3df6"/><stop offset="1" stop-color="#5ea0ff"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#lg)"/><circle cx="27" cy="36" r="12.5" fill="none" stroke="#fff" stroke-width="9"/><line x1="42.5" y1="21.5" x2="42.5" y2="49" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M50 5 L52.8 11.2 L59 14 L52.8 16.8 L50 23 L47.2 16.8 L41 14 L47.2 11.2 Z" fill="#f23b8c"/></svg>
+        <i class="loader-ring" aria-hidden="true"></i>
+      </span>
+      <p class="loader-word">aditya<span class="dot" aria-hidden="true"></span></p>
+      <p class="loader-note">warming up the pixels…</p>
+    </div>
+  </div>
+
+  <a href="#main" class="sr-only">Skip to content</a>
 
   <!-- ================= NAV ================= -->
   <div class="nav-shell">
     <nav class="nav" id="nav" aria-label="Primary">
-      <a href="#top" class="wordmark" aria-label="aditya — back to top">aditya<span class="dot" aria-hidden="true"></span></a>
+      <a href="#top" class="wordmark" aria-label="aditya — back to top">
+        <svg class="mark" viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><rect width="64" height="64" rx="18" fill="url(#lg)"/><circle cx="27" cy="36" r="12.5" fill="none" stroke="#fff" stroke-width="9"/><line x1="42.5" y1="21.5" x2="42.5" y2="49" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M50 5 L52.8 11.2 L59 14 L52.8 16.8 L50 23 L47.2 16.8 L41 14 L47.2 11.2 Z" fill="#f23b8c"/><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d18e2"/><stop offset="1" stop-color="#3f7bfc"/></linearGradient></defs></svg>
+        <span>aditya</span><i class="dot" aria-hidden="true"></i>
+      </a>
       <div class="nav-links">
         <a href="#work">Work</a>
         <a href="#services">Services</a>
         <a href="#process">Process</a>
         <a href="#about">About</a>
         <a href="#open-source">Open Source</a>
-        <a href="#contact">Contact</a>
       </div>
       <a href="#contact" class="btn-pill">Start a project
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
@@ -47,37 +79,50 @@
       <div class="blob blob-b" aria-hidden="true"></div>
 
       <div class="wrap hero-grid">
-        <div>
-          <p class="badge"><span class="spark" aria-hidden="true">✦</span> Aditya · independent design &amp; frontend practice · Delhi, India</p>
+        <div class="hero-copy">
+          <p class="badge rise" style="--d:.05s"><span class="spark" aria-hidden="true">✦</span> Aditya · independent designer &amp; developer · Delhi, India</p>
 
-          <h1>Websites that make complicated businesses
-            <span class="punch-line">easy to trust<svg viewBox="0 0 200 12" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C40 3 120 2 197 7" stroke="#f23b8c" stroke-width="6" stroke-linecap="round"/></svg></span>
-            — and
-            <span class="punch-line">easy to choose<svg viewBox="0 0 200 12" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C40 3 120 2 197 7" stroke="#f23b8c" stroke-width="6" stroke-linecap="round"/></svg></span>.
+          <h1>
+            <span class="line rise" style="--d:.12s">Your business is</span>
+            <span class="line rise" style="--d:.20s">complicated. Your website</span>
+            <span class="line rise punch-line" style="--d:.28s">doesn't have to be.
+              <svg class="marker" viewBox="0 0 320 14" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10C60 4 180 2 316 8" stroke="#a3e635" stroke-width="7" stroke-linecap="round"/></svg>
+            </span>
           </h1>
 
-          <p class="hero-sub">Designer &amp; Developer for business websites, ecommerce and digital products. Designer’s eye. Developer’s hands. Business outcomes in the middle.</p>
+          <p class="hero-sub rise" style="--d:.36s">I turn “we do a lot of things” into websites people understand in seconds, trust in minutes, and remember after they leave. Designed and built by one person — me — with no agency layers in between.</p>
 
-          <div class="hero-ctas">
+          <div class="hero-ctas rise" style="--d:.44s">
             <a href="#work" class="btn-white">See the work <span class="chev" aria-hidden="true">↓</span></a>
             <a href="#contact" class="btn-ghost">Start a project
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
             </a>
-            <p class="hero-meta">9 live websites · 62 public repos · reply within 1–2 business days</p>
           </div>
+
+          <p class="hero-meta rise" style="--d:.52s">
+            <span class="m-item"><i class="m-dot" aria-hidden="true"></i> replies within a day</span>
+            <span class="m-item"><i class="m-dot pink" aria-hidden="true"></i> you talk to the person who builds it</span>
+            <span class="m-item"><i class="m-dot lime" aria-hidden="true"></i> Delhi time (IST)</span>
+          </p>
         </div>
 
-        <div class="hero-art">
+        <div class="hero-art rise" style="--d:.30s">
           <div class="float">
-            <img class="main" src="assets/img/hero-3d.jpg" width="1200" height="686" alt="Playful 3D illustration: a smartphone with a pink card, coins, a lightning bolt and a green squiggle" />
+            <img class="main" src="assets/img/hero-3d.jpg" width="1344" height="768" fetchpriority="high" alt="Glossy 3D illustration: a website being assembled inside a browser window with a pink lightning bolt, cursor and floating UI cards" />
           </div>
+          <span class="sticker st-1">designer's eye</span>
+          <span class="sticker st-2">developer's hands</span>
+          <span class="sticker st-3 alt">Delhi → world</span>
+          <p class="hero-note" aria-hidden="true">
+            every project here is live — go poke around
+            <svg viewBox="0 0 90 70" fill="none" aria-hidden="true"><path d="M84 4C62 30 44 44 10 52" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M22 40 8 53l19 5" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </p>
         </div>
       </div>
 
       <div class="marquee" aria-hidden="true">
         <div class="marquee-track" id="marquee-track"></div>
       </div>
-      <p style="position:absolute;left:-9999px;">Corporate websites, ecommerce, design systems, frontend development, B2B landing pages, UI/UX design, information architecture, performance.</p>
     </section>
 
     <!-- ================= WORK ================= -->
@@ -86,15 +131,15 @@
         <div class="head-row reveal">
           <div>
             <p class="eyebrow">selected work</p>
-            <h2 class="h2">Real businesses.<br /><span class="accent">Live websites.</span></h2>
-            <p class="section-intro">Every project below is real and shipped. The screenshots are taken from the live sites — click any card to walk in yourself.</p>
+            <h2 class="h2">Real businesses.<br /><span class="accent">Live websites.</span><br />Zero mockups.</h2>
+            <p class="section-intro">Every screenshot below was taken from the actual website — not a Figma frame, not a “concept”. Click any card and walk in yourself.</p>
           </div>
           <div class="filters" role="group" aria-label="Filter work by discipline">
-            <button class="chip active" data-filter="all" aria-pressed="true">All <span class="count">9</span></button>
-            <button class="chip" data-filter="strategy" aria-pressed="false">Strategy <span class="count">3</span></button>
-            <button class="chip" data-filter="design" aria-pressed="false">Design <span class="count">8</span></button>
-            <button class="chip" data-filter="development" aria-pressed="false">Development <span class="count">8</span></button>
-            <button class="chip" data-filter="product" aria-pressed="false">Product <span class="count">2</span></button>
+            <button class="chip active" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" data-filter="strategy" aria-pressed="false">Strategy</button>
+            <button class="chip" data-filter="design" aria-pressed="false">Design</button>
+            <button class="chip" data-filter="development" aria-pressed="false">Development</button>
+            <button class="chip" data-filter="product" aria-pressed="false">Product</button>
           </div>
         </div>
 
@@ -109,15 +154,15 @@
           <div>
             <p class="eyebrow" style="background:#fff;">services</p>
             <h2 class="h2">Four ways to<br /><span class="accent-pink">work together.</span></h2>
+            <p class="section-intro">No mystery packages, no “growth engines”. Pick the shape of help you need — or write to me and I'll tell you honestly if I'm not the right fit.</p>
           </div>
-          <img src="assets/img/tools-3d.jpg" width="640" height="366" alt="3D illustration of design tools: a browser window, pencil and palette" loading="lazy" style="width:14rem;border-radius:1.8rem;border:4px solid #fff;box-shadow:0 24px 50px -20px rgba(91,22,216,0.4);" />
         </div>
         <div class="services-grid" id="services-grid"></div>
         <aside class="agency-strip reveal" aria-label="White-label work for agencies">
           <div style="max-width:36rem;">
             <p class="agency-tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg> for agencies</p>
             <h3>White-label frontend for agency overflow</h3>
-            <p class="lead">You design. I build — under your brand, in your stack, against your design system.</p>
+            <p class="lead">You design. I build — under your brand, in your stack, against your design system. Your client never knows I exist.</p>
           </div>
           <ul class="agency-points">
             <li><span class="pt" aria-hidden="true">✓</span> The client relationship stays entirely with the agency</li>
@@ -133,13 +178,13 @@
       <div class="wrap section">
         <div class="reveal">
           <p class="eyebrow">process</p>
-          <h2 class="h2" style="max-width:44rem;">A clear, predictable path <span class="accent">from brief to launch.</span></h2>
-          <p class="section-intro">Six stages, each ending with an explicit review point — no silent hand-offs.</p>
+          <h2 class="h2" style="max-width:44rem;">Six stages. <span class="accent">Zero black boxes.</span></h2>
+          <p class="section-intro">You'll always know what's happening, what's next, and what I need from you. Each stage ends with a review you actually sign off on — no silent hand-offs, no surprise invoices.</p>
         </div>
         <ol class="process-grid" id="process-grid" style="list-style:none;"></ol>
         <blockquote class="quote-block reveal">
           <p class="q">“The website is the easy part. The hard part is deciding what it should do.”</p>
-          <p class="sub">Most websites fail before a single pixel is drawn — the brief is vague, the audience is unclear, the success criteria are missing. Process puts structure first so the rest of the project stays predictable.</p>
+          <p class="sub">Most websites fail before a single pixel is drawn — the brief is vague, the audience is unclear, the success criteria are missing. Process puts structure first so everything after it stays predictable.</p>
         </blockquote>
       </div>
     </section>
@@ -148,20 +193,27 @@
     <section id="about" aria-label="About Aditya" style="background:var(--lav);">
       <div class="wrap section about-grid">
         <div class="about-art reveal">
-          <img src="assets/img/about-3d.jpg" width="880" height="880" alt="Friendly 3D character in a purple hoodie working on a laptop with colorful layout blocks" loading="lazy" />
-          <p class="about-tag">designer’s eye · developer’s hands</p>
+          <div class="art-frame">
+            <img src="assets/img/about-3d.jpg" width="864" height="1152" alt="3D character of Aditya — a young man in glasses and a teal shirt — building a website on a laptop surrounded by sparkles" loading="lazy" />
+          </div>
+          <p class="about-tag">designer's eye · developer's hands</p>
+          <p class="hand-note note-portrait" aria-hidden="true">
+            the specs — non-negotiable
+            <svg viewBox="0 0 80 60" fill="none" aria-hidden="true"><path d="M6 8c22 6 44 18 62 42" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M54 40l14 12 4-19" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </p>
         </div>
         <div>
           <div class="reveal">
-            <p class="eyebrow" style="background:#fff;">about the practice</p>
-            <h2 class="h2">Design judgment, supported by <span class="accent-pink">technical execution.</span></h2>
+            <p class="eyebrow" style="background:#fff;">about</p>
+            <h2 class="h2">Nineteen. Delhi.<br /><span class="accent-pink">Obsessed with the web.</span></h2>
           </div>
           <div class="about-copy reveal">
-            <p>I’m Aditya, an independent web designer and frontend developer based in Delhi, India. I work with companies that need more than a visually polished website — the work begins with structure: understanding what the organisation offers, what its audience needs to understand, and what action the website should make easier.</p>
-            <p>I then translate that structure into a clear interface and production-ready frontend. The relationship is direct — you work with the person designing and building the site, not an account manager.</p>
+            <p>I'm Aditya. I've been taking websites apart since I first pressed <strong>Ctrl+Shift+I</strong> and saw the machinery underneath. That curiosity turned into a practice: designing and building websites for real businesses — manufacturers, cafés, law firms, SaaS teams. Mostly for people who were told a website is “just a formality” and then watched it become their best salesperson.</p>
+            <p>I work alone, on purpose. You talk to the person who designs your site, writes your code and answers your email — no account managers, no telephone game, no junior quietly handed your project after the pitch.</p>
+            <p>The glasses are Tony Stark, not hipster. The chai is non-negotiable. The rest — stack, timeline, opinions about your hero section — is negotiable.</p>
           </div>
           <div class="principles reveal" id="principles-grid"></div>
-          <div class="dayto-day reveal" id="daytoday"></div>
+          <div class="dayto-day reveal" id="daytoday" aria-label="Day-to-day practice areas"></div>
           <div class="facts reveal">
             <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Based in Delhi, India</p>
             <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg> Working remote — India / International</p>
@@ -177,39 +229,27 @@
         <div class="head-row reveal">
           <div>
             <p class="eyebrow">open source</p>
-            <h2 class="h2">The archive room —<br /><span class="accent">systems, studies, tools.</span></h2>
+            <h2 class="h2">The archive room —<br /><span class="accent">side quests &amp; experiments.</span></h2>
+            <p class="section-intro">Things I build when the day's work is done. Some became products, some stayed beautiful experiments — every one taught me something I later used for a client.</p>
           </div>
-          <div class="gh-chip">
-            <img src="assets/img/portrait.jpg" alt="GitHub avatar of hello-aditya-dev" loading="lazy" />
-            <div>
-              <p class="handle">@hello-aditya-dev</p>
-              <p class="sub">62 public repositories</p>
-            </div>
-          </div>
+          <a class="gh-chip" href="https://github.com/hello-aditya-dev" target="_blank" rel="noopener noreferrer" aria-label="Aditya's GitHub profile — @hello-aditya-dev">
+            <img src="assets/img/portrait.jpg" alt="Illustrated portrait of Aditya" loading="lazy" width="96" height="96" />
+            <span>
+              <span class="handle">@hello-aditya-dev</span>
+              <span class="sub">see what's on the bench →</span>
+            </span>
+          </a>
         </div>
 
-        <div class="lang-mix reveal">
-          <p class="label">language mix across the archive</p>
-          <div class="lang-bar" role="img" aria-label="TypeScript 74 percent, HTML and CSS 10 percent, JavaScript 7 percent, Rust 5 percent, Kotlin 4 percent">
-            <span style="width:74%;background:#5b16d8;"></span>
-            <span style="width:10%;background:#f23b8c;"></span>
-            <span style="width:7%;background:#e3b02b;"></span>
-            <span style="width:5%;background:#16a34a;"></span>
-            <span style="width:4%;background:#43c878;"></span>
-          </div>
-          <div class="lang-legend">
-            <p class="item"><span class="swatch" style="background:#5b16d8;"></span> TypeScript <span class="pct">74%</span></p>
-            <p class="item"><span class="swatch" style="background:#f23b8c;"></span> HTML / CSS <span class="pct">10%</span></p>
-            <p class="item"><span class="swatch" style="background:#e3b02b;"></span> JavaScript <span class="pct">7%</span></p>
-            <p class="item"><span class="swatch" style="background:#16a34a;"></span> Rust <span class="pct">5%</span></p>
-            <p class="item"><span class="swatch" style="background:#43c878;"></span> Kotlin <span class="pct">4%</span></p>
-          </div>
-        </div>
+        <p class="hand-note lang-note reveal" aria-hidden="true">
+          typescript by day — rust when nobody's watching
+          <svg viewBox="0 0 110 26" fill="none" aria-hidden="true"><path d="M3 16c34-10 74-10 104-2" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        </p>
 
         <div class="repo-grid" id="repo-grid"></div>
 
         <div class="gh-cta reveal">
-          <a class="btn-pill" style="height:3.5rem;padding:0 2rem;" href="https://github.com/hello-aditya-dev" target="_blank" rel="noopener noreferrer">All 62 repositories on GitHub
+          <a class="btn-pill" style="height:3.5rem;padding:0 2rem;" href="https://github.com/hello-aditya-dev" target="_blank" rel="noopener noreferrer">Browse the archive on GitHub
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
           </a>
         </div>
@@ -224,25 +264,73 @@
           <div class="contact-grid">
             <div>
               <p class="contact-tag">contact</p>
-              <h2>Have something the website needs to explain <span class="better">better?</span></h2>
-              <p class="sub">Send a few honest sentences about the business, what is not working and what needs to change. No polished brief required — a few honest sentences are enough to begin.</p>
+              <h2>Tell me what your website <span class="better">needs to do better.</span></h2>
+              <p class="sub">A few honest sentences beat a polished brief. What's the business, who's it for, what's not working — that's enough for me to start. I reply within a day, usually faster.</p>
+
+              <form class="contact-form" id="contact-form" action="https://formsubmit.co/ajax/work@dev-aditya.com" method="POST" novalidate>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="cf-name">Your name</label>
+                    <input id="cf-name" name="name" type="text" autocomplete="name" placeholder="Priya Sharma" required />
+                  </div>
+                  <div class="field">
+                    <label for="cf-email">Email</label>
+                    <input id="cf-email" name="email" type="email" autocomplete="email" placeholder="priya@company.in" required />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="cf-site">Website or company <span class="opt">(optional)</span></label>
+                    <input id="cf-site" name="company" type="text" autocomplete="organization" placeholder="company.in — or 'starting fresh'" />
+                  </div>
+                  <div class="field">
+                    <label for="cf-budget">Budget range</label>
+                    <select id="cf-budget" name="budget" required>
+                      <option value="" selected disabled>Pick a range — honest is fine</option>
+                      <option>Under ₹40,000</option>
+                      <option>₹40,000 – ₹1,00,000</option>
+                      <option>₹1,00,000 – ₹2,50,000</option>
+                      <option>Not sure yet — help me scope it</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="cf-msg">What should the website do better?</label>
+                  <textarea id="cf-msg" name="message" rows="4" placeholder="We make industrial pumps, our old site is from 2014, and buyers keep calling instead of using the site…" required></textarea>
+                </div>
+                <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+                <input type="hidden" name="_subject" value="New project enquiry from dev-aditya.com" />
+                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="_captcha" value="false" />
+
+                <div class="form-foot">
+                  <button class="btn-white btn-submit" type="submit" id="cf-submit">
+                    <span class="btn-label">Send it to my inbox</span>
+                    <span class="btn-plane" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </span>
+                    <span class="btn-spinner" aria-hidden="true"></span>
+                  </button>
+                  <p class="hand-note form-note" aria-hidden="true">no newsletter, no CRM — straight to me
+                    <svg viewBox="0 0 70 50" fill="none" aria-hidden="true"><path d="M64 6C50 26 34 38 8 44" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M20 34 6 45l19 4" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </p>
+                </div>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+              </form>
+
               <div class="contact-ctas">
-                <a class="btn-white" href="mailto:work@dev-aditya.com?subject=Project%20enquiry">Start a project
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
-                </a>
                 <button class="btn-copy" id="copy-email" aria-label="Copy email address work@dev-aditya.com">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-                  work@dev-aditya.com
+                  prefer email? copy the address
                 </button>
               </div>
               <div class="contact-facts">
-                <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Delhi, India</p>
-                <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Typical response: Within 1–2 business days</p>
-                <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> work@dev-aditya.com</p>
+                <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Delhi, India · IST (UTC+5:30)</p>
+                <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Typical response: within 1 business day</p>
               </div>
             </div>
             <div class="contact-art">
-              <img src="assets/img/cta-3d.jpg" width="1000" height="572" alt="3D illustration of a purple and pink paper plane flying upward with a trail of coins" loading="lazy" />
+              <img src="assets/img/cta-3d.jpg" width="1152" height="864" alt="3D illustration of a purple paper plane flying upward with envelopes and sparkles" loading="lazy" />
             </div>
           </div>
         </div>
@@ -255,8 +343,11 @@
     <div class="wrap">
       <div class="foot-grid">
         <div class="foot-brand">
-          <p class="wordmark">aditya<span class="dot" aria-hidden="true"></span></p>
-          <p>Designer &amp; Developer for business websites, ecommerce and digital products. Independent practice based in Delhi, India.</p>
+          <p class="wordmark">
+            <svg class="mark" viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><rect width="64" height="64" rx="18" fill="url(#lgf)"/><circle cx="27" cy="36" r="12.5" fill="none" stroke="#fff" stroke-width="9"/><line x1="42.5" y1="21.5" x2="42.5" y2="49" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M50 5 L52.8 11.2 L59 14 L52.8 16.8 L50 23 L47.2 16.8 L41 14 L47.2 11.2 Z" fill="#f23b8c"/><defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b3df6"/><stop offset="1" stop-color="#5ea0ff"/></linearGradient></defs></svg>
+            <span>aditya</span><i class="dot" aria-hidden="true"></i>
+          </p>
+          <p>Designer &amp; developer for business websites, ecommerce and digital products. One person, end to end — Delhi, India.</p>
         </div>
         <nav class="foot-nav" aria-label="Footer">
           <a href="#work">Work</a>
@@ -277,14 +368,14 @@
         </div>
       </div>
       <div class="foot-bottom">
-        <p>© <span id="year">2026</span> Aditya · all commissions shown are real</p>
-        <p>Set in Plus Jakarta Sans · illustrations generated &amp; screenshots captured from live sites</p>
+        <p>© <span id="year">2026</span> Aditya · Delhi, India — every project shown is real and live</p>
+        <p>Hand-built with HTML, CSS and one stubborn belief: clarity wins.</p>
       </div>
     </div>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
