@@ -24,6 +24,40 @@
   <meta name="twitter:description" content="Your business is complicated. Your website doesn't have to be. Real work, live sites — from Delhi, India." />
   <meta name="twitter:image" content="https://www.dev-aditya.com/assets/img/og.jpg" />
 
+  <!-- Indexing -->
+  <link rel="canonical" href="https://www.dev-aditya.com/" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.dev-aditya.com/#website",
+        "url": "https://www.dev-aditya.com/",
+        "name": "Aditya — Designer & Developer for Business Websites",
+        "publisher": { "@id": "https://www.dev-aditya.com/#person" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.dev-aditya.com/#person",
+        "name": "Aditya",
+        "url": "https://www.dev-aditya.com/",
+        "email": "mailto:work@dev-aditya.com",
+        "jobTitle": "Web Designer & Developer",
+        "description": "Designer and developer for business websites — corporate sites, ecommerce and digital products, designed and built end-to-end by one person.",
+        "address": { "@type": "PostalAddress", "addressLocality": "Delhi", "addressCountry": "IN" },
+        "sameAs": [
+          "https://www.linkedin.com/in/aditya-singh-037967421/",
+          "https://github.com/hello-aditya-dev"
+        ],
+        "knowsAbout": ["Web design", "Frontend development", "Corporate websites", "Ecommerce", "Landing pages", "Website performance", "SEO"]
+      }
+    ]
+  }
+  </script>
+
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -32,7 +66,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="preload" as="image" href="assets/img/hero-3d.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" imagesrcset="assets/img/hero-3d-800.jpg 800w, assets/img/hero-3d.jpg 1344w" imagesizes="(max-width: 720px) 92vw, 540px" fetchpriority="high" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
@@ -128,7 +162,7 @@
 
         <div class="hero-art rise" style="--d:.30s">
           <div class="float">
-            <img class="main" src="assets/img/hero-3d.jpg" width="1344" height="768" fetchpriority="high" alt="Glossy 3D illustration: a website being assembled inside a browser window with a pink lightning bolt, cursor and floating UI cards" />
+            <img class="main" src="assets/img/hero-3d.jpg" srcset="assets/img/hero-3d-800.jpg 800w, assets/img/hero-3d.jpg 1344w" sizes="(max-width: 720px) 92vw, 540px" width="1344" height="768" fetchpriority="high" alt="Glossy 3D illustration: a website being assembled inside a browser window with a pink lightning bolt, cursor and floating UI cards" />
           </div>
           <span class="sticker st-1">designer's eye</span>
           <span class="sticker st-2">developer's hands</span>
@@ -220,7 +254,7 @@
           </div>
           <div class="float-art">
             <div class="float-frame">
-              <img src="assets/img/services-3d.jpg" width="1344" height="768" loading="lazy" decoding="async" alt="Glossy 3D illustration: four colourful service tiles floating around a browser window" />
+              <img src="assets/img/services-3d.jpg" srcset="assets/img/services-3d-800.jpg 800w, assets/img/services-3d.jpg 1344w" sizes="(max-width: 720px) 92vw, 540px" width="1344" height="768" loading="lazy" decoding="async" alt="Glossy 3D illustration: four colourful service tiles floating around a browser window" />
             </div>
             <span class="sticker fs-1">founders &amp; agencies</span>
             <span class="sticker fs-2 alt">designed &amp; built by me</span>
@@ -267,7 +301,7 @@
           </div>
           <div class="float-art">
             <div class="float-frame">
-              <img src="assets/img/process-3d.jpg" width="1344" height="768" loading="lazy" decoding="async" alt="Glossy 3D illustration: a winding road with milestone pins and a pink flag at the finish" />
+              <img src="assets/img/process-3d.jpg" srcset="assets/img/process-3d-800.jpg 800w, assets/img/process-3d.jpg 1344w" sizes="(max-width: 720px) 92vw, 540px" width="1344" height="768" loading="lazy" decoding="async" alt="Glossy 3D illustration: a winding road with milestone pins and a pink flag at the finish" />
             </div>
             <span class="sticker fs-1">you sign off every stage</span>
             <span class="sticker fs-2 alt">no surprise invoices</span>
@@ -286,7 +320,7 @@
       <div class="wrap section about-grid">
         <div class="about-art reveal">
           <div class="art-frame">
-            <img src="assets/img/about-3d.jpg" width="864" height="1152" alt="3D character of Aditya — a young man in glasses and a teal shirt — building a website on a laptop surrounded by sparkles" loading="lazy" />
+            <img src="assets/img/about-3d.jpg" srcset="assets/img/about-3d-800.jpg 800w, assets/img/about-3d.jpg 864w" sizes="(max-width: 720px) 92vw, 540px" width="864" height="1152" alt="3D character of Aditya — a young man in glasses and a teal shirt — building a website on a laptop surrounded by sparkles" loading="lazy" />
           </div>
           <p class="about-tag">designer's eye · developer's hands</p>
           <p class="hand-note note-portrait" aria-hidden="true">

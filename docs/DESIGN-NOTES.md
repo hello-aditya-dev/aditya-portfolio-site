@@ -70,3 +70,18 @@ with a 4-point pink spark on the purple→blue gradient tile — no font depende
 - All images have `alt` text (decorative art uses `aria-hidden`)
 - Color contrast: body ink `#221238` on white ≥ 13:1; white on `--brand` ≥ 5.5:1
 - Reduced-motion support as above; sticky footer via `min-height: 100svh` flex column
+
+## SEO, indexing & performance (Dec 2026)
+
+Indexing:
+- Canonical tag on every page (home + 9 case studies) — any mirror (e.g. a vercel.app deployment of this repo) consolidates to www.dev-aditya.com.
+- `robots` meta on every page: `index, follow, max-image-preview:large, max-snippet:-1`.
+- JSON-LD structured data: WebSite + Person (with sameAs → LinkedIn, GitHub) on the homepage; BreadcrumbList + Article (author, dates, image) on every case study.
+- sitemap.xml now carries `<lastmod>` for all 10 URLs. robots.txt already points to it.
+- One h1 per page; unique title + description + og/twitter tags everywhere.
+
+Performance:
+- 800w `srcset` variants generated (sharp, mozjpeg q78) for hero, services/about/process art and all 9 work screenshots; `sizes` tuned to rendered widths (540px floats, 370px cards, 92vw mobile). Phones now fetch ~35KB images instead of ~120KB ones.
+- Hero preload upgraded to `imagesrcset` + `imagesizes` so it always preloads the exact candidate the browser will pick.
+- og.jpg compressed 489KB → 61KB (sharing fetches, not page load — but crawlers notice).
+- Script stays `defer` at end of body; fonts keep `display=swap` + preconnects; loader is capped and skipped on repeat visits.

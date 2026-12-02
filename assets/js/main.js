@@ -204,7 +204,7 @@ function renderWorks() {
           <span class="browser-url">${w.site}</span>
         </div>
         <div class="browser-frame">
-          <img class="browser-img" src="${w.img}" alt="${w.alt}" loading="lazy" width="1440" height="900" decoding="async" />
+          <img class="browser-img" src="${w.img}" srcset="${w.img.replace(/\.jpg$/, "-800.jpg")} 800w, ${w.img} 1440w" sizes="(max-width: 720px) 92vw, 370px" alt="${w.alt}" loading="lazy" width="1440" height="900" decoding="async" />
         </div>
       </a>
       <div class="work-meta">
