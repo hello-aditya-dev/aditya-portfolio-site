@@ -6,7 +6,9 @@
 | --- | --- | --- |
 | Hero headline, sub, CTAs, meta line | `index.html` | the `.hero-copy` block |
 | Hero stickers + handwritten note | `index.html` | `.sticker` spans and `.hero-note` |
-| Work cards (9) | `assets/js/main.js` | the `WORKS` array |
+| Work cards (9) | `assets/js/main.js` | the `WORKS` array — includes `result` (outcome line) and `caseStudy` (link) |
+| Case-study pages (9) | `case-studies/*.html` | one page per project; copy is in each HTML file |
+| Testimonials | `index.html` | the `.proof` block |
 | Services (4) + agency panel | `assets/js/main.js` + `index.html` | `SERVICES` array; agency panel (full / part-time / overflow) is static HTML |
 | Process (6 stages) | `assets/js/main.js` | the `PROCESS` array |
 | Principles + day-to-day | `assets/js/main.js` | `PRINCIPLES`, `DAYTODAY` |

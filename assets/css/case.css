@@ -1,0 +1,116 @@
+/* ============================================================
+   aditya — case-study pages
+   Shares the design system in style.css (loaded first).
+   Adds the reading layout: case hero, prose, decisions,
+   stats, client quote, next-case navigation.
+   ============================================================ */
+
+.btn-line {
+  display: inline-flex; align-items: center; gap: 0.5rem; height: 2.75rem; padding: 0 1.4rem;
+  border-radius: 999px; border: 2px solid rgba(34, 18, 56, 0.18);
+  font-size: 0.9rem; font-weight: 800; color: var(--ink); white-space: nowrap;
+  transition: border-color 0.3s, color 0.3s, transform 0.3s var(--ease-out);
+}
+.btn-line:hover { border-color: var(--brand); color: var(--brand); transform: translateY(-2px); }
+.btn-line svg { width: 1rem; height: 1rem; }
+
+/* ---------- case hero ---------- */
+.case-hero { padding: 8.5rem 0 0; }
+.case-hero .eyebrow { background: var(--lav); }
+.case-hero h1 {
+  margin-top: 0.75rem; font-size: clamp(2.3rem, 5vw, 3.6rem);
+  font-weight: 800; line-height: 1.06; letter-spacing: -0.02em;
+}
+.case-hero h1 .accent { color: var(--brand); }
+.case-hero h1 .accent-pink { color: var(--punch); }
+.case-intro { margin-top: 1.25rem; max-width: 44rem; font-size: 1.02rem; line-height: 1.75; color: var(--ink-70); }
+.case-meta { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.case-meta span {
+  padding: 0.375rem 0.85rem; border-radius: 999px; background: var(--lav);
+  font-size: 0.75rem; font-weight: 700; color: var(--brand-deep);
+}
+.case-meta span.pink { background: var(--pink-tint); color: var(--punch); }
+.case-meta span.mint { background: var(--mint-tint); color: var(--leaf); }
+.case-ctas { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.85rem; align-items: center; }
+.case-hand { margin-top: 1.5rem; }
+.case-hand svg { width: 2.6rem; height: 2rem; }
+
+.case-shot { margin-top: 2.75rem; }
+.case-shot .browser { cursor: default; }
+.case-shot .browser-frame { aspect-ratio: 16 / 10; }
+.case-shot .browser-img { transition: none; }
+
+/* ---------- reading layout ---------- */
+.case-body { padding: 3.5rem 0 0; max-width: 47rem; }
+.case-body h2 {
+  margin-top: 3rem; font-size: 1.9rem; font-weight: 800; letter-spacing: -0.015em;
+  display: flex; align-items: center; gap: 0.75rem;
+}
+.case-body h2 .k-num {
+  width: 2.4rem; height: 2.4rem; flex-shrink: 0; border-radius: 0.85rem;
+  background: var(--brand); color: #fff; display: inline-flex; align-items: center; justify-content: center;
+  font-size: 1rem; font-weight: 800;
+}
+.case-body h2:nth-of-type(2) .k-num { background: var(--punch); }
+.case-body h2:nth-of-type(3) .k-num { background: var(--leaf); }
+.case-body > p { margin-top: 1.1rem; font-size: 0.98rem; line-height: 1.8; color: var(--ink-70); }
+.case-body > p strong { color: var(--ink); }
+
+.case-decisions { margin-top: 1.75rem; display: grid; grid-template-columns: 1fr; gap: 1.1rem; }
+@media (min-width: 720px) { .case-decisions { gap: 1.25rem; } }
+.decision { border: 2px solid rgba(34, 18, 56, 0.06); border-radius: 1.5rem; background: #fff; padding: 1.5rem 1.6rem; transition: border-color 0.4s, box-shadow 0.4s; }
+.decision:hover { border-color: rgba(91, 22, 216, 0.3); box-shadow: var(--ring-shadow); }
+.decision h3 { display: flex; align-items: center; gap: 0.75rem; font-size: 1.08rem; font-weight: 800; letter-spacing: -0.01em; }
+.decision .d-num {
+  width: 2.25rem; height: 2.25rem; flex-shrink: 0; border-radius: 0.75rem;
+  background: var(--brand); color: #fff; display: inline-flex; align-items: center; justify-content: center;
+  font-size: 0.92rem; font-weight: 800;
+}
+.decision:nth-of-type(3n + 2) .d-num { background: var(--punch); }
+.decision:nth-of-type(3n) .d-num { background: var(--lime); color: var(--ink); }
+.decision p { margin-top: 0.75rem; font-size: 0.9rem; line-height: 1.7; color: var(--ink-70); }
+
+/* ---------- results ---------- */
+.case-stats { margin-top: 1.75rem; display: grid; grid-template-columns: 1fr; gap: 1rem; }
+@media (min-width: 640px) { .case-stats { grid-template-columns: repeat(3, 1fr); } }
+.stat { border: 2px solid rgba(34, 18, 56, 0.06); border-radius: 1.5rem; background: #fff; padding: 1.5rem; }
+.stat .v { font-size: 1.85rem; font-weight: 800; letter-spacing: -0.02em; color: var(--brand); }
+.stat:nth-of-type(2) .v { color: var(--punch); }
+.stat:nth-of-type(3) .v { color: var(--leaf); }
+.stat .l { margin-top: 0.4rem; font-size: 0.8rem; font-weight: 700; line-height: 1.45; color: var(--ink-60); }
+
+/* ---------- client quote ---------- */
+.case-quote {
+  margin-top: 2.25rem; border-radius: 1.9rem; padding: 2.25rem; color: #fff;
+  background: var(--grad-cta); position: relative; overflow: hidden;
+}
+.case-quote .quote-mark { color: rgba(255, 255, 255, 0.9); }
+.case-quote blockquote { margin-top: 1rem; font-size: 1.05rem; line-height: 1.7; font-weight: 600; }
+.case-quote .q-who { margin-top: 1.4rem; font-family: var(--font-hand); font-size: 1.7rem; font-weight: 700; }
+.case-quote .q-role { margin-top: 0.1rem; font-size: 0.85rem; font-weight: 600; color: rgba(255, 255, 255, 0.8); }
+
+/* ---------- next / CTA ---------- */
+.case-next { margin-top: 3.5rem; display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+@media (min-width: 720px) { .case-next { grid-template-columns: 1fr 1fr; } }
+.next-card {
+  display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;
+  border-radius: 1.9rem; padding: 1.75rem; background: var(--lav);
+  border: 2px solid rgba(34, 18, 56, 0.06); transition: border-color 0.4s, transform 0.45s var(--ease-out), box-shadow 0.4s;
+}
+.next-card:hover { border-color: rgba(91, 22, 216, 0.35); transform: translateY(-4px); box-shadow: var(--ring-shadow); }
+.next-card .n-label {
+  display: inline-flex; align-items: center; gap: 0.4rem; font-family: var(--font-mono);
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brand);
+}
+.next-card .n-title { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.01em; }
+.next-card .n-arrow { margin-top: 0.75rem; align-self: flex-end; width: 2.5rem; height: 2.5rem; border-radius: 999px; background: #fff; color: var(--brand); display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px -8px rgba(91, 22, 216, 0.5); }
+.next-card .n-arrow svg { width: 1.1rem; height: 1.1rem; }
+.next-card.grad { background: var(--grad-cta); border-color: transparent; color: #fff; }
+.next-card.grad .n-label { color: var(--lime); }
+.next-card.grad .n-arrow { background: rgba(255, 255, 255, 0.15); color: #fff; }
+.next-card.grad:hover { box-shadow: 0 30px 60px -25px rgba(91, 22, 216, 0.7); }
+
+.case-outro { padding: 4.5rem 0 6.5rem; }
+
+/* ---------- footer note ---------- */
+.foot-case .wordmark { text-decoration: none; }

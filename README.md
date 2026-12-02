@@ -28,12 +28,14 @@ Inspired by the visual identity of slice.bank.in — a vivid purple→blue gradi
 
 - Slice-style brand loader (short on repeat visits, hard-capped, disabled for reduced motion)
 - Staggered hero entrance: badge → headline → marker underline draw → CTAs, with floating stickers and a handwritten note
-- **Filterable work grid** — 9 live commissions in browser-frame cards (uniform 16:10 screenshots, no warp), filter by Strategy / Design / Development / Product
+- **Filterable work grid** — 9 live commissions in browser-frame cards (uniform 16:10 screenshots, no warp), filter by Strategy / Design / Development / Product — each card carries an outcome line and links to a **full case-study page** (`case-studies/`, 9 pages with situation → decisions → results → client quote, wired for SEO with per-page OG tags + sitemap entries)
+- **Testimonials section** — real client quotes (Bharat Electrosafe, Manish Singh — IBS Infra) with links into the matching case study
 - Services (4 offerings for businesses + agency panel: full projects, part-time & white-label overflow), 6-stage process with review points
 - About section with principles, day-to-day list and a personal voice
 - Open-source archive — curated repos, **no vanity counters or fake language-percentage bars**
 - **Contact form wired to email** (FormSubmit AJAX → `work@dev-aditya.com`) with validation, loading state, success state and a graceful mailto fallback, plus copy-to-clipboard with toast. A working-setup selector routes enquiries: own project vs agency full-project / part-time / overflow
 - Scroll-reveal animations with per-card stagger (IntersectionObserver), fully responsive (390 px → desktop), sticky footer, accessible markup (aria labels, roles, focus rings, `prefers-reduced-motion` support)
+- **International-buyer trust lines** — EU/US timezone overlap, contracts & invoices in USD (Wise · Stripe · PayPal), budget ranges shown in ₹ with USD equivalents, LinkedIn surfaced in footer & about
 
 ## One-time setup: activate the contact form
 
@@ -44,6 +46,7 @@ The form posts to FormSubmit’s AJAX endpoint (`https://formsubmit.co/ajax/work
 ```
 .
 ├── index.html              # the whole page — all copy lives here too
+├── case-studies/           # 9 case-study pages linked from the work cards
 ├── favicon.svg             # logo mark
 ├── logo-mark.svg           # same mark, for reuse
 ├── icon-192.png / icon-512.png / apple-touch-icon.png
@@ -51,6 +54,7 @@ The form posts to FormSubmit’s AJAX endpoint (`https://formsubmit.co/ajax/work
 ├── robots.txt / sitemap.xml
 ├── assets/
 │   ├── css/style.css       # design system + all components
+│   ├── css/case.css        # case-study reading layout (loads after style.css)
 │   ├── js/main.js          # content data arrays + interactions
 │   └── img/                # optimized JPEGs (screenshots + 3D art + og.jpg)
 ├── docs/
