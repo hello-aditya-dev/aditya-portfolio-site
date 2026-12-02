@@ -296,7 +296,7 @@ function initLoader() {
   }
   document.body.classList.add("loading");
   const seen = sessionStorage.getItem("seen-loader");
-  const wait = seen ? 500 : 1150;
+  const wait = seen ? 350 : 900;
   window.addEventListener("load", () => {
     setTimeout(() => {
       loader.classList.add("done");

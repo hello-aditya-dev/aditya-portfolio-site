@@ -9,6 +9,7 @@
   --brand: #5b16d8;
   --brand-deep: #3c0f96;
   --punch: #f23b8c;
+  --punch-ink: #d81a70; /* darker punch for small text on light backgrounds — WCAG AA (4.8:1) */
   --lime: #a3e635;
   --leaf: #16a34a;
   --cream: #fff7e8;
@@ -550,7 +551,7 @@ body.loading { overflow: hidden; }
 @media (min-width: 640px) { .principles { grid-template-columns: repeat(2, 1fr); } }
 .principle { border-radius: 1.5rem; background: #fff; padding: 1.25rem; transition: transform 0.3s var(--ease-out); }
 .principle:hover { transform: translateY(-4px); }
-.principle .num { font-size: 0.85rem; font-weight: 800; color: var(--punch); }
+.principle .num { font-size: 0.85rem; font-weight: 800; color: var(--punch-ink); }
 .principle h3 { margin-top: 0.35rem; font-size: 1rem; font-weight: 800; }
 .principle p { margin-top: 0.4rem; font-size: 0.8rem; line-height: 1.6; color: var(--ink-60); }
 .dayto-day { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }

@@ -1,0 +1,35 @@
+# Aditya — Designer & Developer for Business Websites
+
+> Independent web designer and developer in Delhi, India. Turns complicated businesses into websites people understand in seconds — corporate sites, ecommerce and digital products, designed and built end-to-end by one person. Also a full-project, part-time and overflow partner for agencies.
+
+Aditya designs and builds every site himself: strategy, design, frontend build, launch. Every project shown on the site is real and live — visitors are encouraged to poke around the live sites. Content policy: only verifiable, build-level claims (no invented business metrics).
+
+## Site
+
+- Home: https://www.dev-aditya.com/
+- Sitemap: https://www.dev-aditya.com/sitemap.xml
+- Contact: work@dev-aditya.com · https://www.linkedin.com/in/aditya-singh-037967421/ · GitHub: https://github.com/hello-aditya-dev
+- Location: Delhi, India (IST) — overlaps EU mornings and US evenings. Contracts and invoices in USD via Wise, Stripe or PayPal.
+
+## Services
+
+- Corporate / B2B websites — clear structure for companies that "do a lot of things"
+- Ecommerce — stores buyers can actually use
+- Digital products & SaaS marketing sites — landing pages, dashboards front-ends
+- Agency collaboration — full projects, part-time capacity, overflow shipping
+
+## Selected work (all live)
+
+- Bharat Electrosafe — electrical-safety manufacturer, catalogue out of WhatsApp PDFs onto real product pages: https://www.dev-aditya.com/case-studies/bharat-electrosafe.html
+- IBS Infra — six service divisions, one clear story, one page each: https://www.dev-aditya.com/case-studies/ibs-infra.html
+- Strata Architecture Studio — portfolio built to be read, not skimmed: https://www.dev-aditya.com/case-studies/strata-architecture-studio.html
+- CloudSun — call-centre workspace product site with real product surfaces: https://www.dev-aditya.com/case-studies/cloudsun.html
+- Saffron & Steam — garden café, the garden sells the visit: https://www.dev-aditya.com/case-studies/saffron-and-steam.html
+- Aarohan Legal — law firm credibility through structure: https://www.dev-aditya.com/case-studies/aarohan-legal.html
+- Maosaji — restaurant menu and daily specials updatable without a developer: https://www.dev-aditya.com/case-studies/maosaji.html
+- Tradesheet Studio — price lists become versioned, orderable DealPackets: https://www.dev-aditya.com/case-studies/tradesheet-studio.html
+- Big Boss Cafe — cafe site: https://www.dev-aditya.com/case-studies/big-boss-cafe.html
+
+## How to work with Aditya
+
+Email work@dev-aditya.com with what the website needs to do better. Response within 1 business day. Budget bands in USD are published on the contact section of the home page.

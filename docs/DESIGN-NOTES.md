@@ -85,3 +85,15 @@ Performance:
 - Hero preload upgraded to `imagesrcset` + `imagesizes` so it always preloads the exact candidate the browser will pick.
 - og.jpg compressed 489KB → 61KB (sharing fetches, not page load — but crawlers notice).
 - Script stays `defer` at end of body; fonts keep `display=swap` + preconnects; loader is capped and skipped on repeat visits.
+
+## Performance & indexing hardening (Dec 2026)
+
+- **Fonts trimmed to used weights**: Plus Jakarta Sans 400/600/700/800 (500 was never declared), JetBrains Mono 400/700 (500 unused). Two fewer font files to download before text paint.
+- **Contrast token**: `--punch-ink: #d81a70` for small pink text on light backgrounds — #f23b8c measured ~3.6:1 (fails WCAG AA for small text); new token passes at ~4.8:1. Applied to `.principle .num`.
+- **CLS**: case-study hero images now carry explicit `width="1440" height="900"`; work-card grids were already protected by the 16/10 `aspect-ratio` container.
+- **Loader**: first visit 1150ms → 900ms, repeat visits 500ms → 350ms. Brand moment kept, dead time cut.
+- **vercel.json**: 7-day + stale-while-revalidate caching on `/assets/*` and icons; 1-hour on sitemap. Filenames are unhashed, so no `immutable` — updates propagate within a week.
+- **404.html**: branded, noindex, absolute asset paths (served at any missing URL depth by Vercel).
+- **llms.txt**: machine-readable site summary for AI crawlers (services, all case-study URLs, contact).
+- **Images**: verified already optimally compressed — a full q80 recompression pass yielded only -3% (and 10 files got larger), so originals kept.
+- Off-page SEO is documented in `docs/BACKLINKS.md` (client credit links, Search Console steps, LinkedIn plan).
