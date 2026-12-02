@@ -34,6 +34,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="assets/img/hero-3d.jpg" fetchpriority="high" />
   <link rel="stylesheet" href="assets/css/style.css" />
+  <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
 
@@ -65,10 +66,29 @@
         <a href="#about">About</a>
         <a href="#open-source">Open Source</a>
       </div>
-      <a href="#contact" class="btn-pill">Start a project
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
-      </a>
+      <div class="nav-end">
+        <a href="#contact" class="btn-pill">Start a project
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+        </a>
+        <button class="nav-burger" id="nav-burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span class="br-1" aria-hidden="true"></span><span class="br-2" aria-hidden="true"></span><span class="br-3" aria-hidden="true"></span>
+        </button>
+      </div>
     </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="Mobile">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+        <a href="#open-source">Open Source</a>
+        <a href="#contact" class="mm-cta">Start a project
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+        </a>
+      </nav>
+      <p class="mm-note" aria-hidden="true">replies within a day — usually faster</p>
+    </div>
   </div>
 
   <main id="main">
@@ -156,6 +176,13 @@
             <h2 class="h2">Four ways to<br /><span class="accent-pink">work together.</span></h2>
             <p class="section-intro">No mystery packages, no “growth engines”. Pick the shape of help you need — or write to me and I'll tell you honestly if I'm not the right fit.</p>
           </div>
+          <div class="float-art">
+            <div class="float-frame">
+              <img src="assets/img/services-3d.jpg" width="1344" height="768" loading="lazy" decoding="async" alt="Glossy 3D illustration: four colourful service tiles floating around a browser window" />
+            </div>
+            <span class="sticker fs-1">no agency layers</span>
+            <span class="sticker fs-2 alt">designed &amp; built by me</span>
+          </div>
         </div>
         <div class="services-grid" id="services-grid"></div>
         <aside class="agency-strip reveal" aria-label="White-label work for agencies">
@@ -176,10 +203,19 @@
     <!-- ================= PROCESS ================= -->
     <section id="process" aria-label="Process" style="background:#fff;">
       <div class="wrap section">
-        <div class="reveal">
-          <p class="eyebrow">process</p>
-          <h2 class="h2" style="max-width:44rem;">Six stages. <span class="accent">Zero black boxes.</span></h2>
-          <p class="section-intro">You'll always know what's happening, what's next, and what I need from you. Each stage ends with a review you actually sign off on — no silent hand-offs, no surprise invoices.</p>
+        <div class="head-row art-row reveal">
+          <div>
+            <p class="eyebrow">process</p>
+            <h2 class="h2">Six stages. <span class="accent">Zero black boxes.</span></h2>
+            <p class="section-intro">You'll always know what's happening, what's next, and what I need from you. Each stage ends with a review you actually sign off on — no silent hand-offs, no surprise invoices.</p>
+          </div>
+          <div class="float-art">
+            <div class="float-frame">
+              <img src="assets/img/process-3d.jpg" width="1344" height="768" loading="lazy" decoding="async" alt="Glossy 3D illustration: a winding road with milestone pins and a pink flag at the finish" />
+            </div>
+            <span class="sticker fs-1">you sign off every stage</span>
+            <span class="sticker fs-2 alt">no surprise invoices</span>
+          </div>
         </div>
         <ol class="process-grid" id="process-grid" style="list-style:none;"></ol>
         <blockquote class="quote-block reveal">
@@ -208,9 +244,8 @@
             <h2 class="h2">Nineteen. Delhi.<br /><span class="accent-pink">Obsessed with the web.</span></h2>
           </div>
           <div class="about-copy reveal">
-            <p>I'm Aditya. I've been taking websites apart since I first pressed <strong>Ctrl+Shift+I</strong> and saw the machinery underneath. That curiosity turned into a practice: designing and building websites for real businesses — manufacturers, cafés, law firms, SaaS teams. Mostly for people who were told a website is “just a formality” and then watched it become their best salesperson.</p>
-            <p>I work alone, on purpose. You talk to the person who designs your site, writes your code and answers your email — no account managers, no telephone game, no junior quietly handed your project after the pitch.</p>
-            <p>The glasses are Tony Stark, not hipster. The chai is non-negotiable. The rest — stack, timeline, opinions about your hero section — is negotiable.</p>
+            <p>I'm Aditya — nineteen, from Delhi, still running on the same curiosity that made me press <strong>Ctrl+Shift+I</strong> the first time. Since then: real businesses — manufacturers, cafés, law firms — arriving with a website they call “just a formality”, and leaving with their best salesperson.</p>
+            <p>I work alone, on purpose. The person who designs your site writes your code and answers your email. The glasses are Tony Stark, not hipster. The chai is non-negotiable. Everything else is negotiable.</p>
           </div>
           <div class="principles reveal" id="principles-grid"></div>
           <div class="dayto-day reveal" id="daytoday" aria-label="Day-to-day practice areas"></div>
@@ -373,6 +408,11 @@
       </div>
     </div>
   </footer>
+
+  <button class="to-top" id="to-top" aria-label="Scroll back to top">
+    <span class="tt-pop" aria-hidden="true">back up we go</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+  </button>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 

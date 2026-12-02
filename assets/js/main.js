@@ -145,7 +145,7 @@ const PRINCIPLES = [
 ];
 
 /* ---------- day-to-day ---------- */
-const DAYTODAY = ["Information architecture", "UI/UX design", "Corporate website design", "Frontend development", "Responsive systems", "Design systems", "Motion and interaction", "Performance optimisation", "Accessibility", "Deployment and handover"];
+const DAYTODAY = ["Information architecture", "UI/UX design", "Corporate websites", "Frontend development", "Design systems", "Motion & interaction", "Performance & accessibility"];
 
 /* ---------- open source archive ---------- */
 const REPOS = [
@@ -300,6 +300,41 @@ function initNavScroll() {
   window.addEventListener("scroll", onScroll, { passive: true });
 }
 
+function initToTop() {
+  const btn = document.getElementById("to-top");
+  if (!btn) return;
+  const onScroll = () => btn.classList.toggle("show", window.scrollY > Math.max(600, window.innerHeight * 0.55));
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+  btn.addEventListener("click", () => {
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" });
+  });
+}
+
+function initMobileMenu() {
+  const burger = document.getElementById("nav-burger");
+  const menu = document.getElementById("mobile-menu");
+  if (!burger || !menu) return;
+  const setOpen = (open) => {
+    menu.classList.toggle("open", open);
+    burger.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", String(open));
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  };
+  burger.addEventListener("click", () => setOpen(!menu.classList.contains("open")));
+  menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setOpen(false)));
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && menu.classList.contains("open")) setOpen(false);
+  });
+  document.addEventListener("click", (e) => {
+    if (menu.classList.contains("open") && !menu.contains(e.target) && !burger.contains(e.target)) setOpen(false);
+  });
+  window.addEventListener("resize", () => {
+    if (window.innerWidth >= 900 && menu.classList.contains("open")) setOpen(false);
+  }, { passive: true });
+}
+
 function initReveal() {
   const els = document.querySelectorAll(".reveal");
   if (!els.length) return;
@@ -432,6 +467,8 @@ renderProcess();
 renderAbout();
 renderRepos();
 initNavScroll();
+initToTop();
+initMobileMenu();
 initReveal();
 initFilters();
 initCopyEmail();
