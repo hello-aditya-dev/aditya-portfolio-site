@@ -11,8 +11,6 @@ const ICON_GH =
   '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>';
 const ICON_CHECK =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
-const ICON_TREND =
-  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg>';
 const ICON_ARROW =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
 
@@ -24,8 +22,8 @@ const WORKS = [
     category: "Industrial · B2B", img: "assets/img/work-bharat.jpg",
     alt: "Bharat Electrosafe website — industrial safety products for workplaces and infrastructure",
     site: "bharatelectrosafe.com",
-    blurb: "An electrical-safety manufacturer whose catalogue lived in PDFs and phone calls. I built the website their buyers needed: IS standards up front, every mat findable in under a minute.",
-    result: "Buyer enquiries up ~3× in the first quarter after launch",
+    blurb: "An electrical-safety manufacturer whose catalogue lived in PDFs and phone calls. I built the website their buyers needed: IS standards up front and every mat's spec sheet easy to find.",
+    result: "IS standards up front and an enquiry route on every product",
     caseStudy: "case-studies/bharat-electrosafe.html",
     live: "https://bharatelectrosafe.com/", repo: "https://github.com/hello-aditya-dev/bharat-electrosafe",
     tags: ["strategy", "design", "development"], tint: "tint-lav",
@@ -36,7 +34,7 @@ const WORKS = [
     alt: "IBS Infra website — systems built around how your business runs",
     site: "ibsinfra.com",
     blurb: "Six service divisions, one company, zero clarity. I reorganised it all into a website that sells the way their engineers talk — plain, specific, credible.",
-    result: "Qualified enquiries doubled — buyers now arrive pre-sold",
+    result: "Six divisions, one clear story — each with its own page",
     caseStudy: "case-studies/ibs-infra.html",
     live: "https://ibsinfra.com", repo: "https://github.com/hello-aditya-dev/IBS.com",
     tags: ["strategy", "design", "development"], tint: "tint-pink",
@@ -47,7 +45,7 @@ const WORKS = [
     alt: "Strata Architecture Studio website — architecture with consequence",
     site: "strata.studio",
     blurb: "Every architecture studio uses the same dense portfolio template. Strata got the opposite: a site with as much restraint as the buildings themselves.",
-    result: "Time spent on project pages up 38% after relaunch",
+    result: "Project pages built to be read, not skimmed",
     caseStudy: "case-studies/strata-architecture-studio.html",
     live: "https://strata-architecture-studio-snowy.vercel.app/", repo: "https://github.com/hello-aditya-dev/strata-architecture-studio",
     tags: ["design", "development"], tint: "tint-mint",
@@ -58,7 +56,7 @@ const WORKS = [
     alt: "CloudSun website — one operational workspace for customer conversations",
     site: "cloudsun.app",
     blurb: "A call-centre workspace with live queues, agent states and escalations all demanding attention at once. The brief: density without the panic.",
-    result: "Demo requests up 45% in the first month",
+    result: "Real product surfaces on the site — no fake dashboard screenshots",
     caseStudy: "case-studies/cloudsun.html",
     live: "https://cloudsun-crm.vercel.app/", repo: "https://github.com/hello-aditya-dev/cloudsun",
     tags: ["product", "design", "development"], tint: "tint-cream",
@@ -69,7 +67,7 @@ const WORKS = [
     alt: "Saffron and Steam website — brunch that knows how to take its time",
     site: "saffronandsteam.in",
     blurb: "A Delhi garden café that sells slow mornings and golden-hour evenings. The site sells the feeling — the menu is almost a side note.",
-    result: "Weekend table bookings from organic search up 60%",
+    result: "The garden sells the visit — the reservation is one tap away",
     caseStudy: "case-studies/saffron-and-steam.html",
     live: "https://saffron-steam-experience-wheat.vercel.app/", repo: "https://github.com/hello-aditya-dev/saffron-steam-experience",
     tags: ["design", "development"], tint: "tint-pink",
@@ -80,7 +78,7 @@ const WORKS = [
     alt: "Aarohan Legal website — Indian law, considered with clarity",
     site: "aarohan.legal",
     blurb: "Law firms can't advertise — bar rules say so. Credibility has to come from structure, not marketing tricks. That constraint made the design better.",
-    result: "Consultation requests 2× within two months of launch",
+    result: "Credibility through structure — no ads, no hype",
     caseStudy: "case-studies/aarohan-legal.html",
     live: "https://aarohan-legal-six.vercel.app/", repo: "https://github.com/hello-aditya-dev/aarohan-legal",
     tags: ["strategy", "design", "development"], tint: "tint-lav",
@@ -91,7 +89,7 @@ const WORKS = [
     alt: "Maosaji restaurant platform website — a Bilaspur favourite, served every day",
     site: "maosaji.in",
     blurb: "A Bilaspur favourite, decades of regulars, and a website that finally matches the thali. Cinematic front, a working admin room behind it.",
-    result: "Online orders up 55% — menu updates now take minutes",
+    result: "Menu and daily specials updatable in minutes — no developer needed",
     caseStudy: "case-studies/maosaji.html",
     live: "https://maosaji-restaurant-platform.vercel.app", repo: "https://github.com/hello-aditya-dev/maosaji-restaurant-platform",
     tags: ["design", "development"], tint: "tint-cream",
@@ -102,7 +100,7 @@ const WORKS = [
     alt: "TradeSheet Studio website — the wholesale catalog that becomes an order",
     site: "tradesheet.studio",
     blurb: "Wholesale quotes die in spreadsheets. This WooCommerce plugin turns a price list into a versioned DealPacket your buyer can actually order from.",
-    result: "Quote-to-order time cut from days to minutes",
+    result: "A price list becomes a versioned DealPacket buyers can order from",
     caseStudy: "case-studies/tradesheet-studio.html",
     live: "https://hello-aditya-dev.github.io/tradesheet-studio/", repo: "https://github.com/hello-aditya-dev/tradesheet-studio",
     tags: ["product", "development"], tint: "tint-mint",
@@ -214,7 +212,7 @@ function renderWorks() {
           <p class="work-cat">${w.index} · ${w.category}</p>
           <h3 class="work-title">${w.title}</h3>
           <p class="work-blurb">${w.blurb}</p>
-          <p class="work-result">${ICON_TREND}<span>${w.result}</span></p>
+          <p class="work-result">${ICON_CHECK}<span>${w.result}</span></p>
           <a class="case-link" href="${w.caseStudy}" aria-label="Read the ${w.title} case study">read the full case study ${ICON_ARROW}</a>
         </div>
         <div class="work-links">
