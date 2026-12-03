@@ -1,6 +1,6 @@
 # aditya — designer & developer · portfolio website
 
-A slice-inspired, single-page portfolio for **Aditya** — designer & developer for business websites, ecommerce and digital products (Delhi, India · working remote).
+A single-page portfolio for **Aditya** — designer & developer for business websites, ecommerce and digital products (Delhi, India · working remote), set in a warm editorial brand system: paper, espresso ink, terracotta, marigold and forest.
 
 > **Live site:** https://www.dev-aditya.com · GitHub Pages: https://hello-aditya-dev.github.io/aditya-portfolio-site/
 > GitHub: https://github.com/hello-aditya-dev
@@ -12,21 +12,21 @@ A slice-inspired, single-page portfolio for **Aditya** — designer & developer 
 A dependency-free, hand-crafted static website (HTML + CSS + vanilla JS) designed for **GitHub Pages**. No build step, no framework runtime — clone it, edit content, push, live.
 
 ### Design language
-Inspired by the visual identity of slice.bank.in — a vivid purple→blue gradient world with hot-pink punches, lime accents, chunky rounded cards, pill buttons and floating glossy 3D art. Set in **Plus Jakarta Sans** with **JetBrains Mono** for technical labels and **Caveat** for the hand-drawn annotations that keep the page human.
+"The plain-spoken craftsman" — warm paper ground, espresso ink, a terracotta accent that always means *action*, a marigold highlight that always means *emphasis*, forest green for *proof*. **Fraunces** (editorial serif) for the human annotations, **Plus Jakarta Sans** for body and UI, **JetBrains Mono** for technical labels. No gradients, no neon — one accent with a job, on every page.
 
 ### Brand
-- `favicon.svg` / `logo-mark.svg` — the full-fledged logo: a geometric lowercase “a” (ring + stem) with a hot-pink spark, on the purple→blue gradient tile
-- `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` — raster icons
+- `favicon.svg` / `logo-mark.svg` — the full-fledged logo: a geometric lowercase “a” (ring + stem) with a marigold spark, on a solid espresso tile
+- `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` — raster icons (full-bleed renders of the mark)
 - `assets/img/og.jpg` — 1200×630 social share card (Open Graph + Twitter)
 
-### Imagery — real + generated
-- **Project screenshots** are captured directly from the **live websites** at a uniform 1440×900 (16:10), so every card crops cleanly with zero warping: bharatelectrosafe.com, ibsinfra.com, Strata, CloudSun, Saffron & Steam, Aarohan Legal, Maosaji, Tradesheet Studio, Big Boss Cafe. The two custom domains are geo-restricted from some networks; they were captured via a rendering service against the real domains.
-- **Illustrations** (hero browser scene, the character portrait, desk scene, paper plane) are generative AI artwork created for this site in one consistent glossy-3D direction — purple world, hot-pink bolt, lime accents.
-- **Hand-drawn touches** — arrows, underlines and notes are inline SVG scribbles + Caveat handwriting, so the page keeps a human voice.
+### Imagery — real + illustrated
+- **Project screenshots** are captured directly from the **live websites** at a uniform 1440×900 (16:10), so every card crops cleanly with zero warping: bharatelectrosafe.com, ibsinfra.com, Strata, CloudSun, Saffron & Steam, Aarohan Legal, Maosaji, Tradesheet Studio, Big Boss Cafe. The two custom domains are geo-restricted from some networks; they were captured via a rendering service against the real domains. **The hero collage is built from these same real screenshots** — the work is the hero art.
+- **Section illustrations** (services, process, the about character, the contact paper plane) are flat, matte editorial artwork created for this site in one consistent risograph direction — terracotta, marigold, forest and espresso on warm cream.
+- **Hand-drawn touches** — arrows, underlines and notes are inline SVG scribbles set in Fraunces italic, so the page keeps a human voice without the gimmick.
 
 ## Features
 
-- Slice-style brand loader (short on repeat visits, hard-capped, disabled for reduced motion)
+- Brand loader (quiet paper moment — short on repeat visits, hard-capped, disabled for reduced motion)
 - Staggered hero entrance: badge → headline → marker underline draw → CTAs, with floating stickers and a handwritten note
 - **Filterable work grid** — 9 live commissions in browser-frame cards (uniform 16:10 screenshots, no warp), filter by Strategy / Design / Development / Product — each card carries an outcome line and links to a **full case-study page** (`case-studies/`, 9 pages with situation → decisions → results → client quote, wired for SEO with per-page OG tags + sitemap entries)
 - **Testimonials section** — real client quotes (Bharat Electrosafe, Manish Singh — IBS Infra) with links into the matching case study
@@ -56,7 +56,7 @@ The form posts to FormSubmit’s AJAX endpoint (`https://formsubmit.co/ajax/work
 │   ├── css/style.css       # design system + all components
 │   ├── css/case.css        # case-study reading layout (loads after style.css)
 │   ├── js/main.js          # content data arrays + interactions
-│   └── img/                # optimized JPEGs (screenshots + 3D art + og.jpg)
+│   └── img/                # optimized JPEGs (screenshots + editorial art + og.jpg)
 ├── docs/
 │   ├── CONTENT-GUIDE.md    # how to edit every piece of content
 │   ├── DESIGN-NOTES.md     # tokens, motion, imagery sourcing
@@ -88,8 +88,7 @@ GitHub Pages serves this repository from `main` / root (see docs/DEPLOYMENT.md).
 ## Credits & attribution
 
 - Content, projects and copy: **Aditya** (dev-aditya.com, github.com/hello-aditya-dev)
-- Design direction: inspired by the slice (slice.bank.in) brand aesthetic — this is an homage study for a personal portfolio, not affiliated with or endorsed by slice
-- Illustrations: generated with AI for this project
+- Illustrations: generated with AI for this project (flat editorial direction, brand palette)
 - Project screenshots: captured from the respective live websites, which are owned by their owners / by Aditya
 
 ## License

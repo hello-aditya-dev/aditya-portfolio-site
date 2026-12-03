@@ -26,7 +26,7 @@ const WORKS = [
     result: "IS standards up front and an enquiry route on every product",
     caseStudy: "case-studies/bharat-electrosafe.html",
     live: "https://bharatelectrosafe.com/", repo: "https://github.com/hello-aditya-dev/bharat-electrosafe",
-    tags: ["strategy", "design", "development"], tint: "tint-lav",
+    tags: ["strategy", "design", "development"], tint: "tint-paper",
   },
   {
     index: "02", title: "IBS Infra",
@@ -37,7 +37,7 @@ const WORKS = [
     result: "Six divisions, one clear story — each with its own page",
     caseStudy: "case-studies/ibs-infra.html",
     live: "https://ibsinfra.com", repo: "https://github.com/hello-aditya-dev/IBS.com",
-    tags: ["strategy", "design", "development"], tint: "tint-pink",
+    tags: ["strategy", "design", "development"], tint: "tint-clay",
   },
   {
     index: "03", title: "Strata Architecture Studio",
@@ -48,7 +48,7 @@ const WORKS = [
     result: "Project pages built to be read, not skimmed",
     caseStudy: "case-studies/strata-architecture-studio.html",
     live: "https://strata-architecture-studio-snowy.vercel.app/", repo: "https://github.com/hello-aditya-dev/strata-architecture-studio",
-    tags: ["design", "development"], tint: "tint-mint",
+    tags: ["design", "development"], tint: "tint-sage",
   },
   {
     index: "04", title: "CloudSun",
@@ -70,7 +70,7 @@ const WORKS = [
     result: "The garden sells the visit — the reservation is one tap away",
     caseStudy: "case-studies/saffron-and-steam.html",
     live: "https://saffron-steam-experience-wheat.vercel.app/", repo: "https://github.com/hello-aditya-dev/saffron-steam-experience",
-    tags: ["design", "development"], tint: "tint-pink",
+    tags: ["design", "development"], tint: "tint-clay",
   },
   {
     index: "06", title: "Aarohan Legal",
@@ -81,7 +81,7 @@ const WORKS = [
     result: "Credibility through structure — no ads, no hype",
     caseStudy: "case-studies/aarohan-legal.html",
     live: "https://aarohan-legal-six.vercel.app/", repo: "https://github.com/hello-aditya-dev/aarohan-legal",
-    tags: ["strategy", "design", "development"], tint: "tint-lav",
+    tags: ["strategy", "design", "development"], tint: "tint-paper",
   },
   {
     index: "07", title: "Maosaji",
@@ -103,7 +103,7 @@ const WORKS = [
     result: "A price list becomes a versioned DealPacket buyers can order from",
     caseStudy: "case-studies/tradesheet-studio.html",
     live: "https://hello-aditya-dev.github.io/tradesheet-studio/", repo: "https://github.com/hello-aditya-dev/tradesheet-studio",
-    tags: ["product", "development"], tint: "tint-mint",
+    tags: ["product", "development"], tint: "tint-sage",
   },
   {
     index: "09", title: "Big Boss Cafe",
@@ -114,26 +114,26 @@ const WORKS = [
     result: "The study that set the house style for hospitality work",
     caseStudy: "case-studies/big-boss-cafe.html",
     live: "https://hello-aditya-dev.github.io/big-boss-cafe-website/", repo: "https://github.com/hello-aditya-dev/big-boss-cafe-website",
-    tags: ["design"], tint: "tint-lav",
+    tags: ["design"], tint: "tint-paper",
   },
 ];
 
 /* ---------- services ---------- */
 const SERVICES = [
   {
-    num: "01", tint: "tint-lav", title: "Corporate Website Design & Development",
+    num: "01", tint: "tint-paper", title: "Corporate Website Design & Development",
     desc: "A complete website built around what your organisation offers and what your audience needs to understand. Structure first, then a clear interface, then production-ready code.",
     fit: "Organisations whose services are hard to explain in one sentence — multiple divisions, technical buyers, trust-first audiences.",
     items: ["Information architecture", "Homepage + core service pages", "Design system", "Responsive frontend", "Technical SEO basics", "Deployment & handover"],
   },
   {
-    num: "02", tint: "tint-pink", title: "Website Redesign & Modernisation",
+    num: "02", tint: "tint-clay", title: "Website Redesign & Modernisation",
     desc: "A focused rebuild of a website that no longer reflects the business. Keep the SEO equity and the credibility, lose the slow stack and the 2014 layout.",
     fit: "Companies with real search traffic but a slow, dated, hard-to-navigate site they're quietly embarrassed by.",
     items: ["Structure & content review", "Reworked navigation", "New visual direction", "Performance & accessibility", "Content migration", "Staged launch + redirects"],
   },
   {
-    num: "03", tint: "tint-mint", title: "B2B Landing Pages & Lead Generation",
+    num: "03", tint: "tint-sage", title: "B2B Landing Pages & Lead Generation",
     desc: "Landing pages built to explain one offer and turn the right visitors into enquiries. One page, one job, a form that's actually worth measuring.",
     fit: "Teams running a specific push — a new service launch, an industry vertical, a paid-search destination.",
     items: ["Message & offer structure", "Conversion-focused layout", "Enquiry form with validation", "Reusable sections", "Analytics-ready events", "Deployment"],
@@ -148,12 +148,12 @@ const SERVICES = [
 
 /* ---------- process ---------- */
 const PROCESS = [
-  { num: "01", cls: "sn-purple", title: "Discovery & Scope", desc: "We talk about the business, the audience and the one action the website should make easier. You get a written scope before any design starts — so there are no surprise invoices later.", chips: ["Discovery summary", "Scope document", "Plan & milestones"], review: "Scope sign-off" },
-  { num: "02", cls: "sn-pink", title: "Structure & Direction", desc: "I map the pages, the navigation and the content flow, then show you the visual direction. Getting the skeleton right early is what keeps the rest of the project calm.", chips: ["Sitemap", "Wireframes", "Visual direction"], review: "Direction approved" },
-  { num: "03", cls: "sn-lime", title: "Design & Development", desc: "Design and build run together on a staging site you can open any time. You review real screens in a real browser — not static pictures of screens.", chips: ["Staging build", "Design tokens", "Responsive behaviour"], review: "Page approvals" },
-  { num: "04", cls: "sn-purple", title: "Review & Refinement", desc: "We tighten copy, spacing, responsive behaviour and the small interactions that make a site feel finished. Every decision is logged so nothing gets lost.", chips: ["Refined pages", "Decision log", "QA checks"], review: "Launch approval" },
-  { num: "05", cls: "sn-pink", title: "Testing & Launch", desc: "Performance, accessibility, broken links, metadata — checked properly, then deployed. I stay up watching the logs on launch night so you don't have to.", chips: ["QA report", "Production deploy", "robots + sitemap"], review: "Live on production" },
-  { num: "06", cls: "sn-lime", title: "Handover & Support", desc: "You get the organised code, the docs and the passwords. Then a defined support period, because the week after launch is when real questions show up.", chips: ["Code + docs", "Deployment notes", "Support period"], review: "Handover sign-off" },
+  { num: "01", cls: "sn-clay", title: "Discovery & Scope", desc: "We talk about the business, the audience and the one action the website should make easier. You get a written scope before any design starts — so there are no surprise invoices later.", chips: ["Discovery summary", "Scope document", "Plan & milestones"], review: "Scope sign-off" },
+  { num: "02", cls: "sn-ink", title: "Structure & Direction", desc: "I map the pages, the navigation and the content flow, then show you the visual direction. Getting the skeleton right early is what keeps the rest of the project calm.", chips: ["Sitemap", "Wireframes", "Visual direction"], review: "Direction approved" },
+  { num: "03", cls: "sn-marigold", title: "Design & Development", desc: "Design and build run together on a staging site you can open any time. You review real screens in a real browser — not static pictures of screens.", chips: ["Staging build", "Design tokens", "Responsive behaviour"], review: "Page approvals" },
+  { num: "04", cls: "sn-clay", title: "Review & Refinement", desc: "We tighten copy, spacing, responsive behaviour and the small interactions that make a site feel finished. Every decision is logged so nothing gets lost.", chips: ["Refined pages", "Decision log", "QA checks"], review: "Launch approval" },
+  { num: "05", cls: "sn-ink", title: "Testing & Launch", desc: "Performance, accessibility, broken links, metadata — checked properly, then deployed. I stay up watching the logs on launch night so you don't have to.", chips: ["QA report", "Production deploy", "robots + sitemap"], review: "Live on production" },
+  { num: "06", cls: "sn-marigold", title: "Handover & Support", desc: "You get the organised code, the docs and the passwords. Then a defined support period, because the week after launch is when real questions show up.", chips: ["Code + docs", "Deployment notes", "Support period"], review: "Handover sign-off" },
 ];
 
 /* ---------- principles ---------- */
@@ -277,7 +277,7 @@ function renderRepos() {
       <div class="repo-foot">
         <span class="repo-lang">${r.lang}</span>
         <a class="repo-btn dark" href="${r.url}" target="_blank" rel="noopener noreferrer" aria-label="${r.name} on GitHub">${ICON_GH}code</a>
-        ${r.live ? `<a class="repo-btn limey" href="${r.live}" target="_blank" rel="noopener noreferrer" aria-label="${r.name} live demo">live${ICON_EXT}</a>` : ""}
+        ${r.live ? `<a class="repo-btn gold" href="${r.live}" target="_blank" rel="noopener noreferrer" aria-label="${r.name} live demo">live${ICON_EXT}</a>` : ""}
       </div>
     </article>`).join("");
 }

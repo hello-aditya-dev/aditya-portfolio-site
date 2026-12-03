@@ -31,7 +31,7 @@ Each entry in `WORKS`:
   blurb: "One or two sentences of story — problem, then what you built.",
   live: "https://…", repo: "https://github.com/…",   // repo or live may be null
   tags: ["strategy", "design", "development"],        // matches the filter chips
-  tint: "tint-lav",                  // tint-lav | tint-pink | tint-mint | tint-cream
+  tint: "tint-paper",                // tint-paper | tint-clay | tint-sage | tint-cream
 }
 ```
 
@@ -51,11 +51,12 @@ the array, never hard-coded numbers on the page).
 
 | File | Used for | Replace with |
 | --- | --- | --- |
-| `assets/img/work-*.jpg` | work cards | real screenshots, 1440×900, JPEG q80–85 |
-| `assets/img/hero-3d.jpg` | hero art | 16:10 glossy 3D scene (no text) |
+| `assets/img/work-*.jpg` | work cards + hero collage | real screenshots, 1440×900, JPEG q80–85 |
 | `assets/img/portrait.jpg` | gh-chip avatar | square character portrait |
-| `assets/img/about-3d.jpg` | about art | 3:4 character scene |
-| `assets/img/cta-3d.jpg` | contact art | 4:3 object scene |
+| `assets/img/services-art.jpg` (+ `-800`) | services art | flat matte editorial illustration, brand palette, no text |
+| `assets/img/process-art.jpg` (+ `-800`) | process art | flat matte editorial illustration |
+| `assets/img/about-art.jpg` (+ `-800`) | about art | 3:4 flat illustration of the character |
+| `assets/img/contact-art.jpg` | contact art | 4:3 flat illustration (paper plane) |
 | `assets/img/og.jpg` | social previews | 1200×630 brand card |
 
 Keep the filenames and everything just works. Update `width`/`height` attributes if you change
