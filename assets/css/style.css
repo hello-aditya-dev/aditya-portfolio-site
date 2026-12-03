@@ -194,15 +194,16 @@ body.loading { overflow: hidden; }
   font-size: 1.05rem; font-weight: 500; color: var(--ink-45);
 }
 @media (max-width: 899px) { .nav-links { display: none; } .nav-burger { display: inline-flex; } }
+/* phones: the pill steps aside — the menu carries the CTA, and the burger keeps its seat */
+@media (max-width: 480px) { .nav-end .btn-pill { display: none; } }
 @media (min-width: 900px) { .mobile-menu { display: none; } }
 @media (max-width: 380px) {
   .nav-shell { padding: 0.75rem 0.75rem 0; }
   .nav { gap: 0.5rem; }
   .nav-end { gap: 0.4rem; }
   .wordmark { font-size: 1.05rem; gap: 6px; padding-right: 0.5rem; }
-  .wordmark .mark { width: 2.125rem; height: 2.125rem; }
-  .wordmark span { font-size: 1.2rem; }
   .wordmark .mark { width: 28px; height: 28px; }
+  .wordmark span { font-size: 1.2rem; }
   .btn-pill { height: 2.4rem; padding: 0 0.8rem; font-size: 0.75rem; gap: 0.3rem; }
   .btn-pill svg { display: none; }
   .nav-burger { width: 2.4rem; height: 2.4rem; }

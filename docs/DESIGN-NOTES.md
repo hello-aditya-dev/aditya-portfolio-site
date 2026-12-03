@@ -68,7 +68,7 @@ are full-bleed renders of the same mark.
   an `-800.jpg` srcset variant.
 - `work-*.jpg` — real screenshots captured from the live websites at **1440×900 (16:10)**
   so every browser-frame card crops identically; `-800.jpg` variants for phones.
-- `og.jpg` — 1200×630 social card: paper ground, espresso wordmark tile, the hero promise
+- `og-v2.jpg` — 1200×630 social card: paper ground, espresso wordmark tile, the hero promise (regenerate via `docs/og-card.html`)
   with marigold underline, two live screenshots. 73 KB.
 - Hand-drawn arrows/underlines are inline SVG paths (clay/marigold).
 

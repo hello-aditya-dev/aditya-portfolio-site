@@ -57,7 +57,7 @@ the array, never hard-coded numbers on the page).
 | `assets/img/process-art.jpg` (+ `-800`) | process art | flat matte editorial illustration |
 | `assets/img/about-art.jpg` (+ `-800`) | about art | 3:4 flat illustration of the character |
 | `assets/img/contact-art.jpg` | contact art | 4:3 flat illustration (paper plane) |
-| `assets/img/og.jpg` | social previews | 1200×630 brand card |
+| `assets/img/og-v2.jpg` | social previews | 1200×630 brand card |
 
 Keep the filenames and everything just works. Update `width`/`height` attributes if you change
 dimensions.

@@ -17,7 +17,7 @@ A dependency-free, hand-crafted static website (HTML + CSS + vanilla JS) designe
 ### Brand
 - `favicon.svg` / `logo-mark.svg` — the full-fledged logo: a geometric lowercase “a” (ring + stem) with a marigold spark, on a solid espresso tile
 - `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` — raster icons (full-bleed renders of the mark)
-- `assets/img/og.jpg` — 1200×630 social share card (Open Graph + Twitter)
+- `assets/img/og-v2.jpg` — 1200×630 social share card (Open Graph + Twitter; source: `docs/og-card.html`)
 
 ### Imagery — real + illustrated
 - **Project screenshots** are captured directly from the **live websites** at a uniform 1440×900 (16:10), so every card crops cleanly with zero warping: bharatelectrosafe.com, ibsinfra.com, Strata, CloudSun, Saffron & Steam, Aarohan Legal, Maosaji, Tradesheet Studio, Big Boss Cafe. The two custom domains are geo-restricted from some networks; they were captured via a rendering service against the real domains. **The hero collage is built from these same real screenshots** — the work is the hero art.
@@ -56,7 +56,7 @@ The form posts to FormSubmit’s AJAX endpoint (`https://formsubmit.co/ajax/work
 │   ├── css/style.css       # design system + all components
 │   ├── css/case.css        # case-study reading layout (loads after style.css)
 │   ├── js/main.js          # content data arrays + interactions
-│   └── img/                # optimized JPEGs (screenshots + editorial art + og.jpg)
+│   └── img/                # optimized JPEGs (screenshots + editorial art + og-v2.jpg)
 ├── docs/
 │   ├── CONTENT-GUIDE.md    # how to edit every piece of content
 │   ├── DESIGN-NOTES.md     # tokens, motion, imagery sourcing
