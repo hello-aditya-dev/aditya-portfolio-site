@@ -349,12 +349,10 @@ body.loading { overflow: hidden; }
 .shot-cap b { font-weight: 800; }
 .shot-cap i { font-style: normal; font-size: 0.62rem; letter-spacing: 0.12em; color: var(--clay-deep); white-space: nowrap; }
 .shot:hover .shot-cap, .shot:focus-visible .shot-cap { opacity: 1; transform: translateY(0); }
-/* touch: no hover — captions stay visible, compact */
+/* touch: no hover — keep the tape-up angles; captions stay a pointer affordance
+   (on phones the client names live in the marquee right below the wall) */
 @media (hover: none) and (pointer: coarse) {
   .shot { transform: rotate(var(--r, 0deg)); }
-  .shot:hover { transform: rotate(0deg) scale(1.02); }
-  .shot-cap { opacity: 1; transform: none; padding: 0.4rem 0.6rem; font-size: 0.62rem; }
-  .shot-cap i { font-size: 0.56rem; }
 }
 @media (max-width: 640px) {
   .hero-art { padding-bottom: 3.5rem; }
