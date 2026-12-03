@@ -68,10 +68,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="assets/img/work-bharat-800.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="assets/css/style.css?v=punch1" />
+  <link rel="stylesheet" href="assets/css/style.css?v=punch2" />
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <!-- ================= LOADER ================= -->
   <div class="loader" id="loader" aria-hidden="true">
@@ -157,6 +159,7 @@
           <p class="hero-meta rise" style="--d:.52s">
             <span class="m-item"><i class="m-dot clay" aria-hidden="true"></i> replies within a day</span>
             <span class="m-item"><i class="m-dot" aria-hidden="true"></i> you talk to the person who builds it</span>
+            <span class="m-item"><i class="m-dot clay" aria-hidden="true"></i> Delhi desk — <span class="live-clock" data-clock="Asia/Kolkata">--:--</span> IST</span>
             <span class="m-item"><i class="m-dot forest" aria-hidden="true"></i> EU &amp; US timezone overlap</span>
           </p>
         </div>
@@ -185,6 +188,38 @@
 
       <div class="marquee" aria-hidden="true">
         <div class="marquee-track" id="marquee-track"></div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats-band" aria-label="The numbers, said plainly">
+      <div class="wrap" style="padding-block:4.75rem;">
+        <div class="stats-grid">
+          <div class="stat reveal">
+            <p class="stat-num" data-count="9" data-pad="2">09</p>
+            <svg class="stat-underline" viewBox="0 0 120 10" fill="none" aria-hidden="true"><path d="M3 7C30 3 70 2 117 6" stroke="#e3a72f" stroke-width="5" stroke-linecap="round"/></svg>
+            <p class="stat-label">live builds</p>
+            <p class="stat-sub">every one a real, clickable website — zero mockups on this page</p>
+          </div>
+          <div class="stat reveal" style="--rd:.08s">
+            <p class="stat-num" data-count="7" data-pad="2">07</p>
+            <svg class="stat-underline" viewBox="0 0 120 10" fill="none" aria-hidden="true"><path d="M3 7C30 3 70 2 117 6" stroke="#e3a72f" stroke-width="5" stroke-linecap="round"/></svg>
+            <p class="stat-label">industries served</p>
+            <p class="stat-sub">from electrical safety to brunch — the work translates</p>
+          </div>
+          <div class="stat reveal" style="--rd:.16s">
+            <p class="stat-num" data-count="1" data-pad="2">01</p>
+            <svg class="stat-underline" viewBox="0 0 120 10" fill="none" aria-hidden="true"><path d="M3 7C30 3 70 2 117 6" stroke="#e3a72f" stroke-width="5" stroke-linecap="round"/></svg>
+            <p class="stat-label">person, brief to launch</p>
+            <p class="stat-sub">strategy, design, code, handover — one accountable human</p>
+          </div>
+          <div class="stat reveal" style="--rd:.24s">
+            <p class="stat-num" data-count="24" data-pad="2">24</p>
+            <svg class="stat-underline" viewBox="0 0 120 10" fill="none" aria-hidden="true"><path d="M3 7C30 3 70 2 117 6" stroke="#e3a72f" stroke-width="5" stroke-linecap="round"/></svg>
+            <p class="stat-label">reply window, hours</p>
+            <p class="stat-sub">your email lands in my inbox, not a ticket queue</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -251,6 +286,23 @@
                 </a>
               </figcaption>
             </figure>
+            <article class="quote-card promise-card">
+              <span class="quote-mark" aria-hidden="true">”</span>
+              <div class="promise-top">
+                <img class="promise-thumb" src="assets/img/promise-art.jpg" width="640" height="640" alt="Illustration of an open laptop on a wooden table between two steaming cups of chai" loading="lazy" decoding="async" />
+                <div class="promise-head">
+                  <h3>The part I <em>can</em> write myself.</h3>
+                  <p class="promise-sub">what working with me comes with</p>
+                </div>
+              </div>
+              <ul class="promise-list">
+                <li><span class="pt" aria-hidden="true">✓</span> Replies inside one business day — your email lands with me, not a team</li>
+                <li><span class="pt" aria-hidden="true">✓</span> A written scope before design starts — no surprise invoices</li>
+                <li><span class="pt" aria-hidden="true">✓</span> Code, docs and passwords handed over — never a hostage build</li>
+                <li><span class="pt" aria-hidden="true">✓</span> NDAs signed before any project material is shared</li>
+              </ul>
+              <p class="promise-note">the two voices above are the receipts — this is the contract</p>
+            </article>
           </div>
         </div>
       </div>
@@ -409,10 +461,110 @@
       </div>
     </section>
 
+    <!-- ================= TIMEZONES ================= -->
+    <section id="global" aria-label="Working across timezones" style="background:#fff;">
+      <div class="wrap section has-ghost">
+        <span class="ghost-num" aria-hidden="true">06</span>
+        <div class="head-row art-row reveal">
+          <div>
+            <p class="eyebrow">the timezone part</p>
+            <h2 class="h2">One desk in Delhi.<br /><span class="accent">Your morning in the loop.</span></h2>
+            <p class="section-intro">Most of the work I ship for clients abroad gets approved while they sleep. I work async-first — updates in writing, with staging links and screenshots — and my afternoons are your mornings in London and New York. Nothing important waits on a timezone.</p>
+          </div>
+          <div class="float-art">
+            <div class="map-frame">
+              <img src="assets/img/world-art.jpg" srcset="assets/img/world-art-800.jpg 800w, assets/img/world-art.jpg 1344w" sizes="(max-width: 720px) 92vw, 540px" width="1344" height="768" loading="lazy" decoding="async" alt="Illustrated world map in sage green and warm cream, with dotted terracotta routes drawn from Delhi to London and New York" />
+              <svg class="map-overlay" viewBox="0 0 1344 768" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true">
+                <path id="flight-loop" fill="none" stroke="none" d="M955 415 Q 790 250 617 242 Q 640 180 367 296 Q 620 420 955 415" />
+                <path class="map-route" d="M955 415 Q 790 250 617 242" />
+                <path class="map-route" d="M955 415 Q 660 160 367 296" />
+                <g class="map-plane-wrap">
+                  <path class="map-plane" d="M0 -12 L42 0 L0 12 L9 0 Z">
+                    <animateMotion dur="18s" repeatCount="indefinite" rotate="auto">
+                      <mpath xlink:href="#flight-loop" href="#flight-loop" />
+                    </animateMotion>
+                  </path>
+                </g>
+                <circle class="tz-halo" cx="955" cy="415" r="16" />
+                <circle class="map-pin-home" cx="955" cy="415" r="10" />
+                <circle class="map-pin-dot" cx="617" cy="242" r="7" />
+                <circle class="map-pin-dot" cx="367" cy="296" r="7" />
+                <text class="map-label" x="977" y="404">DELHI</text>
+                <text class="map-label map-label-sub" x="977" y="426">THE DESK · IST</text>
+                <text class="map-label" x="596" y="228" text-anchor="end">LONDON</text>
+                <text class="map-label" x="300" y="334">NEW YORK</text>
+              </svg>
+            </div>
+            <span class="sticker fs-1">async-first, always in writing</span>
+            <span class="sticker fs-2 alt">you wake up to progress</span>
+          </div>
+        </div>
+
+        <div class="tz-grid" id="tz-grid"></div>
+
+        <div class="async-row reveal" aria-label="How remote work runs here">
+          <article class="async-item">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2h-6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> end-of-day notes</h3>
+            <p>What moved, what's next, what I need from you — in writing, every working day. Your morning starts caught up, not chasing.</p>
+          </article>
+          <article class="async-item">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="14" x="3" y="4" rx="2"/><path d="M8 2v2"/><path d="M16 2v2"/><path d="M3 10h18"/></svg> staging, always live</h3>
+            <p>A private staging site from week one. You review real screens in a real browser on your lunch break — not a slide deck.</p>
+          </article>
+          <article class="async-item">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> overlap hours, declared</h3>
+            <p>My 14:00–19:00 IST is your morning in London and your morning in New York. Calls fit your day — launches fit mine.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section id="faq" aria-label="Practical questions, straight answers" style="background:var(--cream);">
+      <div class="wrap section">
+        <div class="head-row faq-head reveal">
+          <div>
+            <p class="eyebrow" style="background:#fff;">the fine print</p>
+            <h2 class="h2">Reasonable questions.<br /><span class="accent-forest">Straight answers.</span></h2>
+            <p class="section-intro">The things clients usually ask before wiring a first payment to someone they met on the internet — answered here, so you can skip that email.</p>
+          </div>
+          <figure class="faq-art">
+            <img src="assets/img/faq-art.jpg" width="640" height="640" alt="Illustration of a booklet stamped with a large question mark, beside a magnifying glass and green checkmark stamps" loading="lazy" decoding="async" />
+          </figure>
+        </div>
+        <div class="faq-list reveal">
+          <details>
+            <summary><span class="faq-q-icon" aria-hidden="true">+</span>I'm outside India. How do contracts and payments work?</summary>
+            <div class="faq-a"><strong>Plainly and in USD.</strong> Contracts and invoices are issued in US dollars, payable via Wise, Stripe or PayPal — whatever your finance team prefers. You get a proper invoice for your accounts team, not a screenshot.</div>
+          </details>
+          <details>
+            <summary><span class="faq-q-icon" aria-hidden="true">+</span>Who owns the work — and what do I receive at handover?</summary>
+            <div class="faq-a"><strong>You do — fully.</strong> Handover means the organised code, the documentation and every password. If you never need me again after launch, that's the job done right — not a business model.</div>
+          </details>
+          <details>
+            <summary><span class="faq-q-icon" aria-hidden="true">+</span>Will you sign an NDA?</summary>
+            <div class="faq-a"><strong>Yes</strong> — before any project material is shared. For agency partners, the client relationship stays entirely with you; white-label means invisible.</div>
+          </details>
+          <details>
+            <summary><span class="faq-q-icon" aria-hidden="true">+</span>Can you work inside our design system and stack?</summary>
+            <div class="faq-a"><strong>That's the overflow mode.</strong> Work happens in your repository, in your stack, against your design system — invisible to your client if that's the arrangement.</div>
+          </details>
+          <details>
+            <summary><span class="faq-q-icon" aria-hidden="true">+</span>We're several timezones apart. How does communication work?</summary>
+            <div class="faq-a"><strong>Async-first.</strong> Written end-of-day updates with staging links and screenshots, a shared decision log, and overlap hours — afternoons in Delhi are mornings in London and New York. Nothing important waits on a timezone.</div>
+          </details>
+          <details>
+            <summary><span class="faq-q-icon" aria-hidden="true">+</span>What happens after launch?</summary>
+            <div class="faq-a"><strong>A defined support period,</strong> plus deployment notes and documentation. The week after launch is when real questions show up — I'm still around for them. Some clients stay on casually; none stay by force.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= CONTACT ================= -->
     <section id="contact" aria-label="Contact" style="background:var(--paper);padding-top:1rem;">
       <div class="wrap has-ghost" style="padding-bottom:6.5rem;">
-        <span class="ghost-num" aria-hidden="true">06</span>
+        <span class="ghost-num" aria-hidden="true">07</span>
         <div class="contact-card reveal">
           <div class="blob blob-b" aria-hidden="true" style="right:-4rem;top:-4rem;"></div>
           <div class="stamp" aria-hidden="true">
@@ -501,7 +653,7 @@
                 </button>
               </div>
               <div class="contact-facts">
-                <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Delhi, India · IST — overlap with EU mornings &amp; US evenings</p>
+                <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Delhi, India · IST — overlap with EU &amp; US mornings, async everywhere else</p>
                 <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M15 2h-6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> Contracts &amp; invoices in USD — Wise · Stripe · PayPal</p>
                 <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Typical response: within 1 business day</p>
               </div>
@@ -525,6 +677,7 @@
             <span>aditya</span><i class="dot" aria-hidden="true"></i>
           </p>
           <p>Designer &amp; developer for business websites, ecommerce and digital products. Direct with businesses — and a full-project, part-time and overflow partner for agencies. Delhi, India.</p>
+          <p class="foot-time"><span class="pulse-dot" aria-hidden="true"></span> Delhi desk — <span class="live-clock" data-clock="Asia/Kolkata">--:--</span> IST right now</p>
         </div>
         <nav class="foot-nav" aria-label="Footer">
           <a href="#work">Work</a>
@@ -532,6 +685,7 @@
           <a href="#process">Process</a>
           <a href="#about">About</a>
           <a href="#open-source">Open Source</a>
+          <a href="#faq">FAQ</a>
           <a href="#contact">Contact</a>
         </nav>
         <div class="foot-links">
@@ -561,6 +715,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/main.js?v=punch1" defer></script>
+  <script src="assets/js/main.js?v=punch2" defer></script>
 </body>
 </html>

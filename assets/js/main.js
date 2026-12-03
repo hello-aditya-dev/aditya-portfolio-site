@@ -480,6 +480,133 @@ function initContactForm() {
   }
 }
 
+/* ---------- timezone cards — three desks, three clocks ---------- */
+const TZ_CITIES = [
+  {
+    city: "Delhi", zone: "India — where the desk is", tz: "Asia/Kolkata", home: true,
+    note: "Desk hours 10:00–19:00 IST. My afternoons are your mornings in London and New York — and launch nights run late when they have to.",
+  },
+  {
+    city: "London", zone: "United Kingdom — EU clients", tz: "Europe/London", home: false,
+    note: "My 14:00–19:00 IST is your 09:30–14:30. Calls fit inside your morning; updates land before your day starts.",
+  },
+  {
+    city: "New York", zone: "United States — US clients", tz: "America/New_York", home: false,
+    note: "My afternoon is your morning: a brief sent by my 18:00 usually gets an answer by your 09:30. Async by design, never by excuse.",
+  },
+];
+const ICON_SUN =
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+const ICON_MOON =
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
+
+function renderTz() {
+  const grid = document.getElementById("tz-grid");
+  if (!grid) return;
+  grid.innerHTML = TZ_CITIES.map((c) => `
+    <article class="tz-card reveal ${c.home ? "tz-home" : ""}">
+      ${c.home ? '<span class="tz-badge">home base</span>' : ""}
+      <p class="tz-city">${c.city}</p>
+      <p class="tz-zone">${c.zone}</p>
+      <div class="tz-time-row">
+        <p class="tz-time" data-clock="${c.tz}">--:--</p>
+        <span class="tz-day" data-day-for="${c.tz}">${ICON_SUN}<span class="tz-day-label">—</span></span>
+      </div>
+      <p class="tz-note">${c.note}</p>
+    </article>`).join("");
+}
+
+/* live clocks — every [data-clock] ticks in its own timezone */
+function initClocks() {
+  const els = document.querySelectorAll("[data-clock]");
+  const dayEls = document.querySelectorAll("[data-day-for]");
+  if (!els.length) return;
+
+  const fmts = new Map();
+  const fmtFor = (tz, hourOnly) => {
+    const key = tz + (hourOnly ? "h" : "");
+    if (!fmts.has(key)) {
+      try {
+        fmts.set(key, new Intl.DateTimeFormat("en-GB", {
+          timeZone: tz, hour: "2-digit", minute: hourOnly ? undefined : "2-digit",
+          hourCycle: "h23",
+        }));
+      } catch { fmts.set(key, null); }
+    }
+    return fmts.get(key);
+  };
+
+  const tick = () => {
+    els.forEach((el) => {
+      const f = fmtFor(el.dataset.clock, false);
+      if (f) el.textContent = f.format(new Date());
+    });
+  };
+
+  const labelFor = (h) => (h < 5 ? "after dark" : h < 12 ? "morning" : h < 17 ? "afternoon" : h < 21 ? "evening" : "after dark");
+  const tickDays = () => {
+    dayEls.forEach((el) => {
+      const f = fmtFor(el.dataset.dayFor, true);
+      if (!f) return;
+      const h = Number(f.format(new Date()).slice(0, 2));
+      const night = h < 5 || h >= 21;
+      el.classList.toggle("is-night", night);
+      el.firstElementChild.outerHTML = night ? ICON_MOON : ICON_SUN;
+      const lab = el.querySelector(".tz-day-label");
+      if (lab) lab.textContent = labelFor(h);
+    });
+  };
+
+  tick();
+  tickDays();
+  setInterval(tick, 30000);
+  setInterval(tickDays, 60000);
+}
+
+/* stats band — numerals count up the first time they scroll into view */
+function initCountUp() {
+  const nums = document.querySelectorAll(".stat-num[data-count]");
+  if (!nums.length) return;
+  const fmt = (el, val) => el.textContent = String(val).padStart(Number(el.dataset.pad || 0), "0");
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduced || !("IntersectionObserver" in window)) {
+    nums.forEach((el) => fmt(el, Number(el.dataset.count)));
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      io.unobserve(entry.target);
+      const el = entry.target;
+      const target = Number(el.dataset.count);
+      const t0 = performance.now();
+      const dur = 1400;
+      const step = (t) => {
+        const p = Math.min(1, (t - t0) / dur);
+        fmt(el, Math.round(target * (1 - Math.pow(1 - p, 3))));
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  }, { rootMargin: "-40px 0px" });
+  nums.forEach((el) => io.observe(el));
+}
+
+/* scroll progress — one pencil line across the top */
+function initProgress() {
+  const root = document.documentElement;
+  let raf = 0;
+  const update = () => {
+    raf = 0;
+    const max = root.scrollHeight - window.innerHeight;
+    const p = max > 0 ? Math.min(1, window.scrollY / max) : 0;
+    root.style.setProperty("--scroll-p", p.toFixed(4));
+  };
+  window.addEventListener("scroll", () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+  window.addEventListener("resize", update, { passive: true });
+  update();
+}
+
 /* ---------- boot ---------- */
 document.getElementById("year").textContent = String(new Date().getFullYear());
 initLoader();
@@ -489,6 +616,7 @@ renderServices();
 renderProcess();
 renderAbout();
 renderRepos();
+renderTz();
 initNavScroll();
 initToTop();
 initMobileMenu();
@@ -496,3 +624,6 @@ initReveal();
 initFilters();
 initCopyEmail();
 initContactForm();
+initClocks();
+initCountUp();
+initProgress();

@@ -151,3 +151,49 @@ New illustrations (all flat matte editorial, brand palette, JPG q82):
 (style.css, case.css, main.js). Bump the token on every design change —
 vercel.json caches assets for 7 days, so without the bump returning
 visitors keep the old look. Next bump: `punch2`, and so on.
+
+---
+
+## punch-2 — the international-client layer (Dec 2026)
+
+Brief: make first-time international clients go "we should hire him" before the
+scroll ends. Everything stays inside the paper/ink/terracotta system; nothing
+gets louder, more gets said.
+
+Additions (index.html + main.js + style.css):
+
+- **Scroll progress hairline** — 3px terracotta line, `--scroll-p` var, rAF-throttled.
+- **Stats band** (new section after hero, espresso): 09 live builds · 07
+  industries · 01 person brief-to-launch · 24h reply window. Fraunces italic
+  numerals, marigold hand-underline SVGs, count-up on first view (IO, 1.4s
+  cubic ease-out; reduced motion shows finals instantly). All numbers are
+  verifiable from the page itself — nothing invented.
+- **Promise card** — third card in the proof grid (espresso, marigold checks):
+  the commitments the site already makes elsewhere, stated once, in one place.
+  Chai/laptop spot (`promise-art.jpg`, 640) as the thumb.
+- **Timezone section** (`#global`, ghost 06): flat sage-on-cream world map
+  (`world-art.jpg` + `-800`, generated marker-free) with routes/pins/labels/
+  animated paper plane drawn in an SVG overlay (`viewBox 0 0 1344 768` —
+  overlay and <img> share the frame, so geometry always matches). Plane flies
+  DEL→LON→NYC→DEL via SMIL `animateMotion`/`mpath` on a closed Q path; hidden
+  under reduced motion. Delhi pin has a pulsing halo (`transform-box: fill-box`).
+- **TZ cards** (JS-rendered from `TZ_CITIES`): Delhi (home base badge) /
+  London / New York, live `Intl.DateTimeFormat` clocks (`data-clock`, 30s tick,
+  h23), day-phase label with sun/moon icon (60s tick).
+- **Async habits row** — end-of-day notes · staging always live · declared
+  overlap hours.
+- **FAQ** (`#faq`, unnumbered appendix band, cream): six native
+  `<details>` items, answers assembled from claims the site already makes
+  (USD/Wise/Stripe/PayPal, full handover, NDAs, overflow mode, async, support
+  period). Booklet/question-mark spot (`faq-art.jpg`, 640). Contact ghost
+  becomes 07.
+- **Live clocks in copy**: hero meta chip + footer "Delhi desk" line with
+  forest pulse-dot.
+- Footer nav gains FAQ link.
+
+Numbers honesty rule: stats derive from page content (9 case studies, 7
+distinct industries in WORKS categories, one-person claim already made, 24h
+window already promised). No invented clients, quotes, or guarantees.
+
+**Cache busting:** token bumped `punch1 → punch2` across all 11 pages.
+Next bump: `punch3`.
