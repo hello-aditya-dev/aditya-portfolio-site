@@ -635,8 +635,6 @@ function initHeroParallax() {
 
 /* ---------- boot ---------- */
 document.getElementById("year").textContent = String(new Date().getFullYear());
-const bookEl = document.getElementById("book-month");
-if (bookEl) bookEl.textContent = new Intl.DateTimeFormat("en", { month: "long", year: "numeric" }).format(new Date());
 initLoader();
 renderMarquee();
 renderWorks();
