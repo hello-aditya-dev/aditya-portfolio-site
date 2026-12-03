@@ -197,3 +197,35 @@ window already promised). No invented clients, quotes, or guarantees.
 
 **Cache busting:** token bumped `punch1 → punch2` across all 11 pages.
 Next bump: `punch3`.
+
+## hero v2 — "the working desk" (brand5)
+
+The hero's job: in five seconds an international client answers three
+questions — is this person real and available, are they good, should I
+talk to them. v2 re-orders the hero around those questions.
+
+- **Chips row (top of copy column)** — availability chip (pulsing marigold
+  dot + live booking month, promoted from the buried meta row) + identity
+  chip (96px round `portrait-chip.jpg` portrait, "Aditya — designer &
+  developer · Delhi"). Who + available-now, answered in the first glance.
+- **Masked line reveal** — headline lines slide out of `overflow:hidden`
+  masks (`.line-mask` > `.line`, `translateY(130%) → 0`, staggered).
+  Reduced-motion: lines render static (explicit override). Marker draw
+  kept; mask padding keeps the underline visible inside the clip.
+- **The living proof wall** (`.proof-wall`, replaces dead `.float`
+  collage): all three screenshots are now real links to the live sites.
+  Main shot wears real browser chrome with the client's real URL
+  (bharatelectrosafe.com). Hover/focus lifts a shot flat (rotate→0,
+  scale 1.035) and slides up a caption bar — client name + LIVE SITE ↗.
+  Touch devices show compact captions permanently (no hover to depend on).
+  Pointer parallax: `initHeroParallax()` sets `--mx/--my` (-1..1) on the
+  wall; each shot translates by `calc(var(--mx) * var(--depth) * 7px)` at
+  per-layer depth (a 1.0, b 1.7, c 1.35) — desktop fine-pointer only,
+  guarded against `prefers-reduced-motion`, rAF-throttled.
+- **Meta row slimmed 5 → 3**: replies within a day · you talk to the
+  person who builds it · Delhi desk — live IST clock · EU & US overlap.
+- **Type scale**: h1 cap 4.15 → 4.5rem (5vw), tracking −0.024em ≥1440px.
+- New asset: `portrait-chip.jpg` (96×96 square crop of unused
+  portrait.jpg, 3.2KB). Stamp, stickers, hand-note, client marquee kept.
+
+Cache token bumped `brand4 → brand5` across all 11 pages.

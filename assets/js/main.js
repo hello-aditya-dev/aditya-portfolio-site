@@ -607,6 +607,32 @@ function initProgress() {
   update();
 }
 
+/* hero proof wall — depth-shifted pointer parallax; fine pointers only, never for reduced motion */
+function initHeroParallax() {
+  const wall = document.getElementById("proof-wall");
+  const hero = document.querySelector(".hero");
+  if (!wall || !hero) return;
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  if (reduced || !fine) return;
+  let raf = 0, mx = 0, my = 0;
+  const apply = () => {
+    raf = 0;
+    wall.style.setProperty("--mx", mx.toFixed(3));
+    wall.style.setProperty("--my", my.toFixed(3));
+  };
+  hero.addEventListener("pointermove", (e) => {
+    const r = wall.getBoundingClientRect();
+    mx = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (r.width / 2)));
+    my = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (r.height / 2)));
+    if (!raf) raf = requestAnimationFrame(apply);
+  }, { passive: true });
+  hero.addEventListener("pointerleave", () => {
+    mx = 0; my = 0;
+    if (!raf) raf = requestAnimationFrame(apply);
+  });
+}
+
 /* ---------- boot ---------- */
 document.getElementById("year").textContent = String(new Date().getFullYear());
 const bookEl = document.getElementById("book-month");
@@ -627,5 +653,6 @@ initFilters();
 initCopyEmail();
 initContactForm();
 initClocks();
+initHeroParallax();
 initCountUp();
 initProgress();

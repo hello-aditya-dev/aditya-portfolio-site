@@ -68,7 +68,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="assets/img/work-bharat-800.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="assets/css/style.css?v=brand4" />
+  <link rel="stylesheet" href="assets/css/style.css?v=brand5" />
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
@@ -137,48 +137,52 @@
 
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="badge rise" style="--d:.05s"><span class="spark" aria-hidden="true">✦</span> Aditya · independent designer &amp; developer · Delhi, India</p>
+          <div class="hero-chips rise" style="--d:.05s">
+            <p class="chip chip-avail"><i class="m-dot marigold" aria-hidden="true"></i> booking projects for <span id="book-month">this quarter</span></p>
+            <p class="chip chip-id"><img class="chip-face" src="assets/img/portrait-chip.jpg" alt="" width="96" height="96" /> <b>Aditya</b>&nbsp;— designer &amp; developer · Delhi</p>
+          </div>
 
           <h1>
-            <span class="line rise" style="--d:.12s">Your business is</span>
-            <span class="line rise" style="--d:.20s">complicated.<br class="brk" /> Your website</span>
-            <span class="line rise punch-line" style="--d:.28s"><em class="punch-serif">doesn't have to be.</em>
+            <span class="line-mask"><span class="line" style="--d:.12s">Your business is</span></span>
+            <span class="line-mask"><span class="line" style="--d:.20s">complicated.<br class="brk" /> Your website</span></span>
+            <span class="line-mask"><span class="line punch-line" style="--d:.28s"><em class="punch-serif">doesn't have to be.</em>
               <svg class="marker" viewBox="0 0 320 14" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10C60 4 180 2 316 8" stroke="#e3a72f" stroke-width="7" stroke-linecap="round"/></svg>
-            </span>
+            </span></span>
           </h1>
 
           <p class="hero-sub rise" style="--d:.36s">I turn “we do a lot of things” into websites people understand in seconds, trust in minutes, and remember after they leave. Designed and built by one person — me — for businesses directly, and for the agencies behind them.</p>
 
           <div class="hero-ctas rise" style="--d:.44s">
-            <a href="#work" class="btn-clay">See the work <span class="chev" aria-hidden="true">↓</span></a>
+            <a href="#work" class="btn-clay">See the live work <span class="chev" aria-hidden="true">↓</span></a>
             <a href="#contact" class="btn-ghost">Start a project
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
             </a>
           </div>
 
           <p class="hero-meta rise" style="--d:.52s">
-            <span class="m-item"><i class="m-dot marigold" aria-hidden="true"></i> booking projects for <span id="book-month">this quarter</span></span>
             <span class="m-item"><i class="m-dot clay" aria-hidden="true"></i> replies within a day</span>
             <span class="m-item"><i class="m-dot" aria-hidden="true"></i> you talk to the person who builds it</span>
-            <span class="m-item"><i class="m-dot clay" aria-hidden="true"></i> Delhi desk — <span class="live-clock" data-clock="Asia/Kolkata">--:--</span> IST</span>
-            <span class="m-item"><i class="m-dot forest" aria-hidden="true"></i> EU &amp; US timezone overlap</span>
+            <span class="m-item"><i class="m-dot forest" aria-hidden="true"></i> Delhi desk — <span class="live-clock" data-clock="Asia/Kolkata">--:--</span> IST · EU &amp; US overlap</span>
           </p>
         </div>
 
         <div class="hero-art rise" style="--d:.30s">
-          <div class="float">
-            <figure class="shot shot-a">
+          <div class="proof-wall" id="proof-wall">
+            <a class="shot shot-a" href="https://bharatelectrosafe.com/" target="_blank" rel="noopener noreferrer" aria-label="Open the live Bharat Electrosafe website in a new tab">
+              <span class="browser-bar" aria-hidden="true"><i class="browser-dot d-red"></i><i class="browser-dot d-yellow"></i><i class="browser-dot d-green"></i><span class="browser-url">bharatelectrosafe.com</span></span>
               <img src="assets/img/work-bharat.jpg" srcset="assets/img/work-bharat-800.jpg 800w, assets/img/work-bharat.jpg 1440w" sizes="(max-width: 720px) 88vw, 430px" width="1440" height="900" fetchpriority="high" alt="Live client website — Bharat Electrosafe, an industrial electrical-safety manufacturer" />
-            </figure>
-            <figure class="shot shot-b">
+              <span class="shot-cap" aria-hidden="true"><b>Bharat Electrosafe</b><i>LIVE SITE ↗</i></span>
+            </a>
+            <a class="shot shot-b" href="https://cloudsun-crm.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the live CloudSun website in a new tab">
               <img src="assets/img/work-cloudsun.jpg" srcset="assets/img/work-cloudsun-800.jpg 800w, assets/img/work-cloudsun.jpg 1440w" sizes="(max-width: 720px) 56vw, 300px" width="1440" height="900" loading="lazy" decoding="async" alt="Live client website — CloudSun, a SaaS operations platform" />
-            </figure>
-            <figure class="shot shot-c">
+              <span class="shot-cap" aria-hidden="true"><b>CloudSun</b><i>LIVE SITE ↗</i></span>
+            </a>
+            <a class="shot shot-c" href="https://saffron-steam-experience-wheat.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the live Saffron &amp; Steam website in a new tab">
               <img src="assets/img/work-saffron.jpg" srcset="assets/img/work-saffron-800.jpg 800w, assets/img/work-saffron.jpg 1440w" sizes="(max-width: 720px) 50vw, 260px" width="1440" height="900" loading="lazy" decoding="async" alt="Live client website — Saffron &amp; Steam, a café and brunch brand" />
-            </figure>
-          </div>
+              <span class="shot-cap" aria-hidden="true"><b>Saffron &amp; Steam</b><i>LIVE SITE ↗</i></span>
+            </a>
           <div class="stamp hero-stamp" aria-hidden="true">
-            <svg viewBox="0 0 120 120">
+              <svg viewBox="0 0 120 120">
               <defs><path id="stampcir-h" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
               <circle cx="60" cy="60" r="58" fill="#fffdf8"/>
               <circle cx="60" cy="60" r="58" fill="none" stroke="#211a12" stroke-opacity="0.12" stroke-width="1.5"/>
@@ -186,6 +190,7 @@
               <path d="M60 47 L63.4 54.6 L71 58 L63.4 61.4 L60 69 L56.6 61.4 L49 58 L56.6 54.6 Z" fill="#e3a72f"/>
               <path d="M52 73 h16" stroke="#b4552d" stroke-width="3" stroke-linecap="round"/>
             </svg>
+          </div>
           </div>
           <span class="sticker st-2">designer's eye · developer's hands</span>
           <span class="sticker st-3 alt">Delhi → world</span>
@@ -725,6 +730,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/main.js?v=brand4" defer></script>
+  <script src="assets/js/main.js?v=brand5" defer></script>
 </body>
 </html>
