@@ -114,3 +114,17 @@
 
 /* ---------- footer note ---------- */
 .foot-case .wordmark { text-decoration: none; }
+
+/* ---------- device layer: case pages ---------- */
+@media (max-width: 380px) {
+  .case-hero { padding-top: 7.5rem; }
+  .case-hero h1 { font-size: 2.1rem; }
+  .case-quote { padding: 1.8rem 1.4rem; }
+  .case-quote .q-who { font-size: 1.45rem; }
+  .decision { padding: 1.3rem 1.2rem; }
+}
+
+@media (max-height: 560px) and (orientation: landscape) and (min-width: 560px) {
+  .case-hero { padding-top: 6.5rem; }
+  .case-outro { padding: 3rem 0 4.5rem; }
+}

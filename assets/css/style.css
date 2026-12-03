@@ -1039,3 +1039,70 @@ body::after {
   .stat { border-left: 0; padding-left: 0.25rem; border-bottom: 1.5px solid rgba(250, 247, 240, 0.12); padding-bottom: 1.25rem; }
   .stat:last-child { border-bottom: 0; padding-bottom: 0.25rem; }
 }
+
+/* ============================================================
+   device layer — one system for every screen it meets
+   320px phones → landscape phones → tablets → desktops → ultrawide
+   ============================================================ */
+
+/* headline rag: the two-column grid squeezes line 2 — break it deliberately there */
+.hero h1 .brk { display: none; }
+@media (min-width: 1024px) { .hero h1 .brk { display: inline; } }
+
+/* behaviour: no text inflation on rotate, no tap flash */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+a, button, summary, select, .chip { -webkit-tap-highlight-color: transparent; }
+
+/* fingers, not cursors — 44px targets and no iOS focus zoom */
+@media (hover: none) and (pointer: coarse) {
+  .nav-links a { padding-block: 0.8rem; }
+  .btn-pill { height: 2.75rem; }
+  .icon-btn { width: 2.75rem; height: 2.75rem; }
+  .icon-btn svg { width: 1.2rem; height: 1.2rem; }
+  .nav-burger { width: 2.75rem; height: 2.75rem; }
+  .to-top { width: 3.75rem; height: 3.75rem; }
+  .field input, .field select, .field textarea { font-size: 1rem; }
+  .work-card:hover, .quote-card:hover, .mode:hover, .repo-card:hover, .async-item:hover { transform: none; }
+}
+
+/* small phones — 320 to 380 */
+@media (max-width: 380px) {
+  .wrap { padding: 0 1.1rem; }
+  .hero { padding-top: 8.25rem; }
+  .hero-sub { font-size: 0.98rem; }
+  .hero-ctas { gap: 0.75rem; }
+  .btn-clay, .btn-ghost { height: 3.25rem; padding: 0 1.35rem; font-size: 0.85rem; }
+  .hero-meta { gap: 0.45rem 1.1rem; font-size: 0.72rem; }
+  .section { padding-block: 4rem; }
+  .stat-num { font-size: 2.5rem; }
+  .contact-card { padding: 1.8rem 1.25rem; }
+}
+
+/* landscape phones — short but wide */
+@media (max-height: 560px) and (orientation: landscape) and (min-width: 560px) {
+  .hero { padding-top: 7rem; }
+  .hero-grid { gap: 1.75rem; }
+  .hero-art { padding-bottom: 3.25rem; }
+  .marquee { margin-top: 2.75rem; }
+  .section { padding-block: 3.5rem; }
+}
+
+/* desktops — give the column room to breathe */
+@media (min-width: 1440px) {
+  .wrap { max-width: 76rem; }
+  .hero h1 { letter-spacing: -0.022em; }
+}
+
+/* large desktops */
+@media (min-width: 1720px) {
+  .wrap { max-width: 82rem; padding: 0 2.5rem; }
+  .section { padding-block: 7.5rem; }
+  .hero-art { max-width: 600px; }
+}
+
+/* ultrawides */
+@media (min-width: 2200px) {
+  .wrap { max-width: 90rem; }
+  .hero-art { max-width: 640px; }
+  .h2 { font-size: clamp(2.1rem, 3vw, 3.8rem); }
+}
