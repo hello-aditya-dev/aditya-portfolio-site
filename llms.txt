@@ -9,7 +9,7 @@ Aditya designs and builds every site himself: strategy, design, frontend build, 
 - Home: https://www.dev-aditya.com/
 - Sitemap: https://www.dev-aditya.com/sitemap.xml
 - Contact: work@dev-aditya.com · https://www.linkedin.com/in/aditya-singh-037967421/ · GitHub: https://github.com/hello-aditya-dev
-- Location: Delhi, India (IST) — overlaps EU mornings and US evenings. Contracts and invoices in USD via Wise, Stripe or PayPal.
+- Location: Delhi, India (IST) — overlaps EU mornings and US evenings. Contracts and invoices in USD via Wise or PayPal (UPI for Indian clients).
 
 ## Services
 

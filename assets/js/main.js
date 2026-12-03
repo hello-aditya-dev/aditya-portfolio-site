@@ -180,8 +180,6 @@ const REPOS = [
   { name: "richie", domain: "Mobile", lang: "Kotlin", desc: "A Kotlin Android project — the mobile wing of the practice.", url: "https://github.com/hello-aditya-dev/richie", live: null },
 ];
 
-/* ---------- marquee ---------- */
-const MARQUEE = ["corporate websites", "ecommerce", "design systems", "frontend development", "b2b landing pages", "ui/ux design", "information architecture", "performance", "agency overflow", "white-label builds"];
 
 /* ============================================================
    renderers
@@ -189,7 +187,9 @@ const MARQUEE = ["corporate websites", "ecommerce", "design systems", "frontend 
 function renderMarquee() {
   const track = document.getElementById("marquee-track");
   if (!track) return;
-  const one = MARQUEE.map((t) => `<span>${t}<i class="sq"></i></span>`).join("");
+  // client names read as a trust strip — the brands already on the wall
+  const names = WORKS.map((w) => w.title.replace(/&/g, "&amp;"));
+  const one = names.map((t) => `<span>${t}<i class="sq"></i></span>`).join("");
   track.innerHTML = one + one; // duplicated for the seamless -50% loop
 }
 
@@ -609,6 +609,8 @@ function initProgress() {
 
 /* ---------- boot ---------- */
 document.getElementById("year").textContent = String(new Date().getFullYear());
+const bookEl = document.getElementById("book-month");
+if (bookEl) bookEl.textContent = new Intl.DateTimeFormat("en", { month: "long", year: "numeric" }).format(new Date());
 initLoader();
 renderMarquee();
 renderWorks();

@@ -1,23 +1,32 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "headers": [
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "headers": [
+  {
+   "source": "/assets/(.*)",
+   "headers": [
     {
-      "source": "/assets/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=2592000" }
-      ]
-    },
-    {
-      "source": "/(favicon.svg|icon-192.png|icon-512.png|apple-touch-icon.png|manifest.webmanifest|logo-mark.svg)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=2592000" }
-      ]
-    },
-    {
-      "source": "/sitemap.xml",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=3600" }
-      ]
+     "key": "Cache-Control",
+     "value": "public, max-age=604800, stale-while-revalidate=2592000"
     }
-  ]
+   ]
+  },
+  {
+   "source": "/(favicon.svg|icon-192.png|icon-512.png|apple-touch-icon.png|manifest.webmanifest|logo-mark.svg)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=86400, stale-while-revalidate=604800"
+    }
+   ]
+  },
+  {
+   "source": "/sitemap.xml",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=3600"
+    }
+   ]
+  }
+ ]
 }

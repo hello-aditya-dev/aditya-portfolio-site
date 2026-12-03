@@ -184,7 +184,7 @@ Additions (index.html + main.js + style.css):
   overlap hours.
 - **FAQ** (`#faq`, unnumbered appendix band, cream): six native
   `<details>` items, answers assembled from claims the site already makes
-  (USD/Wise/Stripe/PayPal, full handover, NDAs, overflow mode, async, support
+  (USD/Wise/PayPal, full handover, NDAs, overflow mode, async, support
   period). Booklet/question-mark spot (`faq-art.jpg`, 640). Contact ghost
   becomes 07.
 - **Live clocks in copy**: hero meta chip + footer "Delhi desk" line with

@@ -68,7 +68,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="assets/img/work-bharat-800.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="assets/css/style.css?v=punch2" />
+  <link rel="stylesheet" href="assets/css/style.css?v=brand3" />
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
@@ -79,7 +79,7 @@
   <div class="loader" id="loader" aria-hidden="true">
     <div class="loader-inner">
       <span class="loader-mark">
-        <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2a2118"/><circle cx="27" cy="36" r="12.5" fill="none" stroke="#faf7f0" stroke-width="9"/><line x1="42.5" y1="21.5" x2="42.5" y2="49" stroke="#faf7f0" stroke-width="9" stroke-linecap="round"/><path d="M50 5 L52.8 11.2 L59 14 L52.8 16.8 L50 23 L47.2 16.8 L41 14 L47.2 11.2 Z" fill="#e3a72f"/></svg>
+        <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2a2118"/><circle cx="27" cy="36" r="12.5" fill="none" stroke="#faf7f0" stroke-width="9"/><line x1="42.5" y1="23.5" x2="42.5" y2="49" stroke="#faf7f0" stroke-width="9" stroke-linecap="round"/><path class="spark" d="M50.5 3.5 L53.9 11.1 L61.5 14.5 L53.9 17.9 L50.5 25.5 L47.1 17.9 L39.5 14.5 L47.1 11.1 Z" fill="#e3a72f"/></svg>
         <i class="loader-ring" aria-hidden="true"></i>
       </span>
       <p class="loader-word">aditya<span class="dot" aria-hidden="true"></span></p>
@@ -93,7 +93,7 @@
   <div class="nav-shell">
     <nav class="nav" id="nav" aria-label="Primary">
       <a href="#top" class="wordmark" aria-label="aditya — back to top">
-        <svg class="mark" viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2a2118"/><circle cx="27" cy="36" r="12.5" fill="none" stroke="#faf7f0" stroke-width="9"/><line x1="42.5" y1="21.5" x2="42.5" y2="49" stroke="#faf7f0" stroke-width="9" stroke-linecap="round"/><path d="M50 5 L52.8 11.2 L59 14 L52.8 16.8 L50 23 L47.2 16.8 L41 14 L47.2 11.2 Z" fill="#e3a72f"/></svg>
+        <svg class="mark" viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2a2118"/><circle cx="27" cy="36" r="12.5" fill="none" stroke="#faf7f0" stroke-width="9"/><line x1="42.5" y1="23.5" x2="42.5" y2="49" stroke="#faf7f0" stroke-width="9" stroke-linecap="round"/><path class="spark" d="M50.5 3.5 L53.9 11.1 L61.5 14.5 L53.9 17.9 L50.5 25.5 L47.1 17.9 L39.5 14.5 L47.1 11.1 Z" fill="#e3a72f"/></svg>
         <span>aditya</span><i class="dot" aria-hidden="true"></i>
       </a>
       <div class="nav-links">
@@ -142,7 +142,7 @@
           <h1>
             <span class="line rise" style="--d:.12s">Your business is</span>
             <span class="line rise" style="--d:.20s">complicated. Your website</span>
-            <span class="line rise punch-line" style="--d:.28s">doesn't have to be.
+            <span class="line rise punch-line" style="--d:.28s"><em class="punch-serif">doesn't have to be.</em>
               <svg class="marker" viewBox="0 0 320 14" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10C60 4 180 2 316 8" stroke="#e3a72f" stroke-width="7" stroke-linecap="round"/></svg>
             </span>
           </h1>
@@ -157,6 +157,7 @@
           </div>
 
           <p class="hero-meta rise" style="--d:.52s">
+            <span class="m-item"><i class="m-dot marigold" aria-hidden="true"></i> booking projects for <span id="book-month">this quarter</span></span>
             <span class="m-item"><i class="m-dot clay" aria-hidden="true"></i> replies within a day</span>
             <span class="m-item"><i class="m-dot" aria-hidden="true"></i> you talk to the person who builds it</span>
             <span class="m-item"><i class="m-dot clay" aria-hidden="true"></i> Delhi desk — <span class="live-clock" data-clock="Asia/Kolkata">--:--</span> IST</span>
@@ -176,7 +177,16 @@
               <img src="assets/img/work-saffron.jpg" srcset="assets/img/work-saffron-800.jpg 800w, assets/img/work-saffron.jpg 1440w" sizes="(max-width: 720px) 50vw, 260px" width="1440" height="900" loading="lazy" decoding="async" alt="Live client website — Saffron &amp; Steam, a café and brunch brand" />
             </figure>
           </div>
-          <span class="sticker st-1">real client work</span>
+          <div class="stamp hero-stamp" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="stampcir-h" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+              <circle cx="60" cy="60" r="58" fill="#fffdf8"/>
+              <circle cx="60" cy="60" r="58" fill="none" stroke="#211a12" stroke-opacity="0.12" stroke-width="1.5"/>
+              <text font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.6" fill="#211a12"><textPath href="#stampcir-h">REAL CLIENT WORK · LIVE SITES ONLY ·</textPath></text>
+              <path d="M60 47 L63.4 54.6 L71 58 L63.4 61.4 L60 69 L56.6 61.4 L49 58 L56.6 54.6 Z" fill="#e3a72f"/>
+              <path d="M52 73 h16" stroke="#b4552d" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
           <span class="sticker st-2">designer's eye · developer's hands</span>
           <span class="sticker st-3 alt">Delhi → world</span>
           <p class="hero-note" aria-hidden="true">
@@ -535,7 +545,7 @@
         <div class="faq-list reveal">
           <details>
             <summary><span class="faq-q-icon" aria-hidden="true">+</span>I'm outside India. How do contracts and payments work?</summary>
-            <div class="faq-a"><strong>Plainly and in USD.</strong> Contracts and invoices are issued in US dollars, payable via Wise, Stripe or PayPal — whatever your finance team prefers. You get a proper invoice for your accounts team, not a screenshot.</div>
+            <div class="faq-a"><strong>Plainly and in USD.</strong> Contracts and invoices are issued in US dollars, payable via Wise or PayPal — whatever your finance team prefers. Indian clients: UPI or NEFT, same invoice. You get a proper invoice for your accounts team, not a screenshot.</div>
           </details>
           <details>
             <summary><span class="faq-q-icon" aria-hidden="true">+</span>Who owns the work — and what do I receive at handover?</summary>
@@ -654,7 +664,7 @@
               </div>
               <div class="contact-facts">
                 <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Delhi, India · IST — overlap with EU &amp; US mornings, async everywhere else</p>
-                <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M15 2h-6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> Contracts &amp; invoices in USD — Wise · Stripe · PayPal</p>
+                <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M15 2h-6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg> Contracts &amp; invoices in USD — Wise · PayPal · UPI for Indian clients</p>
                 <p class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Typical response: within 1 business day</p>
               </div>
             </div>
@@ -673,7 +683,7 @@
       <div class="foot-grid">
         <div class="foot-brand">
           <p class="wordmark">
-            <svg class="mark" viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2a2118"/><circle cx="27" cy="36" r="12.5" fill="none" stroke="#faf7f0" stroke-width="9"/><line x1="42.5" y1="21.5" x2="42.5" y2="49" stroke="#faf7f0" stroke-width="9" stroke-linecap="round"/><path d="M50 5 L52.8 11.2 L59 14 L52.8 16.8 L50 23 L47.2 16.8 L41 14 L47.2 11.2 Z" fill="#e3a72f"/></svg>
+            <svg class="mark" viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2a2118"/><circle cx="27" cy="36" r="12.5" fill="none" stroke="#faf7f0" stroke-width="9"/><line x1="42.5" y1="23.5" x2="42.5" y2="49" stroke="#faf7f0" stroke-width="9" stroke-linecap="round"/><path class="spark" d="M50.5 3.5 L53.9 11.1 L61.5 14.5 L53.9 17.9 L50.5 25.5 L47.1 17.9 L39.5 14.5 L47.1 11.1 Z" fill="#e3a72f"/></svg>
             <span>aditya</span><i class="dot" aria-hidden="true"></i>
           </p>
           <p>Designer &amp; developer for business websites, ecommerce and digital products. Direct with businesses — and a full-project, part-time and overflow partner for agencies. Delhi, India.</p>
@@ -715,6 +725,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/main.js?v=punch2" defer></script>
+  <script src="assets/js/main.js?v=brand3" defer></script>
 </body>
 </html>

@@ -35,7 +35,7 @@ A dependency-free, hand-crafted static website (HTML + CSS + vanilla JS) designe
 - Open-source archive — curated repos, **no vanity counters or fake language-percentage bars**
 - **Contact form wired to email** (FormSubmit AJAX → `work@dev-aditya.com`) with validation, loading state, success state and a graceful mailto fallback, plus copy-to-clipboard with toast. A working-setup selector routes enquiries: own project vs agency full-project / part-time / overflow
 - Scroll-reveal animations with per-card stagger (IntersectionObserver), fully responsive (390 px → desktop), sticky footer, accessible markup (aria labels, roles, focus rings, `prefers-reduced-motion` support)
-- **International-buyer trust lines** — EU/US timezone overlap, contracts & invoices in USD (Wise · Stripe · PayPal), budget ranges shown in ₹ with USD equivalents, LinkedIn surfaced in footer & about
+- **International-buyer trust lines** — EU/US timezone overlap, contracts & invoices in USD (Wise · PayPal · UPI), budget ranges shown in ₹ with USD equivalents, LinkedIn surfaced in footer & about
 
 ## One-time setup: activate the contact form
 
