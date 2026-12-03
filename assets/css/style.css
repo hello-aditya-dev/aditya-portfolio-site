@@ -771,11 +771,95 @@ footer { background: var(--espresso); color: var(--paper); padding: 3.5rem 0 cal
    ============================================================ */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .float, .sticker, .blob, .marquee-track, .art-frame, .about-tag, .contact-art img, .float-frame, .gh-chip img, .loader-mark svg, .loader-ring { animation: none !important; }
+  .float, .sticker, .blob, .marquee-track, .art-frame, .about-tag, .contact-art img, .float-frame, .gh-chip img, .loader-mark svg, .loader-ring, .stamp, .case-spot, .foot-chai .steam path { animation: none !important; }
+  body::after { content: none; }
   .rise { opacity: 1; transform: none; animation: none !important; }
   .punch-line .marker { animation: none !important; stroke-dashoffset: 0; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .loader { display: none; }
   .to-top { transition: none; }
   .tt-pop { display: none; }
+}
+
+/* ============================================================
+   personality layer — ghost numerals, stamps, spots, grain, chai
+   the quiet details that make the site feel hand-made
+   ============================================================ */
+
+/* oversized ghost numerals drifting behind each section header */
+.has-ghost { position: relative; }
+.ghost-num {
+  position: absolute; top: -2.75rem; right: -0.4rem; z-index: 0;
+  pointer-events: none; user-select: none;
+  font-family: var(--font-serif); font-style: italic; font-weight: 600; line-height: 1;
+  font-size: clamp(5.5rem, 12vw, 10.5rem); color: rgba(33, 26, 18, 0.055);
+}
+.head-row { position: relative; z-index: 1; }
+
+/* rotating stamps — circular text badges, like a maker's seal */
+.stamp {
+  position: absolute; width: 7.25rem; height: 7.25rem; z-index: 6;
+  pointer-events: none;
+  animation: spin-slow 26s linear infinite;
+}
+.stamp svg { width: 100%; height: 100%; display: block; filter: drop-shadow(0 16px 26px rgba(42, 33, 24, 0.3)); }
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+.about-art .stamp { right: -1.1rem; bottom: 6.4rem; width: 6.6rem; height: 6.6rem; }
+.contact-card .stamp { top: 1.5rem; right: 1.7rem; }
+@media (max-width: 640px) {
+  .about-art .stamp { right: -0.5rem; bottom: 5rem; width: 5.4rem; height: 5.4rem; }
+}
+@media (max-width: 1023px) { .contact-card .stamp { display: none; } }
+
+/* spot badges on work cards — the project's little emblem */
+.work-meta { position: relative; }
+.work-spot {
+  position: absolute; top: -2.55rem; right: 0.4rem; width: 3.7rem; height: 3.7rem;
+  border-radius: 999px; border: 3px solid #fff; object-fit: cover; background: var(--paper);
+  box-shadow: 0 14px 28px -12px rgba(42, 33, 24, 0.5);
+  transform: rotate(4deg); transition: transform 0.4s var(--ease-spring);
+}
+.work-card:hover .work-spot { transform: rotate(-3deg) scale(1.1); }
+
+/* case-study spot illustration — taped to the hero's top-right */
+.case-hero .wrap { position: relative; }
+.case-spot {
+  position: absolute; top: 3.4rem; right: 0; width: 9rem; z-index: 2;
+  border-radius: 1.5rem; border: 4px solid #fff; overflow: hidden;
+  box-shadow: 0 26px 55px -20px rgba(42, 33, 24, 0.4);
+  transform: rotate(3deg);
+  animation: floaty 6s ease-in-out infinite;
+}
+.case-spot img { width: 100%; height: auto; display: block; }
+@media (max-width: 960px) { .case-spot { display: none; } }
+
+/* testimonials — the chai that fuels the client words */
+.proof-art {
+  width: 8.75rem; flex-shrink: 0; margin-left: auto;
+  border-radius: 1.6rem; border: 4px solid #fff; overflow: hidden;
+  box-shadow: 0 24px 50px -18px rgba(42, 33, 24, 0.35);
+  transform: rotate(2.5deg);
+}
+.proof-art img { width: 100%; height: auto; display: block; }
+@media (max-width: 640px) { .proof-art { width: 6.25rem; } }
+
+/* footer chai — a little steam that never stops */
+.foot-chai { display: inline-flex; align-items: center; gap: 0.55rem; }
+.foot-chai .chai { width: 1.6rem; height: 1.5rem; flex-shrink: 0; }
+.foot-chai .steam path {
+  fill: none; stroke: rgba(250, 247, 240, 0.55); stroke-width: 2; stroke-linecap: round;
+  animation: steam 2.8s ease-in-out infinite;
+}
+.foot-chai .steam path:nth-child(2) { animation-delay: 1.3s; }
+@keyframes steam {
+  0% { opacity: 0; transform: translateY(2.5px); }
+  45% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-3.5px); }
+}
+
+/* paper grain — warmth you feel more than see */
+body::after {
+  content: ""; position: fixed; inset: 0; z-index: 2147483000; pointer-events: none;
+  opacity: 0.05; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }

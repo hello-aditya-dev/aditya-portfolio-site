@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/css/style.css" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=punch1" />
   <style>
     .nf { min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 2rem;
           background: var(--paper, #faf7f0); }
@@ -30,11 +30,15 @@
     .nf-ghost { border: 2px solid rgba(33,26,18,0.14); color: var(--ink); }
     .nf-foot { margin-top: 1.6rem; font-size: 0.78rem; color: var(--ink-60, #6b6154); }
     .nf-foot a { color: var(--clay-deep, #8f411e); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .nf-art { display: block; width: 9.5rem; height: auto; margin: 0 auto 1.4rem; border-radius: 1.6rem;
+              border: 4px solid #fff; box-shadow: 0 22px 45px -16px rgba(42,33,24,0.35); transform: rotate(3deg); }
+    @media (prefers-reduced-motion: reduce) { .nf-art { transform: none; } }
   </style>
 </head>
 <body>
   <main class="nf">
     <div class="nf-card">
+      <img class="nf-art" src="/assets/img/404-art.jpg" width="640" height="640" alt="Illustration of a compass resting on a folded paper map" />
       <p class="nf-code">error 404</p>
       <h1 class="nf-title">This page <span class="miss">doesn't exist</span> — yet.</h1>
       <p class="nf-hand">wrong turn, friend&nbsp;↷</p>

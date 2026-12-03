@@ -125,3 +125,29 @@ It reads as a page turn, not a brand billboard.
 | `.repo-btn.limey` | `.repo-btn.gold` |
 | `--grad-pill` / `--grad-hero` / `--grad-cta` | removed — solid `--clay`, `--wash-hero`, `--panel-clay` |
 | `--font-hand` (Caveat) | `--font-serif` (Fraunces italic) |
+
+## Personality layer (punch-1 pass)
+
+The palette stays quiet; the details carry the character. Added in the
+"punch-1" commit — all restrained, all in the brand system, all respect
+`prefers-reduced-motion`:
+
+| Class | What it is | Where |
+| --- | --- | --- |
+| `.ghost-num` | Oversized Fraunces italic numeral (5% ink) behind each section header | every `has-ghost` section wrap, 01–06 |
+| `.stamp` | Rotating circular-text badge ("maker's seal") | about portrait + contact card (desktop) |
+| `.work-spot` | Round spot-illustration emblem on each work card (`spot-*-240.jpg`) | work grid, hover springs |
+| `.case-spot` | Framed spot illustration taped to case-hero top-right (9 themes) | all case studies, hidden < 960px |
+| `.proof-art` | Chai + speech-bubble illustration | testimonials header |
+| `os-art.jpg` | Archive-shelf illustration replaces the gh-chip | open-source header (float-art pattern) |
+| `.foot-chai` | Little chai cup with looping steam animation | footer bottom line |
+| `body::after` | SVG paper grain, 5% multiply | whole site (removed under reduced motion) |
+
+New illustrations (all flat matte editorial, brand palette, JPG q82):
+`assets/img/spot-*.jpg` (+ `-240` thumbs), `os-art.jpg` (+ `-800`),
+`quote-art.jpg`, `404-art.jpg`.
+
+**Cache busting:** static assets are linked with `?v=punch1`
+(style.css, case.css, main.js). Bump the token on every design change —
+vercel.json caches assets for 7 days, so without the bump returning
+visitors keep the old look. Next bump: `punch2`, and so on.

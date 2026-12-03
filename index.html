@@ -68,7 +68,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="assets/img/work-bharat-800.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/style.css?v=punch1" />
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
@@ -190,7 +190,8 @@
 
     <!-- ================= WORK ================= -->
     <section id="work" aria-label="Selected work" style="background:var(--paper);">
-      <div class="wrap section">
+      <div class="wrap section has-ghost">
+        <span class="ghost-num" aria-hidden="true">01</span>
         <div class="head-row reveal">
           <div>
             <p class="eyebrow">selected work</p>
@@ -217,6 +218,9 @@
             <p class="hand-note proof-hand" aria-hidden="true">what clients said after launch
               <svg viewBox="0 0 70 50" fill="none"><path d="M64 6C50 26 34 38 8 44" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M20 34 6 45l19 4" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </p>
+            <figure class="proof-art">
+              <img src="assets/img/quote-art.jpg" width="640" height="640" alt="Illustration of a steaming cup of chai beside an empty speech bubble" loading="lazy" decoding="async" />
+            </figure>
           </div>
           <div class="proof-grid">
             <figure class="quote-card tint-paper">
@@ -254,7 +258,8 @@
 
     <!-- ================= SERVICES ================= -->
     <section id="services" aria-label="Services" style="background:var(--paper-deep);">
-      <div class="wrap section">
+      <div class="wrap section has-ghost">
+        <span class="ghost-num" aria-hidden="true">02</span>
         <div class="head-row reveal">
           <div>
             <p class="eyebrow" style="background:#fff;">services</p>
@@ -301,7 +306,8 @@
 
     <!-- ================= PROCESS ================= -->
     <section id="process" aria-label="Process" style="background:#fff;">
-      <div class="wrap section">
+      <div class="wrap section has-ghost">
+        <span class="ghost-num" aria-hidden="true">03</span>
         <div class="head-row art-row reveal">
           <div>
             <p class="eyebrow">process</p>
@@ -326,10 +332,21 @@
 
     <!-- ================= ABOUT ================= -->
     <section id="about" aria-label="About Aditya" style="background:var(--cream);">
-      <div class="wrap section about-grid">
+      <div class="wrap section about-grid has-ghost">
+        <span class="ghost-num" aria-hidden="true">04</span>
         <div class="about-art reveal">
           <div class="art-frame">
             <img src="assets/img/about-art.jpg" srcset="assets/img/about-art-800.jpg 800w, assets/img/about-art.jpg 864w" sizes="(max-width: 720px) 92vw, 540px" width="864" height="1152" alt="Flat editorial illustration of Aditya — a young man with glasses at a wooden desk, laptop open, chai steaming beside him" loading="lazy" />
+          </div>
+          <div class="stamp" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="stampcir-a" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+              <circle cx="60" cy="60" r="58" fill="#fffdf8"/>
+              <circle cx="60" cy="60" r="58" fill="none" stroke="#211a12" stroke-opacity="0.12" stroke-width="1.5"/>
+              <text font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.6" fill="#211a12"><textPath href="#stampcir-a">DESIGNED &amp; BUILT BY ONE PERSON · DELHI ·</textPath></text>
+              <path d="M60 47 L63.4 54.6 L71 58 L63.4 61.4 L60 69 L56.6 61.4 L49 58 L56.6 54.6 Z" fill="#e3a72f"/>
+              <path d="M52 73 h16" stroke="#b4552d" stroke-width="3" stroke-linecap="round"/>
+            </svg>
           </div>
           <p class="about-tag">designer's eye · developer's hands</p>
           <p class="hand-note note-portrait" aria-hidden="true">
@@ -360,20 +377,21 @@
 
     <!-- ================= OPEN SOURCE ================= -->
     <section id="open-source" aria-label="Open source archive" style="background:var(--paper);">
-      <div class="wrap section">
-        <div class="head-row reveal">
+      <div class="wrap section has-ghost">
+        <span class="ghost-num" aria-hidden="true">05</span>
+        <div class="head-row art-row reveal">
           <div>
             <p class="eyebrow">open source</p>
             <h2 class="h2">The archive room —<br /><span class="accent">side quests &amp; experiments.</span></h2>
             <p class="section-intro">Things I build when the day's work is done. Some became products, some stayed beautiful experiments — every one taught me something I later used for a client.</p>
           </div>
-          <a class="gh-chip" href="https://github.com/hello-aditya-dev" target="_blank" rel="noopener noreferrer" aria-label="Aditya's GitHub profile — @hello-aditya-dev">
-            <img src="assets/img/portrait.jpg" alt="Illustrated portrait of Aditya" loading="lazy" width="96" height="96" />
-            <span>
-              <span class="handle">@hello-aditya-dev</span>
-              <span class="sub">see what's on the bench →</span>
-            </span>
-          </a>
+          <div class="float-art">
+            <div class="float-frame">
+              <img src="assets/img/os-art.jpg" srcset="assets/img/os-art-800.jpg 800w, assets/img/os-art.jpg 1344w" sizes="(max-width: 720px) 92vw, 540px" width="1344" height="768" loading="lazy" decoding="async" alt="Flat editorial illustration of a wooden archive shelf holding a robot figurine, a paper plane, zines, a globe, a plant and a jar of screws" />
+            </div>
+            <span class="sticker fs-1">night-bench experiments</span>
+            <span class="sticker fs-2 alt">built for the joy of it</span>
+          </div>
         </div>
 
         <p class="hand-note lang-note reveal" aria-hidden="true">
@@ -393,9 +411,20 @@
 
     <!-- ================= CONTACT ================= -->
     <section id="contact" aria-label="Contact" style="background:var(--paper);padding-top:1rem;">
-      <div class="wrap" style="padding-bottom:6.5rem;">
+      <div class="wrap has-ghost" style="padding-bottom:6.5rem;">
+        <span class="ghost-num" aria-hidden="true">06</span>
         <div class="contact-card reveal">
           <div class="blob blob-b" aria-hidden="true" style="right:-4rem;top:-4rem;"></div>
+          <div class="stamp" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="stampcir-b" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+              <circle cx="60" cy="60" r="58" fill="#faf7f0"/>
+              <circle cx="60" cy="60" r="58" fill="none" stroke="#211a12" stroke-opacity="0.14" stroke-width="1.5"/>
+              <text font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.6" fill="#211a12"><textPath href="#stampcir-b">REPLIES WITHIN A DAY · USUALLY FASTER ·</textPath></text>
+              <path d="M60 47 L63.4 54.6 L71 58 L63.4 61.4 L60 69 L56.6 61.4 L49 58 L56.6 54.6 Z" fill="#b4552d"/>
+              <path d="M52 73 h16" stroke="#3a7d54" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
           <div class="contact-grid">
             <div>
               <p class="contact-tag">contact</p>
@@ -520,7 +549,7 @@
       </div>
       <div class="foot-bottom">
         <p>© <span id="year">2026</span> Aditya · Delhi, India — every project shown is real and live</p>
-        <p>Hand-built with HTML, CSS and one stubborn belief: clarity wins.</p>
+        <p class="foot-chai"><svg class="chai" viewBox="0 0 44 42" aria-hidden="true"><g class="steam"><path d="M19 12c-2-3 2-5 0-8"/><path d="M25 12c-2-3 2-5 0-8"/></g><g fill="none" stroke="rgba(250,247,240,0.75)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16h18v9a7 7 0 0 1-7 7h-4a7 7 0 0 1-7-7z"/><path d="M30 18h3.2a3.4 3.4 0 0 1 0 6.8H29"/><path d="M9 37h24"/></g></svg> Hand-built with HTML, CSS, chai and one stubborn belief: clarity wins.</p>
       </div>
     </div>
   </footer>
@@ -532,6 +561,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/main.js?v=punch1" defer></script>
 </body>
 </html>

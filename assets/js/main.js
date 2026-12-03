@@ -26,7 +26,7 @@ const WORKS = [
     result: "IS standards up front and an enquiry route on every product",
     caseStudy: "case-studies/bharat-electrosafe.html",
     live: "https://bharatelectrosafe.com/", repo: "https://github.com/hello-aditya-dev/bharat-electrosafe",
-    tags: ["strategy", "design", "development"], tint: "tint-paper",
+    tags: ["strategy", "design", "development"], tint: "tint-paper", spot: "assets/img/spot-bharat-240.jpg",
   },
   {
     index: "02", title: "IBS Infra",
@@ -37,7 +37,7 @@ const WORKS = [
     result: "Six divisions, one clear story — each with its own page",
     caseStudy: "case-studies/ibs-infra.html",
     live: "https://ibsinfra.com", repo: "https://github.com/hello-aditya-dev/IBS.com",
-    tags: ["strategy", "design", "development"], tint: "tint-clay",
+    tags: ["strategy", "design", "development"], tint: "tint-clay", spot: "assets/img/spot-ibs-240.jpg",
   },
   {
     index: "03", title: "Strata Architecture Studio",
@@ -48,7 +48,7 @@ const WORKS = [
     result: "Project pages built to be read, not skimmed",
     caseStudy: "case-studies/strata-architecture-studio.html",
     live: "https://strata-architecture-studio-snowy.vercel.app/", repo: "https://github.com/hello-aditya-dev/strata-architecture-studio",
-    tags: ["design", "development"], tint: "tint-sage",
+    tags: ["design", "development"], tint: "tint-sage", spot: "assets/img/spot-strata-240.jpg",
   },
   {
     index: "04", title: "CloudSun",
@@ -59,7 +59,7 @@ const WORKS = [
     result: "Real product surfaces on the site — no fake dashboard screenshots",
     caseStudy: "case-studies/cloudsun.html",
     live: "https://cloudsun-crm.vercel.app/", repo: "https://github.com/hello-aditya-dev/cloudsun",
-    tags: ["product", "design", "development"], tint: "tint-cream",
+    tags: ["product", "design", "development"], tint: "tint-cream", spot: "assets/img/spot-cloudsun-240.jpg",
   },
   {
     index: "05", title: "Saffron & Steam",
@@ -70,7 +70,7 @@ const WORKS = [
     result: "The garden sells the visit — the reservation is one tap away",
     caseStudy: "case-studies/saffron-and-steam.html",
     live: "https://saffron-steam-experience-wheat.vercel.app/", repo: "https://github.com/hello-aditya-dev/saffron-steam-experience",
-    tags: ["design", "development"], tint: "tint-clay",
+    tags: ["design", "development"], tint: "tint-clay", spot: "assets/img/spot-saffron-240.jpg",
   },
   {
     index: "06", title: "Aarohan Legal",
@@ -81,7 +81,7 @@ const WORKS = [
     result: "Credibility through structure — no ads, no hype",
     caseStudy: "case-studies/aarohan-legal.html",
     live: "https://aarohan-legal-six.vercel.app/", repo: "https://github.com/hello-aditya-dev/aarohan-legal",
-    tags: ["strategy", "design", "development"], tint: "tint-paper",
+    tags: ["strategy", "design", "development"], tint: "tint-paper", spot: "assets/img/spot-aarohan-240.jpg",
   },
   {
     index: "07", title: "Maosaji",
@@ -92,7 +92,7 @@ const WORKS = [
     result: "Menu and daily specials updatable in minutes — no developer needed",
     caseStudy: "case-studies/maosaji.html",
     live: "https://maosaji-restaurant-platform.vercel.app", repo: "https://github.com/hello-aditya-dev/maosaji-restaurant-platform",
-    tags: ["design", "development"], tint: "tint-cream",
+    tags: ["design", "development"], tint: "tint-cream", spot: "assets/img/spot-maosaji-240.jpg",
   },
   {
     index: "08", title: "Tradesheet Studio",
@@ -103,7 +103,7 @@ const WORKS = [
     result: "A price list becomes a versioned DealPacket buyers can order from",
     caseStudy: "case-studies/tradesheet-studio.html",
     live: "https://hello-aditya-dev.github.io/tradesheet-studio/", repo: "https://github.com/hello-aditya-dev/tradesheet-studio",
-    tags: ["product", "development"], tint: "tint-sage",
+    tags: ["product", "development"], tint: "tint-sage", spot: "assets/img/spot-tradesheet-240.jpg",
   },
   {
     index: "09", title: "Big Boss Cafe",
@@ -114,7 +114,7 @@ const WORKS = [
     result: "The study that set the house style for hospitality work",
     caseStudy: "case-studies/big-boss-cafe.html",
     live: "https://hello-aditya-dev.github.io/big-boss-cafe-website/", repo: "https://github.com/hello-aditya-dev/big-boss-cafe-website",
-    tags: ["design"], tint: "tint-paper",
+    tags: ["design"], tint: "tint-paper", spot: "assets/img/spot-bigboss-240.jpg",
   },
 ];
 
@@ -208,6 +208,7 @@ function renderWorks() {
         </div>
       </a>
       <div class="work-meta">
+        <img class="work-spot" src="${w.spot}" alt="" aria-hidden="true" loading="lazy" width="240" height="240" decoding="async" />
         <div>
           <p class="work-cat">${w.index} · ${w.category}</p>
           <h3 class="work-title">${w.title}</h3>
