@@ -29,6 +29,7 @@ Aditya designs and builds every site himself: strategy, design, frontend build, 
 - Maosaji — restaurant menu and daily specials updatable without a developer: https://www.dev-aditya.com/case-studies/maosaji.html
 - Tradesheet Studio — price lists become versioned, orderable DealPackets: https://www.dev-aditya.com/case-studies/tradesheet-studio.html
 - Big Boss Cafe — cafe site: https://www.dev-aditya.com/case-studies/big-boss-cafe.html
+- Gaurikrit — circular-materials company: every product labelled honestly, documented to futureline: https://www.dev-aditya.com/case-studies/gaurikrit.html
 
 ## How to work with Aditya
 

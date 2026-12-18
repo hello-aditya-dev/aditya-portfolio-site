@@ -20,7 +20,7 @@ A dependency-free, hand-crafted static website (HTML + CSS + vanilla JS) designe
 - `assets/img/og-v3.jpg` — 1200×630 social share card (Open Graph + Twitter; source: `docs/og-card.html`)
 
 ### Imagery — real + illustrated
-- **Project screenshots** are captured directly from the **live websites** at a uniform 1440×900 (16:10), so every card crops cleanly with zero warping: bharatelectrosafe.com, ibsinfra.com, Strata, CloudSun, Saffron & Steam, Aarohan Legal, Maosaji, Tradesheet Studio, Big Boss Cafe. The two custom domains are geo-restricted from some networks; they were captured via a rendering service against the real domains. **The hero collage is built from these same real screenshots** — the work is the hero art.
+- **Project screenshots** are captured directly from the **live websites** at a uniform 1440×900 (16:10), so every card crops cleanly with zero warping: bharatelectrosafe.com, ibsinfra.com, Strata, CloudSun, Saffron & Steam, Aarohan Legal, Maosaji, Tradesheet Studio, Big Boss Cafe, Gaurikrit. The two custom domains are geo-restricted from some networks; they were captured via a rendering service against the real domains. **The hero collage is built from these same real screenshots** — the work is the hero art.
 - **Section illustrations** (services, process, the about character, the contact paper plane) are flat, matte editorial artwork created for this site in one consistent risograph direction — terracotta, marigold, forest and espresso on warm cream.
 - **Hand-drawn touches** — arrows, underlines and notes are inline SVG scribbles set in Fraunces italic, so the page keeps a human voice without the gimmick.
 
@@ -28,7 +28,7 @@ A dependency-free, hand-crafted static website (HTML + CSS + vanilla JS) designe
 
 - Brand loader (quiet paper moment — short on repeat visits, hard-capped, disabled for reduced motion)
 - Staggered hero entrance: badge → headline → marker underline draw → CTAs, with floating stickers and a handwritten note
-- **Filterable work grid** — 9 live commissions in browser-frame cards (uniform 16:10 screenshots, no warp), filter by Strategy / Design / Development / Product — each card carries an outcome line and links to a **full case-study page** (`case-studies/`, 9 pages with situation → decisions → results → client quote, wired for SEO with per-page OG tags + sitemap entries)
+- **Filterable work grid** — 10 live commissions in browser-frame cards (uniform 16:10 screenshots, no warp), filter by Strategy / Design / Development / Product — each card carries an outcome line and links to a **full case-study page** (`case-studies/`, 10 pages with situation → decisions → results → client quote, wired for SEO with per-page OG tags + sitemap entries)
 - **Testimonials section** — real client quotes (Bharat Electrosafe, Manish Singh — IBS Infra) with links into the matching case study
 - Services (4 offerings for businesses + agency panel: full projects, part-time & white-label overflow), 6-stage process with review points
 - About section with principles, day-to-day list and a personal voice
@@ -46,7 +46,7 @@ The form posts to FormSubmit’s AJAX endpoint (`https://formsubmit.co/ajax/work
 ```
 .
 ├── index.html              # the whole page — all copy lives here too
-├── case-studies/           # 9 case-study pages linked from the work cards
+├── case-studies/           # 10 case-study pages linked from the work cards
 ├── favicon.svg             # logo mark
 ├── logo-mark.svg           # same mark, for reuse
 ├── icon-192.png / icon-512.png / apple-touch-icon.png

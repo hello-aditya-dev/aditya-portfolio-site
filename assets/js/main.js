@@ -116,6 +116,17 @@ const WORKS = [
     live: "https://hello-aditya-dev.github.io/big-boss-cafe-website/", repo: "https://github.com/hello-aditya-dev/big-boss-cafe-website",
     tags: ["design"], tint: "tint-paper", spot: "assets/img/spot-bigboss-240.jpg",
   },
+  {
+    index: "10", title: "Gaurikrit",
+    category: "Sustainable Materials", img: "assets/img/work-gaurikrit.jpg",
+    alt: "Gaurikrit website — circular material solutions from natural resources",
+    site: "gaurikrit.com",
+    blurb: "A Khurja company reimagining cow dung as a resource — eco-paints, logs, briquettes, utility products. I built the website that tells that story with the honesty the material needs.",
+    result: "Every product labelled honestly — documented, development or futureline",
+    caseStudy: "case-studies/gaurikrit.html",
+    live: "https://gaurikrit.com/", repo: "https://github.com/hello-aditya-dev/gaurikrit-website",
+    tags: ["design", "development"], tint: "tint-sage", spot: "assets/img/spot-gaurikrit-240.jpg",
+  },
 ];
 
 /* ---------- services ---------- */
